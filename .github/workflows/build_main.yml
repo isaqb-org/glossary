@@ -3,13 +3,47 @@
 name: CI - Releases and Main
 
 # Controls when the action will run. Triggers the workflow on push or pull request
-# events but only for the main branch
+# events but only for the main branch. Every commit pushed to main is tagged, built
+# and released.
+
 on:
   push:
     branches: [ main ]
-    tags:
-      - "[2-9][0-9][0-9][0-9]\\.[0-1][0-9]\\.[0-3][0-9]\\-[0-9]+"
   workflow_dispatch:
+
 jobs:
-  call_workflow_build:
-    uses: isaqb-org/github-workflows/.github/workflows/build_main.yml@main-ruby
+  tag_and_build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # need full history for tags
+
+      - name: Compute version tag
+        id: version
+        run: |
+          TODAY=$(date -u +"%Y.%m.%d")
+          # List existing tags for today, extract build numbers, find max
+          LAST_BUILD=$(git tag -l "${TODAY}-*" | sed "s/${TODAY}-//" | sort -n | tail -1)
+          if [ -z "$LAST_BUILD" ]; then
+            BUILD=1
+          else
+            BUILD=$((LAST_BUILD + 1))
+          fi
+          TAG="${TODAY}-${BUILD}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Create and push tag
+        run: |
+          if git tag --list "${{ steps.version.outputs.tag }}" >/dev/null 2>&1; then
+            echo "Tag ${{ steps.version.outputs.tag }} already exists, skipping"
+          else
+            git tag "${{ steps.version.outputs.tag }}"
+            git push origin "${{ steps.version.outputs.tag }}"
+          fi
+
+      - name: Trigger build on the tag
+        if: success() && !startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build_main.yml --ref "${{ steps.version.outputs.tag }}"
