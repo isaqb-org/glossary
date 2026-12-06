@@ -19,25 +19,17 @@ image:https://img.shields.io/github/issues-closed/isaqb-org/glossary.svg["Issues
 
 This repository contains the sources for the published version of the iSAQB® glossary, in various formats:
 
-* https://leanpub.com/isaqbglossary[Leanpub], which was the original format
 * PDF document in https://public.isaqb.org/glossary/glossary-de.pdf[German] and https://public.isaqb.org/glossary/glossary-en.pdf[English] with nice cover
 * HTML document in https://public.isaqb.org/glossary/glossary-de.html[German] and https://public.isaqb.org/glossary/glossary-en.html[English]
 
 We also keep our reference translations, currently between English <-> German, these are generated from a JSON document into the AsciiDoc book source.
 
-This book is made possible by *collaborative effort* of several http://isaqb.org[iSAQB® e.V.] members.
+This book is made possible by *collaborative effort* of the Glossary Working Group of the http://isaqb.org[iSAQB® e.V.].
 It's intended to *support the non-profit interests* of the iSAQB® and the software architecture community in general.
 
-== Natural Languages: English and German
+== Contributing
 
-The original authors of this glossary promised to care for English first, German second.
-We (currently) don't support additional languages, but are _very open_ for suggestions.
-
-Our build and generation infrastructure can theoretically support an arbitrary number of other languages.
-
-== Suggestions Welcome
-
-We welcome suggestions and critique of any kind: Just https://github.com/isaqb-org/glossary/issues[open an issue] here on GitHub!
+We welcome suggestions and critique of any kind. Look https://public.isaqb.org/glossary/glossary-en.html#_contributing[here]for instructions and guidelines!
 
 == Checkout and Build
 
@@ -67,7 +59,7 @@ The only prerequisite is Docker: the build runs in the pinned https://github.com
 * Terms are collected automatically: every `term*.adoc` file below `/docs/1-terms` is included, sorted alphabetically by its caption per language (see <<generated-sources>>).
 * Consider both EN and DE version.
 
-== Book Generation (aka "build")
+== Build Procedure
 
 We build the glossary and all output formats from AsciiDoc with the iSAQB curriculum-builder (native Ruby `asciidoctor` and `asciidoctor-pdf` in a Docker image).
 Per-repository settings live in `build.config`.
@@ -82,8 +74,6 @@ Before each render, the Ruby extension `extensions/glossary-generators.rb` (load
 
 These files are not under version control. If the translation JSON violates the <<rules-for-translation,rules>>, the build will fail.
 To (re-)generate them without a full build, e.g. for an AsciiDoc preview in your IDE, run `ruby extensions/glossary-generators.rb` (requires a local Ruby).
-
-The Leanpub version has to be uploaded to the publisher manually.
 
 [[about-translation-tables]]
 == About Translation Tables
@@ -108,12 +98,6 @@ If a single (English) term has multiple translations, as in the second entry (`"
 
 This file is parsed, lightly validated for syntax errors and then converted to AsciiDoc, one table per language, currently German ("de") and English ("en").
 
-=== Generating the Translation Tables
-
-The tables are generated automatically with every build, see <<generated-sources>>.
-
-The translation tables currently *only support two languages*, EN and DE.
-
 [[rules-for-translation]]
 === Rules for Translation
 
@@ -123,53 +107,18 @@ The translation tables currently *only support two languages*, EN and DE.
 . A term might have a list of translations in other languages (e.g. en:Tradeoff translates to de:[Kompromiss, Abwägung]), which must then contain at least two entries.
 . Only the keys `en` and `de` are allowed, and the English and German words must differ.
 
-== About Term Translations
+=== Generating the Translation Tables
 
-Each term can be described in multiple languages, denoted by the `{lang=[language-code]}` in their respective files (`manuscript/terms`).
+The tables are generated automatically with every build, see <<generated-sources>>.
 
-== About Personal Opinion
-
-As this book combines the efforts of several authors, some _personal opinions_ or comments might be added, to give a broader perspective on some definitions.
-
-If you want to add your opinion or comment to any term in the glossary, please use the AsciiDoc "admonition" feature like shown below:
-
-[source,asciidoc]
-----
-[NOTE]
-====
-Comment (Gernot Starke)
-
-The tiny differences found in literature regarding this term often don’t matter in real-life.
-Wrapping a component or building-block shall have a clear semantics within a single software system.
-====
-----
-
-This will yield the following output (captured from the PDF version, will look different in web or EPUB versions):
-
-image::./images/admonition-sample.png[Admonition sample]
+The translation tables currently *only support two languages*, EN and DE.
 
 == Contributors
 
 The initial version of this glossary has been contributed by http://gernotstarke.de[Gernot Starke].
 Prior versions of the (German) iSAQB® glossary had been compiled and edited by Dr. Ulrich Becker, Wolfgang Fahl, Phillip Ghadir, Dr. Peter Hruschka, Dr. Carola Lilienthal, Martin Roesch and others.
 
-Currently, the content is maintained by volunteers from the http://isaqb.org[iSAQB® e.V.], a non-profit volunteer association - see the contributors list of this repository.
-
-=== How to Become Contributor
-
-You can become contributor (and will be added to the Leanpub contributor page) if you:
-
-. Fix 3 or more issues from the GitHub issue list
-. Open 5 significant issues (typos, spelling mistakes, simple formatting issues and other trivial stuff does not qualify as _significant_).
-. Provide significant input by mail or other means to existing authors.
-
-Statements of the form "xy should be done, but I won't do it.." without further contributions do not qualify as _significant_.
-
-== Donating to EFF (Electronic Frontier Foundation)
-
-All royalties from Leanpub sales of this book are donated to the http://eff.org[Electronic Frontier Foundation (eff.org)].
-
-image::./images/eff-logo-name-72.jpg[EFF logo]
+Currently, the content is maintained the Glossary Working Group from the http://isaqb.org[iSAQB® e.V.], a non-profit volunteer association.
 
 == License
 
