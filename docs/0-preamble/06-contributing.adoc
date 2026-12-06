@@ -9,11 +9,71 @@
 In case find errors, omissions or typos, or want to contribute additional content -
 please feel free to do this via one of the following ways:
 
-1. Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository]
-2. Fork the repository and create a pull request.
-3. Write an email to the authors,
+- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository]
+- Fork the repository and create a pull request.
 
 Your input is highly appreciated by the authors.
+
+====
+*+Writing an entry**
+
+Generally, the Glossary aims to be the "source of truth" of the iSAQB.
+Thus, each entry should contain a complete and precise explanation of the respective term.
+If possible, an entry should provide a definition that is consistent with common usage in the architecture community.
+
+====
+**Languages**
+
+Each term entry should have an English and a German definition.
+If you are unable to provide a particular language for an entry, ask for help in the pull request.
+
+====
+**Sources**
+
+Ideally, there is an authoritative source for the definition in your entry.
+The more commonly accepted this is in the architecture community, the better.
+So check:
+
+- Is there a national or international standard defining the term?
+- Is there a book by an accepted authority in the field that explains the term?
+- Is there a frequently cited blog post or other web content?
+  (Ideally one that is not primarily marketing material.)
+
+For books and standards, add an entry to the references, and link to that.
+
+If there is no good source for your term, you can still create an entry.
+In these cases, however, it is wise to actively solicit feedback.
+
+====
+**Things to look out for**
+
+- Is your definition specific to a particular domain or context?
+  If so, identify them.
+- Are there conflicting definitions?
+  If so, note this, along with a brief description of the conflict.
+
+====
+**About Personal Opinion**
+
+As glossary combines the efforts of several authors, some _personal opinions_ or comments might be added, to give a broader perspective on some definitions.
+
+If you want to add your opinion or comment to any term in the glossary, please use the AsciiDoc "admonition" feature like shown below:
+
+[source,asciidoc]
+----
+[NOTE]
+====
+Comment (Gernot Starke)
+
+----
+
+The tiny differences found in literature regarding this term often don’t matter in real-life.
+Wrapping a component or building-block shall have a clear semantics within a single software system.
+====
+
+This will yield the following output:
+
+image::admonition-sample.png[Admonition sample]
 
 ====
 
