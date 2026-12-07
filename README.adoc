@@ -25,7 +25,7 @@ This repository contains the sources for the published version of the iSAQB® gl
 We also keep our reference translations, currently between English <-> German, these are generated from a JSON document into the AsciiDoc book source.
 
 This book is made possible by *collaborative effort* of the Glossary Working Group of the http://isaqb.org[iSAQB® e.V.].
-It's intended to *support the non-profit interests* of the iSAQB® and the software architecture community in general.
+It's intended to support the work of the iSAQB® and the software architecture community in general.
 
 == Contributing
 
@@ -118,7 +118,7 @@ The translation tables currently *only support two languages*, EN and DE.
 The initial version of this glossary has been contributed by http://gernotstarke.de[Gernot Starke].
 Prior versions of the (German) iSAQB® glossary had been compiled and edited by Dr. Ulrich Becker, Wolfgang Fahl, Phillip Ghadir, Dr. Peter Hruschka, Dr. Carola Lilienthal, Martin Roesch and others.
 
-Currently, the content is maintained the Glossary Working Group from the http://isaqb.org[iSAQB® e.V.], a non-profit volunteer association.
+Currently, the content is maintained the Glossary Working Group from the http://isaqb.org[iSAQB® e.V.], a volunteer association.
 
 == License
 
