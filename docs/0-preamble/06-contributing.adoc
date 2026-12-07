@@ -17,9 +17,9 @@ Your input is highly appreciated by the authors.
 ====
 *+Writing an entry**
 
-Generally, the Glossary aims to be the "source of truth" of the iSAQB.
-Thus, each entry should contain a complete and precise explanation of the respective term.
-If possible, an entry should provide a definition that is consistent with common usage in the architecture community.
+The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
+Therefore, each entry should at least provide a complete and precise definition of the respective term.
+Wherever possible, the definition should be consistent with established usage within the software architecture community.
 
 ====
 **Languages**
@@ -30,20 +30,20 @@ If you are unable to provide a particular language for an entry, ask for help in
 ====
 **Sources**
 
-Ideally, there is an authoritative source for the definition in your entry.
-The more commonly accepted this is in the architecture community, the better.
-So check:
+Ideally, each definition provided in each entry should be supported by an authoritative source.
+The more widely recognized and accepted the source is within the software architecture community, the better.
+Consider the following questions:
 
-- Is there a national or international standard defining the term?
-- Is there a book by an accepted authority in the field that explains the term?
+- Is there a national or international standard that defines the term?
+- Is there a book by a recognized authority in the field that defines or explains the term?
 - Is there an entry for the term in the https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB] or in the https://cpre.ireb.org/en/downloads-and-resources/glossary[iSTQB] glossary?
 - Is there a frequently cited blog post or other web content?
   (Ideally one that is not primarily marketing material.)
 
-For books and standards, add an entry to the references, and link to that.
+For books and standards, add a corresponding entry to the references section and link to it from the glossary entry.
 
-If there is no good source for your term, you can still create an entry.
-In these cases, however, it is wise to actively solicit feedback.
+If no suitable authoritative source is available, a glossary entry may still be created.
+In such cases, contributors are encouraged to actively solicit feedback from the software architecture community.
 
 ====
 **Things to look out for**
@@ -54,9 +54,11 @@ In these cases, however, it is wise to actively solicit feedback.
   If so, note this, along with a brief description of the conflict.
 
 ====
-**About Personal Opinion**
+**About Personal Opinion and Comments**
 
-As glossary combines the efforts of several authors, some _personal opinions_ or comments might be added, to give a broader perspective on some definitions.
+As the Glossary is a collaborative effort involving multiple authors, personal opinions or comments may be included to provide additional context or broader perspectives on particular definitions.
+
+Such opinions and comments should be clearly distinguished from the official definitions and attributed to their respective authors.
 
 If you want to add your opinion or comment to any term in the glossary, please use the AsciiDoc "admonition" feature like shown below:
 
