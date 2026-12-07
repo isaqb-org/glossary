@@ -29,7 +29,7 @@ It's intended to *support the non-profit interests* of the iSAQB® and the softw
 
 == Contributing
 
-We welcome suggestions and critique of any kind. Look https://public.isaqb.org/glossary/glossary-en.html#_contributing[here]for instructions and guidelines!
+We welcome suggestions and critique of any kind. Look https://public.isaqb.org/glossary/glossary-en.html#_contributing[here] for instructions and guidelines!
 
 == Checkout and Build
 
