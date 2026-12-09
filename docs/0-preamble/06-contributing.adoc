@@ -36,7 +36,7 @@ Consider the following questions:
 
 - Is there a national or international standard that defines the term?
 - Is there a book by a recognized authority in the field that defines or explains the term?
-- Is there an entry for the term in the https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB] or in the https://cpre.ireb.org/en/downloads-and-resources/glossary[iSTQB] glossary?
+- Is there an entry for the term in the https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB] or in the https://glossary.istqb.org[iSTQB] glossary?
 - Is there a frequently cited blog post or other web content?
   (Ideally one that is not primarily marketing material.)
 
