@@ -1,0 +1,35 @@
+[#term-http-caching]
+
+// tag::EN[]
+==== HTTP Caching
+
+Mechanism by which HTTP responses are stored and reused by
+clients and intermediaries (shared caches such as proxies
+and CDNs), reducing latency, load and bandwidth. Servers
+control it with headers such as Cache-Control and validators
+(ETag, Last-Modified), which let caches revalidate stored
+responses with conditional requests.
+
+Cacheability is a constraint of REST and a key tactic for
+the performance of web APIs. It is specified in
+link:https://www.rfc-editor.org/rfc/rfc9111[RFC 9111].
+
+// end::EN[]
+
+// tag::DE[]
+==== HTTP Caching
+
+Mechanismus, mit dem HTTP-Antworten von Clients und
+Zwischenstationen (geteilte Caches wie Proxys und CDNs)
+gespeichert und wiederverwendet werden, um Latenz, Last und
+Bandbreite zu reduzieren. Server steuern ihn über Header wie
+Cache-Control und Validatoren (ETag, Last-Modified), mit
+denen Caches gespeicherte Antworten über bedingte Anfragen
+erneut validieren können.
+
+Cache-Fähigkeit ist eine Randbedingung von REST und eine
+wichtige Taktik für die Performance von Web-APIs. Sie ist in
+link:https://www.rfc-editor.org/rfc/rfc9111[RFC 9111]
+spezifiziert.
+
+// end::DE[]
