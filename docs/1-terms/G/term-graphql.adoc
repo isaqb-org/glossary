@@ -1,0 +1,35 @@
+[#term-graphql]
+
+// tag::EN[]
+==== GraphQL
+
+Query language for APIs and a runtime for executing queries
+against a typed schema. Clients describe exactly the data
+they need and typically receive it in a single response from
+a single endpoint, instead of fixed responses per resource.
+
+The schema defines the types and operations (query,
+mutation, subscription) and serves as the API contract.
+GraphQL is defined in
+link:https://spec.graphql.org[its specification] and is
+independent of the transport, though it is commonly used
+over HTTP.
+
+// end::EN[]
+
+// tag::DE[]
+==== GraphQL
+
+Abfragesprache für APIs und Laufzeitumgebung zur Ausführung
+von Abfragen gegen ein typisiertes Schema. Clients
+beschreiben genau die Daten, die sie benötigen, und erhalten
+sie typischerweise in einer einzigen Antwort von einem
+einzigen Endpunkt, statt fester Antworten pro Ressource.
+
+Das Schema definiert die Typen und Operationen (Query,
+Mutation, Subscription) und dient als API-Vertrag. GraphQL
+ist in link:https://spec.graphql.org[seiner Spezifikation]
+definiert und unabhängig vom Transport, wird aber
+üblicherweise über HTTP genutzt.
+
+// end::DE[]
