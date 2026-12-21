@@ -1,0 +1,37 @@
+[#term-http]
+
+// tag::EN[]
+==== HTTP
+
+Hypertext Transfer Protocol: stateless application-level
+request-response protocol and the foundation of data
+exchange on the Web. Clients send requests with a method
+(e.g. GET, POST), a target URI, headers and optional
+content; servers answer with a status code, headers and
+optional content.
+
+The semantics are specified in
+link:https://www.rfc-editor.org/rfc/rfc9110[RFC 9110] and
+are independent of the version: HTTP/1.1, HTTP/2 and HTTP/3
+differ in how messages are transported. Many web APIs use
+HTTP.
+
+// end::EN[]
+
+// tag::DE[]
+==== HTTP
+
+Hypertext Transfer Protocol: zustandsloses
+Request-Response-Protokoll auf Anwendungsebene und Grundlage
+des Datenaustauschs im Web. Clients senden Anfragen mit
+einer Methode (z.B. GET, POST), einer Ziel-URI, Headern und
+optionalem Inhalt; Server antworten mit einem Statuscode,
+Headern und optionalem Inhalt.
+
+Die Semantik ist in
+link:https://www.rfc-editor.org/rfc/rfc9110[RFC 9110]
+spezifiziert und unabhängig von der Version: HTTP/1.1,
+HTTP/2 und HTTP/3 unterscheiden sich im Transport der
+Nachrichten. Viele Web-APIs nutzen HTTP.
+
+// end::DE[]
