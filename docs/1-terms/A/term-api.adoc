@@ -1,0 +1,36 @@
+[#term-api]
+ 
+// tag::EN[]
+==== API (Application Programming Interface)
+ 
+An <<term-interface,interface>> of a building block that is
+intended to be used by other software rather than by people.
+An API defines the operations, data and behavior consumers
+can rely on, while hiding the implementation, either within
+a process (e.g. a library) or across a network (e.g. a web
+API).
+ 
+Since changes to an API can break consumers the owner does
+not control, APIs are designed deliberately and evolved with
+compatibility in mind.
+ 
+// end::EN[]
+ 
+// tag::DE[]
+==== API (Application Programming Interface)
+ 
+Eine <<term-interface,Schnittstelle>> eines Bausteins, die
+zur Nutzung durch andere Software und nicht durch Menschen
+gedacht ist. Eine API legt Operationen, Daten und Verhalten
+fest, auf die sich Konsumenten verlassen können, und
+verbirgt die Implementierung, entweder innerhalb eines
+Prozesses (z.B. eine Bibliothek) oder über ein Netzwerk
+hinweg (z.B. eine Web-API).
+ 
+Da Änderungen an einer API Konsumenten beeinträchtigen
+können, die der Eigentümer nicht kontrolliert, werden APIs
+bewusst entworfen und unter Beachtung der Kompatibilität
+weiterentwickelt.
+ 
+// end::DE[]
+ 
