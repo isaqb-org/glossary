@@ -231,6 +231,10 @@
         "de": "Kontextabgrenzung"
     },
     {
+        "en": "Contract testing",
+        "de": "Vertragstests"
+    },
+    {
         "en": "Coupling",
         "de":
         [
