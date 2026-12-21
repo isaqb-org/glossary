@@ -1,0 +1,34 @@
+[#term-api-economy]
+
+// tag::EN[]
+==== API Economy
+
+The exchange of value between organizations, partners and
+developers through APIs that are offered as products.
+Organizations expose data and capabilities through APIs to
+reach new channels and partners, and monetize them directly
+(e.g. usage-based pricing) or indirectly (e.g. through
+ecosystems).
+
+Treating APIs as products requires attention to their whole
+lifecycle: documentation, versioning, usage plans and
+support for consumers.
+
+// end::EN[]
+
+// tag::DE[]
+==== API-Ökonomie
+
+Der Austausch von Wert zwischen Organisationen, Partnern und
+Entwicklern über APIs, die als Produkte angeboten werden.
+Organisationen stellen Daten und Fähigkeiten über APIs
+bereit, um neue Kanäle und Partner zu erreichen, und
+monetarisieren diese direkt (z.B. nutzungsbasierte Preise)
+oder indirekt (z.B. über Ökosysteme).
+
+Die Behandlung von APIs als Produkte erfordert
+Aufmerksamkeit für ihren gesamten Lebenszyklus:
+Dokumentation, Versionierung, Nutzungspläne und
+Unterstützung der Konsumenten.
+
+// end::DE[]
