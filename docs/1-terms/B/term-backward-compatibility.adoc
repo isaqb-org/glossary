@@ -1,0 +1,30 @@
+[#term-backward-compatibility]
+
+// tag::EN[]
+==== Backward Compatibility
+
+Property of an interface or data format that allows a new
+version to be used by software built for an earlier version,
+without changes to that software. A change that preserves
+backward compatibility does not break existing consumers.
+
+See also forward compatibility. The terms are used
+inconsistently, depending on whether they are defined from
+the perspective of the provider or of the receiver.
+
+// end::EN[]
+
+// tag::DE[]
+==== Rückwärtskompatibilität
+
+Eigenschaft einer Schnittstelle oder eines Datenformats, die
+es erlaubt, eine neue Version mit Software zu nutzen, die
+für eine frühere Version gebaut wurde, ohne diese Software
+zu ändern. Eine Änderung, die Rückwärtskompatibilität
+bewahrt, beeinträchtigt bestehende Konsumenten nicht.
+
+Siehe auch Vorwärtskompatibilität. Die Begriffe werden
+uneinheitlich verwendet, je nachdem ob sie aus Sicht des
+Anbieters oder des Empfängers definiert werden.
+
+// end::DE[]
