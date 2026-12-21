@@ -1,0 +1,38 @@
+[#term-api-gateway]
+
+// tag::EN[]
+==== API Gateway
+
+Building block that is the single entry point for API
+consumers. It receives requests, routes them to backend
+services and handles cross-cutting concerns such as
+authentication, rate limiting, caching, monitoring and
+protocol translation. A specialization of the
+<<term-gateway,gateway>> pattern, often used in
+<<term-microservice,microservice>> architectures to hide the
+internal service structure from consumers.
+
+Risks are a single point of failure, a performance
+bottleneck and the tendency to accumulate business logic,
+which should remain in the services.
+
+// end::EN[]
+
+// tag::DE[]
+==== API Gateway
+
+Baustein, der als zentraler Einstiegspunkt für
+API-Konsumenten dient. Er nimmt Anfragen entgegen, leitet
+sie an Backend-Services weiter und übernimmt
+querschnittliche Aufgaben wie Authentifizierung,
+Ratenbegrenzung, Caching, Monitoring und
+Protokollübersetzung. Eine Spezialisierung des
+<<term-gateway,Gateway>>-Musters, oft in
+<<term-microservice,Microservice>>-Architekturen genutzt, um
+die interne Servicestruktur vor Konsumenten zu verbergen.
+
+Risiken sind ein Single Point of Failure, ein
+Performance-Engpass und die Tendenz, Fachlogik anzusammeln,
+die in den Services bleiben sollte.
+
+// end::DE[]
