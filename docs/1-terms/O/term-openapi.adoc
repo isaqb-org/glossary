@@ -1,0 +1,35 @@
+[#term-openapi]
+
+// tag::EN[]
+==== OpenAPI
+
+Specification for describing HTTP APIs in a machine- and
+human-readable format (YAML or JSON): paths and operations,
+parameters, request and response schemas and security
+schemes. Maintained by the OpenAPI Initiative, a Linux
+Foundation project, and formerly known as the Swagger
+specification.
+
+OpenAPI descriptions are used to generate documentation,
+client and server code, mocks and tests, and to validate
+requests and responses. See
+link:https://spec.openapis.org/oas/latest.html[the specification].
+
+// end::EN[]
+
+// tag::DE[]
+==== OpenAPI
+
+Spezifikation zur Beschreibung von HTTP-APIs in einem
+maschinen- und menschenlesbaren Format (YAML oder JSON):
+Pfade und Operationen, Parameter, Schemata für Anfragen und
+Antworten sowie Sicherheitsschemata. Wird von der OpenAPI
+Initiative, einem Projekt der Linux Foundation, gepflegt und
+war früher als Swagger-Spezifikation bekannt.
+
+OpenAPI-Beschreibungen werden genutzt, um Dokumentation,
+Client- und Servercode, Mocks und Tests zu generieren sowie
+Anfragen und Antworten zu validieren. Siehe
+link:https://spec.openapis.org/oas/latest.html[die Spezifikation].
+
+// end::DE[]
