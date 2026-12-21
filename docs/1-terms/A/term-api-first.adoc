@@ -1,0 +1,32 @@
+[#term-api-first]
+
+// tag::EN[]
+==== API First
+
+Approach in which the API is designed and described as a
+contract before it is implemented, and treated as a
+first-class artifact rather than a by-product of the
+implementation.
+
+The contract, often written in a description format such as
+OpenAPI or AsyncAPI, can be reviewed with stakeholders
+early, lets consumers and providers work in parallel (e.g.
+using mocks) and enables generating documentation and code.
+
+// end::EN[]
+
+// tag::DE[]
+==== API First
+
+Ansatz, bei dem die API als Vertrag entworfen und
+beschrieben wird, bevor sie implementiert wird, und als
+eigenständiges Artefakt statt als Nebenprodukt der
+Implementierung behandelt wird.
+
+Der Vertrag, oft in einem Beschreibungsformat wie OpenAPI
+oder AsyncAPI formuliert, kann früh mit Stakeholdern geprüft
+werden, erlaubt Konsumenten und Anbietern paralleles
+Arbeiten (z.B. mit Mocks) und ermöglicht die Generierung von
+Dokumentation und Code.
+
+// end::DE[]
