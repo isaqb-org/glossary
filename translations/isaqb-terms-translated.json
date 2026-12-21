@@ -126,6 +126,10 @@
         "de": "Verfügbarkeit"
     },
     {
+        "en": "Backward compatibility",
+        "de": "Rückwärtskompatibilität"
+    },
+    {
         "en": "Bounded Context",
         "de": "Kontextgrenze"
     },
