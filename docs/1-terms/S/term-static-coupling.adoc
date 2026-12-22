@@ -1,0 +1,20 @@
+[#term-static-coupling]
+
+// tag::EN[]
+==== Static Coupling
+
+Static <<term-coupling>> refers to the way building blocks are connected together at the source-code level.
+
+See <<term-dynamic-coupling>>, <<ref-ford-2021>>, <<ref-khononov-2024>>.
+
+// end::EN[]
+
+// tag::DE[]
+
+==== Statische Kopplung
+
+Statische <<term-coupling>> bezieht sich auf die Art, wie Bausteine auf der Quelltext-Ebene miteinander verbunden sind.
+
+Siehe <<term-dynamic-coupling>>, <<ref-ford-2021>>, <<ref-khononov-2024>>.
+
+// end::DE[]
