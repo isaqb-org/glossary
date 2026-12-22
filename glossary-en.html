@@ -14,8 +14,8 @@
 <div id="header">
 <h1>iSAQB® Glossary of Software Architecture Terminology</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.19-1-EN,</span>
-<span id="revdate">20261219</span>
+<span id="revnumber"> 2026.12.22-1-EN,</span>
+<span id="revdate">20261222</span>
 </div>
 <div id="toc" class="toc2">
 <div id="toctitle">Table of Contents</div>
@@ -1530,6 +1530,15 @@ See <a href="#ref-evans-2004">[Evans 2004]</a>.</p>
 <h4 id="term-drawing-tool">Drawing Tool</h4>
 <div class="paragraph">
 <p>A tool to create drawings that can be used in architecture documentation. Example: MS Visio, OmniGraffle, PowerPoint, etc. Drawing tools treat each drawing as a separate thing, this causes maintenance overhead when updating an element of the architecture that is shown in several diagrams (as opposed to a <a href="#term-modeling-tool">Modeling Tool</a>).</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-dynamic-coupling">Dynamic Coupling</h4>
+<div class="paragraph">
+<p>Dynamic <a href="#term-coupling">Coupling</a> refers to the run-time relationships between the building blocks, or how functionalities in different building blocks affect each other during execution.</p>
+</div>
+<div class="paragraph">
+<p>See <a href="#term-static-coupling">Static Coupling</a>, <a href="#ref-ford-2021">[Ford+2021]</a>, <a href="#ref-khononov-2024">[Khononov 2024]</a>.</p>
 </div>
 </div>
 </div>
@@ -3524,6 +3533,15 @@ or execution.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-static-coupling">Static Coupling</h4>
+<div class="paragraph">
+<p>Static <a href="#term-coupling">Coupling</a> refers to the way building blocks are connected together at the source-code level.</p>
+</div>
+<div class="paragraph">
+<p>See <a href="#term-dynamic-coupling">Dynamic Coupling</a>, <a href="#ref-ford-2021">[Ford+2021]</a>, <a href="#ref-khononov-2024">[Khononov 2024]</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-strategy">Strategy</h4>
 <div class="paragraph">
 <p>Design pattern for defining a family of algorithms, encapsulate each one, and make them
@@ -5391,7 +5409,10 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 <div class="ulist bibliography">
 <ul class="bibliography">
 <li>
-<p><a id="ref-ford-2017"></a>[Ford+2017] Neil Ford, Rebecca Parsons, Patrick Kua: Building Evolutionary Architectures: Support Constant Change. OReilly 2017</p>
+<p><a id="ref-ford-2017"></a>[Ford+2017] Neil Ford, Rebecca Parsons, Patrick Kua: Building Evolutionary Architectures: Support Constant Change. OReilly 2017.</p>
+</li>
+<li>
+<p><a id="ref-ford-2021"></a>[Ford+2021] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: <em>Software Architecture: The Hard Parts</em>, O_Reilly 2021.</p>
 </li>
 </ul>
 </div>
@@ -5446,6 +5467,9 @@ A classic on design patterns.</p>
 <ul class="bibliography">
 <li>
 <p><a id="ref-kazman-1996"></a>[Kazman+1996] Kazman, R., Abowd, G., Bass, L., &amp; Clements, P.: <em>Scenario-based analysis of software architecture</em>, IEEE software, 13(6), 47-55, 1996.</p>
+</li>
+<li>
+<p><a id="ref-khononov-2024"></a>[Khononov 2024] Khononov, V.: <em>Balancing Coupling in Software Design</em>, Pearson, 2021.</p>
 </li>
 <li>
 <p><a id="kruchten"></a>[Kruchten 1995] Kruchten, P.: Architectural Blueprints – The 4-1 View Model of Architecture. IEEE Software November 1995; 12(6), p. 42-50.</p>
@@ -5779,8 +5803,8 @@ their cause:</p>
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.19-1-EN<br>
-Last updated 2026-12-19 10:23:36 UTC
+ 2026.12.22-1-EN<br>
+Last updated 2026-12-22 13:52:08 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
