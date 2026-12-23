@@ -6,16 +6,16 @@
 ====
 **Contributions are welcome**
 
-In case find errors, omissions or typos, or want to contribute additional content -
+In case you find errors, omissions or typos, or want to contribute additional content -
 please feel free to do this via one of the following ways:
 
-- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository]
+- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository].
 - Fork the repository and create a pull request.
 
 Your input is highly appreciated by the authors.
 
 ====
-*+Writing an entry**
+**Writing an entry**
 
 The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
 Therefore, each entry should at least provide a complete and precise definition of the respective term.
@@ -68,16 +68,107 @@ If you want to add your opinion or comment to any term in the glossary, please u
 ====
 Comment (Gernot Starke)
 
+The tiny differences found in literature regarding this term often don’t matter in real-life.
+Wrapping a component or building-block shall have a clear semantics within a single software system.
+====
+
 ----
+
+This will yield the following output:
+
+[NOTE]
+====
+Comment (Gernot Starke)
 
 The tiny differences found in literature regarding this term often don’t matter in real-life.
 Wrapping a component or building-block shall have a clear semantics within a single software system.
 ====
 
-This will yield the following output:
+// end::EN[]
 
-image::admonition-sample.png[Admonition sample]
+// tag::DE[]
+
+=== Beiträge
+
+[TIP]
+====
+**Beiträge sind willkommen**
+
+Falls Du Fehler, Auslassungen oder Tippfehler findest, or falls Du neue Inhalte beitragen möchtest, bitten wir Dich darum, dies auf eine der folgenden Weisen zu tun:
+
+- Öffne ein Issue in unserem https://github.com/isaqb-org/glossary/issues[GitHub-Repository].
+- Forke das Repository und mache einen Pull-Request.
+
+Die Autor:innen freuen sich übver Deinen Input.
 
 ====
+**Einträge schreiben**
 
-// end::EN[]
+Der Glossar soll als maßgebliche Quelle für Terminologie innnerhalb des iSAQB dienen.
+Aus diesem Grund sollte jeder Eintrag mindestens eine vollständige und präzise Definition des jeweiligen Begriffs enthalten.
+Wenn immer es möglich ist, sollte die Definition konsistent mit etablierter Verwendung innerhalb der Softwarearchitektur-Community sein.
+
+====
+**Sprachen**
+
+Jede Eintrag eines Begriffs sollte eine englische und eine deutsche Definition enthalten.
+Falls Du nicht in der Lage ist, den Eintrag in einer bestimmte Sprache zu formulieren, bitte um Hilfe im Pull-Request.
+
+====
+**Quellen**
+
+Idealerweiser sollte jede Definition in jedem Eintrag durch eine maßgebliche Quelle unterstützt werden.
+Je weitläufiger anerkannt und akzeptiert die Quelle innerhalb der Softwarearchitektur-Community ist, desto besser.
+Stelle Dir die folgenden Fragen:
+
+- Gibt es einen nationalen oder internationalen Standard, der den Begriff definiert?
+- Gibt es ein Buch einer anerkannten Autorität des Gebiets, der den Begriff definiert oder erklärt?
+- Gibt es einen Eintrag für den Begriff im https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB-] oder im https://cpre.ireb.org/en/downloads-and-resources/glossary[iSTQB-]-Glossar?
+- Gibt es einen oft zitierten Blog-Post oder anderen Web-Content?
+  (Idealerweise einen, der nicht primär Marketing-Material ist.)
+
+Für Bücher und Standards, füge einen entsprechenden Eintrag in den Quellenangaben-Abschnitt ein und verlinke ihn im Glossar-Eintrag.
+
+Falls es keine passenden anerkannte Quelle verfügbar ist, kann immer noch einen Glossar-Eintrag geschrieben werden.
+In solchen Fällen sind die Beitragenden aufgerufen, aktiv Rückmeldung  von der Softwarearchitektur-Community einzuholen.
+
+====
+**Ausschau halten**
+
+- Ist Deine Definition spezifisch zu einer speziellen Domäne oder einem Kontext?
+  Falls ja, identifiziere sie.
+- Gibt es Definitionen, die zueinander in Konflikt stehen?
+  Falls ja, notiere dies zusammen mit einer kurzen Beschreibung des Konflikts.
+
+====
+**Persönliche Meinung und Kommentare**
+
+Weil der Glossar eine gemeinschaftliche Arbeit mit mehreren Autor:innen ist, können persönliche Meinungen oder Kommentare aufgenommen werden, um zusätzlichen Kontext oder eine breitere Perspektive bei spezifischen Definitionen zu eröffnen.
+
+Sole Meinungen und Kommentare sollten klar von den offiziellen Definitionen abgesetzt und den jeweiligen Autor:innen zugeordnet werden.
+
+Falls Du Deine Meinung oder einen Kommentar zu einem Eintrag im Glossar hinzufügen möchtest, benutze das AsciiDoc-"admonition"-Feature wie folgt:
+
+[source,asciidoc]
+----
+[NOTE]
+====
+Kommentar (Gernot Starke)
+
+Die winzigen Unterschiede, die sich in der Literatur zu diesem Terminus finden, spielen im richtigen Leben oft keine Rolle.
+Eine Komponente oder einen Baustein einzuwickeln, sollte innerhalb eines einzelnen Softwaresystems eine klare Semantik haben.
+====
+
+----
+
+Das wird den folgenden Output erzeugen:
+
+[NOTE]
+====
+Kommentar (Gernot Starke)
+
+Die winzigen Unterschiede, die sich in der Literatur zu diesem Terminus finden, spielen im richtigen Leben oft keine Rolle.
+Eine Komponente oder einen Baustein einzuwickeln, sollte innerhalb eines einzelnen Softwaresystems eine klare Semantik haben.
+====
+
+// end::DE[]
