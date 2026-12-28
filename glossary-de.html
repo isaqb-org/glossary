@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossar für Begriffe rund um Softwarearchitektur</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.28-5-DE,</span>
+<span id="revnumber"> 2026.12.28-6-DE,</span>
 <span id="revdate">20261228</span>
 </div>
 <div id="toc" class="toc2">
@@ -2246,6 +2246,23 @@ Kann in objektorientierten Sprachen durch Schnittstellenvererbung, allgemeiner a
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-openapi">OpenAPI</h4>
+<div class="paragraph">
+<p>Spezifikation zur Beschreibung von HTTP-APIs in einem
+maschinen- und menschenlesbaren Format (YAML oder JSON):
+Pfade und Operationen, Parameter, Schemata für Anfragen und
+Antworten sowie Sicherheitsschemata. Wird von der OpenAPI
+Initiative, einem Projekt der Linux Foundation, gepflegt und
+war früher als Swagger-Spezifikation bekannt.</p>
+</div>
+<div class="paragraph">
+<p>OpenAPI-Beschreibungen werden genutzt, um Dokumentation,
+Client- und Servercode, Mocks und Tests zu generieren sowie
+Anfragen und Antworten zu validieren. Siehe
+<a href="https://spec.openapis.org/oas/latest.html">die Spezifikation</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-owasp">OWASP</h4>
 <div class="paragraph">
 <p>Das <strong>Open Web Application Security Project</strong> ist eine 2001
@@ -3371,6 +3388,27 @@ eine Prozedur in einem anderen Adressraum auszuführen
 Die Kommunikation erfolgt dabei so, also ob es sich um einen lokalen Prozeduraufruf handelt.
 Dabei wird die Komplexität der Netzwerkkommunikation versteckt.
 RPC wird häufig in verteilten Systemen und Netzwerkanwendungen eingesetzt.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-rest">REST</h4>
+<div class="paragraph">
+<p>Representational State Transfer: ein Architekturstil für
+verteilte Hypermedia-Systeme, eingeführt von Roy Fielding in
+seiner
+<a href="https://ics.uci.edu/~fielding/pubs/dissertation/top.htm">Dissertation von 2000</a>.
+Seine Randbedingungen sind Client-Server, Zustandslosigkeit,
+Cache-Fähigkeit, eine einheitliche Schnittstelle
+(Identifikation von Ressourcen, Manipulation über
+Repräsentationen, selbstbeschreibende Nachrichten,
+Hypermedia als Motor des Anwendungszustands), ein
+mehrschichtiges System und optional Code on Demand.</p>
+</div>
+<div class="paragraph">
+<p>In der Praxis werden "REST" oder "RESTful" oft für jede
+HTTP-basierte API rund um Ressourcen verwendet, auch wenn
+sie nicht alle Randbedingungen erfüllt, insbesondere
+Hypermedia.</p>
 </div>
 </div>
 <div class="sect3">
@@ -6158,8 +6196,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.28-5-DE<br>
-Last updated 2026-12-28 11:59:38 UTC
+ 2026.12.28-6-DE<br>
+Last updated 2026-12-28 12:01:47 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
