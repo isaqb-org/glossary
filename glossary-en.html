@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossary of Software Architecture Terminology</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.28-1-EN,</span>
+<span id="revnumber"> 2026.12.28-2-EN,</span>
 <span id="revdate">20261228</span>
 </div>
 <div id="toc" class="toc2">
@@ -486,6 +486,22 @@ Is a sub-characteristic of: <a href="#term-maintainability-quality-attribute">ma
 </div>
 <div class="paragraph">
 <p>Refer to <a href="#ref-iso-25010">[ISO-25010]</a>.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-api">API (Application Programming Interface)</h4>
+<div class="paragraph">
+<p>An <a href="#term-interface">interface</a> of a building block that is
+intended to be used by other software rather than by people.
+An API defines the operations, data and behavior consumers
+can rely on, while hiding the implementation, either within
+a process (e.g. a library) or across a network (e.g. a web
+API).</p>
+</div>
+<div class="paragraph">
+<p>Since changes to an API can break consumers the owner does
+not control, APIs are designed deliberately and evolved with
+compatibility in mind.</p>
 </div>
 </div>
 <div class="sect3">
@@ -4047,6 +4063,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <td class="tableblock halign-left valign-top"><p class="tableblock">Analysierbarkeit</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">API (Application Programming Interface)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Programmierschnittstelle (API)</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Approach</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Ansatz</p></td>
 </tr>
@@ -5168,6 +5188,10 @@ from German to English.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Principle</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Programmierschnittstelle (API)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">API (Application Programming Interface)</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Qualitätseigenschaft</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Quality attribute, Quality characteristic, Quality feature</p></td>
 </tr>
@@ -5828,8 +5852,8 @@ their cause:</p>
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.28-1-EN<br>
-Last updated 2026-12-28 08:16:17 UTC
+ 2026.12.28-2-EN<br>
+Last updated 2026-12-28 08:17:12 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
