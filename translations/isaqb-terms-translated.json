@@ -424,6 +424,10 @@
         "de": "Lernziel"
     },
     {
+        "en": "LLM (Large Language Model)",
+        "de": "Großes Sprachmodell (LLM)"
+    },
+    {
         "en": "Maintainability",
         "de": "Wartbarkeit"
     },
