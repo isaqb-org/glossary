@@ -22,9 +22,9 @@ This repository contains the sources for the published version of the iSAQB® gl
 * PDF document in https://public.isaqb.org/glossary/glossary-de.pdf[German] and https://public.isaqb.org/glossary/glossary-en.pdf[English] with nice cover
 * HTML document in https://public.isaqb.org/glossary/glossary-de.html[German] and https://public.isaqb.org/glossary/glossary-en.html[English]
 
-We also keep our reference translations, currently between English <-> German, these are generated from a JSON document into the AsciiDoc book source.
+We also keep our reference translations, currently between English <-> German, these are generated from a JSON document into the AsciiDoc source.
 
-This book is made possible by *collaborative effort* of the Glossary Working Group of the http://isaqb.org[iSAQB® e.V.].
+This glossary is made possible by *collaborative effort* of the Glossary Working Group of the http://isaqb.org[iSAQB® e.V.].
 It's intended to support the work of the iSAQB® and the software architecture community in general.
 
 == Contributing
@@ -122,7 +122,7 @@ Currently, the content is maintained the Glossary Working Group from the http://
 
 == License
 
-This book is licensed under a https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 International License].
+This glossary is licensed under a https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 International License].
 
 image::./images/cc-by.png[CC BY 4.0]
 

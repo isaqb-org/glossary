@@ -4,7 +4,7 @@
 
 image::0-preamble/cc-by.png[]
 
-This book is licensed under a link:https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 International License].
+This glossary is licensed under a link:https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 International License].
 The following is only a brief summary and no substitution for the real license.
 
 The **CC BY 4.0** license means that you might:
@@ -28,7 +28,7 @@ You must:
 
 image::0-preamble/cc-by.png[]
 
-Dieses Buch ist unter der  link:https://creativecommons.org/licenses/by/4.0/[Creative Commons Namensnennung 4.0 International] lizenziert. Der folgende Text ist eine kurze Zusammenfassung und kein Ersatz für die vollständige Lizenz.
+Dieses Glossar ist unter der link:https://creativecommons.org/licenses/by/4.0/[Creative Commons Namensnennung 4.0 International] lizenziert. Der folgende Text ist eine kurze Zusammenfassung und kein Ersatz für die vollständige Lizenz.
 
 Die **CC BY 4.0** Lizenz erlaubt Ihnen Folgendes:
 
