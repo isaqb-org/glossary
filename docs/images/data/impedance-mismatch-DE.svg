@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="350" viewBox="0 0 780 350" role="img">
+<title>Object-Relational Impedance Mismatch</title>
+<rect x="0" y="0" width="780" height="350" fill="#ffffff"/>
+<text x="170" y="24" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Objekte im Hauptspeicher</text>
+<text x="170" y="44" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">verschachtelt, über Referenzen verbunden</text>
+<text x="585" y="24" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Tabellen in der Datenbank</text>
+<text x="585" y="44" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">flach, über Schlüsselwerte verbunden</text>
+<rect x="20" y="150" width="300" height="145" rx="8" ry="8" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="20" y="150" width="300" height="26" rx="8" ry="8" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="170" y="168" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Bestellung</text>
+<text x="34" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Datum: 2026-12-01</text>
+<rect x="90" y="60" width="160" height="52" rx="8" ry="8" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="90" y="60" width="160" height="26" rx="8" ry="8" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="170.0" y="78" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Kunde</text>
+<text x="100" y="104" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Name: Ada</text>
+<polyline points="170,150 170,122" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="170,112 165,122 175,122" fill="#222222"/>
+<rect x="34" y="210" width="131" height="72" rx="8" ry="8" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="34" y="210" width="131" height="26" rx="8" ry="8" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="99.5" y="228" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Position</text>
+<text x="44" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Lampe</text>
+<text x="44" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Menge: 2</text>
+<rect x="175" y="210" width="131" height="72" rx="8" ry="8" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="175" y="210" width="131" height="26" rx="8" ry="8" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="240.5" y="228" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Position</text>
+<text x="185" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Tisch</text>
+<text x="185" y="274" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Menge: 1</text>
+<polyline points="352,195 388,195" fill="none" stroke="#222222" stroke-width="4"/>
+<polyline points="352,209 388,209" fill="none" stroke="#222222" stroke-width="4"/>
+<polyline points="360,222 380,182" fill="none" stroke="#222222" stroke-width="4"/>
+<text x="430" y="77" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="start" font-weight="bold">customer</text>
+<rect x="430" y="84" width="160" height="48" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="430" y="84" width="160" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="437" y="101" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">id</text>
+<text x="437" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">7</text>
+<polyline points="480,84 480,132" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="487" y="101" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">name</text>
+<text x="487" y="125" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Ada</text>
+<text x="430" y="161" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="start" font-weight="bold">orders</text>
+<rect x="430" y="168" width="270" height="48" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="430" y="168" width="270" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="437" y="185" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">id</text>
+<text x="437" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">42</text>
+<polyline points="480,168 480,216" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="487" y="185" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">date</text>
+<text x="487" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">2026-12-01</text>
+<polyline points="590,168 590,216" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="597" y="185" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">customer_id</text>
+<text x="597" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">7</text>
+<text x="430" y="263" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="start" font-weight="bold">order_line</text>
+<rect x="430" y="270" width="300" height="72" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="430" y="270" width="300" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<polyline points="430,318 730,318" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="437" y="287" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">id</text>
+<text x="437" y="311" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">1</text>
+<text x="437" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">2</text>
+<polyline points="470,270 470,342" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="477" y="287" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">order_id</text>
+<text x="477" y="311" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">42</text>
+<text x="477" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">42</text>
+<polyline points="550,270 550,342" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="557" y="287" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">product</text>
+<text x="557" y="311" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Lampe</text>
+<text x="557" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">Tisch</text>
+<polyline points="640,270 640,342" fill="none" stroke="#9a5b13" stroke-width="0.75"/>
+<text x="647" y="287" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start" font-weight="bold">quantity</text>
+<text x="647" y="311" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">2</text>
+<text x="647" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">1</text>
+<polyline points="700,204 745,204 745,120 600,120" fill="none" stroke="#9a5b13" stroke-width="1.5"/>
+<polygon points="590,120 600,115 600,125" fill="#9a5b13"/>
+<polyline points="510,270 510,234 415,234 415,204 420,204" fill="none" stroke="#9a5b13" stroke-width="1.5"/>
+<polygon points="430,204 420,199 420,209" fill="#9a5b13"/>
+</svg>

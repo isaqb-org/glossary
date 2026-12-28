@@ -15,6 +15,7 @@ This section contains references that are cited in the glossary or one of the cu
 **A**
 
 - [[[ref-abughazala-2026, Abughazala+2026]]] Abughazala, Moamin/Sharaf, Mohammad/Muccini, Henry: _Architecting data-intensive applications: From architectural design to data quality_, Information and Software Technology, vol. 196, August 2026, Art. no. 108156. <https://doi.org/10.1016/j.infsof.2026.108156>
+- [[[ref-ambler-mismatch, Ambler]]] Ambler, Scott W.: _Overcoming The Object-Relational Impedance Mismatch_, Agile Data, online: <https://agiledata.org/essays/impedanceMismatch.html>
 - [[[ref-anderson-2008, Anderson 2008]]] Ross Anderson, Security Engineering - A Guide to Building Dependable Distributed Systems, 2nd edition 2008, John Wiley & Sons.
 One of the most comprehensive books about information security available.
 

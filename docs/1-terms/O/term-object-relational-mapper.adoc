@@ -5,8 +5,10 @@
 
 Library or framework that maps between the objects of a program and the tables of a relational database, e.g. JPA/Hibernate or Entity Framework.
 
-An ORM reduces the code needed to bridge the differences between the two models (_object-relational impedance mismatch_), but does not eliminate these differences.
+An ORM reduces the code needed to bridge the differences between the two models (see <<term-impedance-mismatch>>), but does not eliminate these differences.
 Typical risks are excessive <<term-coupling>> between code and database <<term-schema>>, and performance problems, e.g. due to lazy loading and N+1 queries.
+
+image::data/orm-mapping-EN.svg[An ORM maps classes and attributes of a program to tables and columns and generates the SQL to load and save objects,width=90%]
 
 See <<ref-fowler-2003>> for the underlying patterns, such as Data Mapper, Active Record, and Lazy Load.
 
@@ -17,8 +19,10 @@ See <<ref-fowler-2003>> for the underlying patterns, such as Data Mapper, Active
 
 Bibliothek oder Framework zur Abbildung zwischen den Objekten eines Programms und den Tabellen einer relationalen Datenbank, z.B. JPA/Hibernate oder Entity Framework.
 
-Ein ORM reduziert den Code, der zur Überbrückung der Unterschiede zwischen beiden Modellen (_Object-Relational Impedance Mismatch_) nötig ist, beseitigt diese Unterschiede jedoch nicht.
+Ein ORM reduziert den Code, der zur Überbrückung der Unterschiede zwischen beiden Modellen (siehe <<term-impedance-mismatch>>) nötig ist, beseitigt diese Unterschiede jedoch nicht.
 Typische Risiken sind übermäßige <<term-coupling>> zwischen Code und Datenbankschema (siehe <<term-schema>>) sowie Performance-Probleme, z.B. durch Lazy Loading und N+1-Queries.
+
+image::data/orm-mapping-DE.svg[Ein ORM bildet Klassen und Attribute eines Programms auf Tabellen und Spalten ab und erzeugt das SQL zum Laden und Speichern von Objekten,width=90%]
 
 Siehe <<ref-fowler-2003>> für die zugrunde liegenden Muster wie Data Mapper, Active Record und Lazy Load.
 
