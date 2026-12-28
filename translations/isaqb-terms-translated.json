@@ -122,6 +122,10 @@
         "de": "Angriffsbäume"
     },
     {
+        "en": "Attribute",
+        "de": "Attribut"
+    },
+    {
         "en": "Authenticity",
         "de": "Authentifizierbarkeit"
     },
@@ -253,6 +257,18 @@
     {
         "en": "Curriculum",
         "de": "Lehrplan"
+    },
+    {
+        "en": "Data Architecture",
+        "de": "Datenarchitektur"
+    },
+    {
+        "en": "Data Model",
+        "de": "Datenmodell"
+    },
+    {
+        "en": "Data Modeling",
+        "de": "Datenmodellierung"
     },
     {
         "en": "Decomposition",
@@ -501,6 +517,10 @@
         "de": "Benachrichtigung"
     },
     {
+        "en": "Object-Relational Mapper (ORM)",
+        "de": "Objekt-relationaler Mapper (ORM)"
+    },
+    {
         "en": "Objective",
         "de": "Ziel"
     },
@@ -669,6 +689,10 @@
         ]
     },
     {
+        "en": "Serialization",
+        "de": "Serialisierung"
+    },
+    {
         "en": "Skill",
         "de":
         [
@@ -679,6 +703,10 @@
     {
         "en": "Specification (of software architecture)",
         "de": "Beschreibung (von Softwarearchitektur)"
+    },
+    {
+        "en": "Storage Model",
+        "de": "Speichermodell"
     },
     {
         "en": "Structure",
