@@ -52,6 +52,7 @@ A classic on design patterns.
 
 - [[[hargis,Hargis+2004]]] Hargis, Gretchen et al.: Quality Technical Information: A Handbook for Writers and Editors. Prentice Hall, IBM Press, 2004.
 - [[[hofmeister, Hofmeister+2000]]] Hofmeister, Christine/Nord, Robert/Soni, Dilip]]]: _Applied Software Architecture,_ 1st edition, Addison-Wesley, 1999
+- [[[ref-hohpe-2003, Hohpe+2003]]] Hohpe, Gregor/Woolf, Bobby: _Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions_, Addison-Wesley, 2003. Pattern catalog online: <https://www.enterpriseintegrationpatterns.com/>
 - [[[hombergs,Hombergs 2024]]] Hombergs, Tom: Get Your Hands Dirty on Clean Architecture, Packt, 2nd edition 2024.
 
 **I**
