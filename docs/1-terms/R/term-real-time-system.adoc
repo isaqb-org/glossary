@@ -1,0 +1,69 @@
+[#term-real-time-system]
+
+// tag::EN[]
+==== Real-Time System
+
+System whose correctness depends not only on the results it computes, but also on the time at which these results are available (based on <<ref-kopetz-2022>>).
+
+Real-time does not mean "as fast as possible", but "reliably within the required time". A heating control that has to respond within ten seconds can be a real-time system. A very fast web application without guaranteed response times is not.
+
+*Types*
+
+Real-time systems are distinguished by what happens if a deadline is missed:
+
+[cols="1,3,3",options="header"]
+|===
+| Type | Consequence of a missed deadline | Example
+| Hard | Can be catastrophic, so deadlines must be met under all specified conditions | Airbag control, flight control
+| Firm | The result is worthless, but no serious damage occurs | Visual inspection on a conveyor belt: the part has already passed
+| Soft | The result loses value, but remains useful | Video conference, display of current measurements
+|===
+
+*Consequences for the architecture*
+
+* What matters is the worst case, not the average. The execution times of all parts involved must be bounded and predictable.
+* Mechanisms with unpredictable delays are problematic in time-critical parts, for example garbage collection, dynamic memory allocation, or networks without guaranteed transmission times.
+* Special means are often used, such as real-time operating systems, priority-based or time-triggered scheduling, and a separation of time-critical from other parts.
+* Time requirements should be specified with concrete figures, for example as <<term-scenario,scenarios>>, and verified on the target hardware.
+
+Many <<term-embedded-systems,embedded systems>> are real-time systems, but not all of them.
+
+In everyday language, "real-time" often just means "very up to date" or "without noticeable delay", as in "real-time analytics". This usually does not involve guaranteed deadlines.
+
+See also <<term-latency,latency>>, <<term-time-behaviour-quality-attribute,time behaviour>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Echtzeitsystem
+
+System, dessen Korrektheit nicht nur von den berechneten Ergebnissen abhängt, sondern auch vom Zeitpunkt, zu dem diese Ergebnisse vorliegen (nach <<ref-kopetz-2022>>).
+
+Echtzeit bedeutet nicht "so schnell wie möglich", sondern "zuverlässig innerhalb der geforderten Zeit". Eine Heizungssteuerung, die innerhalb von zehn Sekunden reagieren muss, kann ein Echtzeitsystem sein. Eine sehr schnelle Webanwendung ohne garantierte Antwortzeiten ist keines.
+
+*Arten*
+
+Echtzeitsysteme werden danach unterschieden, was bei einer verpassten Frist geschieht:
+
+[cols="1,3,3",options="header"]
+|===
+| Art | Folge einer verpassten Frist | Beispiel
+| Hart (hard) | Kann katastrophal sein, daher müssen Fristen unter allen spezifizierten Bedingungen eingehalten werden | Airbagsteuerung, Flugsteuerung
+| Fest (firm) | Das Ergebnis ist wertlos, es entsteht aber kein schwerer Schaden | Sichtprüfung am Fließband: Das Teil ist schon vorbei
+| Weich (soft) | Das Ergebnis verliert an Wert, bleibt aber nützlich | Videokonferenz, Anzeige aktueller Messwerte
+|===
+
+*Folgen für die Architektur*
+
+* Entscheidend ist der ungünstigste Fall, nicht der Durchschnitt. Die Ausführungszeiten aller beteiligten Teile müssen begrenzt und vorhersagbar sein.
+* Mechanismen mit unvorhersehbaren Verzögerungen sind in zeitkritischen Teilen problematisch, zum Beispiel Garbage Collection, dynamische Speicherverwaltung oder Netzwerke ohne garantierte Übertragungszeiten.
+* Oft kommen besondere Mittel zum Einsatz, etwa Echtzeitbetriebssysteme, prioritäts- oder zeitgesteuertes Scheduling und die Trennung zeitkritischer von anderen Teilen.
+* Zeitanforderungen sollten mit konkreten Zahlen beschrieben werden, zum Beispiel als <<term-scenario,Szenarien>>, und auf der Zielhardware überprüft werden.
+
+Viele <<term-embedded-systems,eingebettete Systeme>> sind Echtzeitsysteme, aber nicht alle.
+
+Umgangssprachlich heißt "Echtzeit" oft nur "sehr aktuell" oder "ohne spürbare Verzögerung", etwa bei "Echtzeitanalysen". Garantierte Fristen sind damit meist nicht verbunden.
+
+Siehe auch <<term-latency,Latenz>>, <<term-time-behaviour-quality-attribute,Zeitverhalten>>.
+
+// end::DE[]
