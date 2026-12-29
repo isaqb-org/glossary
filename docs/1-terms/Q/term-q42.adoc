@@ -1,0 +1,101 @@
+[#term-q42]
+
+// tag::EN[]
+==== Q42 (arc42 Quality Model)
+
+Open-source <<term-quality-model,quality model>> for software and systems, published by the <<term-arc42>> project.
+It describes itself as "a simple, pragmatic yet effective approach to product and system quality" (link:https://quality.arc42.org/articles/arc42-quality-model[The arc42 Quality Model]).
+
+Q42 has nine top-level dimensions, written as adjectives:
+
+_efficient_, _flexible_, _maintainable_, _operable_, _reliable_, _safe_, _secure_, _suitable_, _usable_
+
+The dimensions are used as tags (labels). Each specific <<term-quality-characteristic,quality characteristic>> has one or more of them.
+Availability, for example, is tagged both _reliable_ and _usable_.
+
+*Domain language*
+
+"Q42 helps you specify quality requirements for your system. The site uses five connected concepts: dimensions, characteristics, requirements, approaches, and standards." (<<ref-q42-how-to>>)
+
+.Domain language of Q42 (source: <<ref-q42-how-to>>, quoted with permission from the authors)
+image::q42/q42-domain-language.png[Q42 domain language: quality is structured into nine dimensions and described by characteristics, which are specified by example requirements, improved by approaches, and related to standards,width=100%]
+
+The website explains the terms as follows (<<ref-q42-how-to>>, quoted with permission from the authors):
+
+[cols="1,3",options="header"]
+|===
+| Term | Explanation
+| *Dimension* | "Our top-level dimensions (#flexible, #maintainable, #efficient, #reliable etc.). Find the full list plus the mapping to qualities link:https://quality.arc42.org/dimensions/[here]. These terms are abstract, and will be interpreted individually by different stakeholders. They can be used as starting points, but need to be detailed. Q42 relates each of these dimensions to [...] different specific quality characteristics. The dimensions intentionally overlap and are not orthogonal."
+| Specific *Quality Characteristic* | "The detailed and specific terms, like accessibility, accountability, accuracy etc. [...] These terms are usually well-defined, but need examples or acceptance criteria to really help in developing systems." (link:https://quality.arc42.org/qualities/[list of all characteristics])
+| *Stakeholder* | "People, roles or organizations that need, want or require certain quality link:https://quality.arc42.org/requirements/[requirements] for their systems."
+| *Examples* | "These are the specific requirements stakeholders have for a system or product, often expressed in the form of quality scenarios. They should facilitate stakeholder communication by enabling a common understanding of the _good enough_." (link:https://quality.arc42.org/requirements/[list of all examples])
+| *Acceptance criterion* | "What does _good enough_ mean with respect to a specific quality."
+| *Approach* | "How to achieve one or several qualities."
+| *Standard* | "Numerous international standards describe/prescribe/care about certain aspects of quality. Important ones are ISO-25000:2023, ISO-27001 or MISRA."
+|===
+
+*Comparison with ISO 25010*
+
+[cols="1,2,2",options="header"]
+|===
+| | Q42 | <<term-iso-25010>>
+| Structure | Tags that overlap by design | Tree: each subcharacteristic belongs to exactly one characteristic
+| Content | Definitions, examples of quality requirements, and solution approaches | Definitions
+| Status | Open-source, maintained by a community | International standard
+|===
+
+Like every quality model, Q42 provides a vocabulary and a checklist. The specific requirements for a system still have to be worked out with its stakeholders, for example as quality <<term-scenario,scenarios>>.
+
+See <<ref-q42>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Q42 (arc42-Qualitätsmodell)
+
+Quelloffenes <<term-quality-model,Qualitätsmodell>> für Software und Systeme, veröffentlicht vom Projekt <<term-arc42>>.
+Es beschreibt sich selbst als "einfachen, pragmatischen und dennoch wirksamen Ansatz für Produkt- und Systemqualität" (link:https://quality.arc42.org/articles/arc42-quality-model[The arc42 Quality Model], aus dem Englischen übersetzt).
+
+Q42 hat neun Dimensionen auf oberster Ebene, die als Adjektive formuliert sind:
+
+_efficient_ (effizient), _flexible_ (flexibel), _maintainable_ (wartbar), _operable_ (betreibbar), _reliable_ (zuverlässig), _safe_ (gefahrlos), _secure_ (sicher), _suitable_ (geeignet), _usable_ (benutzbar)
+
+Die Dimensionen dienen als Tags (Etiketten). Jedes spezifische <<term-quality-characteristic,Qualitätsmerkmal>> trägt eines oder mehrere davon.
+Verfügbarkeit ist beispielsweise sowohl mit _reliable_ als auch mit _usable_ gekennzeichnet.
+
+*Domänensprache*
+
+"Q42 hilft dabei, Qualitätsanforderungen für ein System zu spezifizieren. Die Website verwendet fünf miteinander verbundene Konzepte: Dimensionen, Merkmale, Anforderungen, Lösungsansätze und Standards." (<<ref-q42-how-to>>, aus dem Englischen übersetzt)
+
+.Domänensprache von Q42 (Quelle: <<ref-q42-how-to>>, mit Genehmigung der Autor:innen zitiert)
+image::q42/q42-domain-language.png[Domänensprache von Q42: Qualität ist in neun Dimensionen gegliedert und wird durch Merkmale beschrieben; diese werden durch Beispielanforderungen spezifiziert und durch Lösungsansätze verbessert und stehen mit Standards in Beziehung,width=100%]
+
+Die Website erklärt die Begriffe wie folgt (<<ref-q42-how-to>>, mit Genehmigung der Autor:innen zitiert, aus dem Englischen übersetzt):
+
+[cols="1,3",options="header"]
+|===
+| Begriff | Erklärung
+| *Dimension* | "Unsere Dimensionen auf oberster Ebene (#flexible, #maintainable, #efficient, #reliable usw.). Die vollständige Liste und die Zuordnung zu Qualitäten stehen link:https://quality.arc42.org/dimensions/[hier]. Diese Begriffe sind abstrakt und werden von verschiedenen Stakeholdern individuell interpretiert. Sie können als Ausgangspunkt dienen, müssen aber detailliert werden. Q42 ordnet jeder dieser Dimensionen [...] verschiedene spezifische Qualitätsmerkmale zu. Die Dimensionen überschneiden sich bewusst und sind nicht orthogonal."
+| Spezifisches *Qualitätsmerkmal* (Quality Characteristic) | "Die detaillierten und spezifischen Begriffe wie Zugänglichkeit, Verantwortlichkeit, Genauigkeit usw. [...] Diese Begriffe sind meist gut definiert, brauchen aber Beispiele oder Akzeptanzkriterien, um bei der Entwicklung von Systemen wirklich zu helfen." (link:https://quality.arc42.org/qualities/[Liste aller Merkmale])
+| *Stakeholder* | "Personen, Rollen oder Organisationen, die bestimmte link:https://quality.arc42.org/requirements/[Qualitätsanforderungen] an ihre Systeme haben, stellen oder sich wünschen."
+| *Beispiele* (Examples) | "Das sind die spezifischen Anforderungen, die Stakeholder an ein System oder Produkt haben, oft in Form von Qualitätsszenarien ausgedrückt. Sie sollen die Kommunikation mit Stakeholdern erleichtern, indem sie ein gemeinsames Verständnis von _gut genug_ ermöglichen." (link:https://quality.arc42.org/requirements/[Liste aller Beispiele])
+| *Akzeptanzkriterium* (Acceptance Criterion) | "Was bedeutet _gut genug_ in Bezug auf eine bestimmte Qualität?"
+| *Lösungsansatz* (Approach) | "Wie lassen sich eine oder mehrere Qualitäten erreichen?"
+| *Standard* | "Zahlreiche internationale Standards beschreiben bestimmte Aspekte von Qualität, schreiben sie vor oder befassen sich mit ihnen. Wichtig sind ISO-25000:2023, ISO-27001 oder MISRA."
+|===
+
+*Vergleich mit ISO 25010*
+
+[cols="1,2,2",options="header"]
+|===
+| | Q42 | <<term-iso-25010>>
+| Struktur | Tags, die sich bewusst überschneiden | Baum: Jedes Untermerkmal gehört zu genau einem Merkmal
+| Inhalt | Definitionen, Beispiele für Qualitätsanforderungen und Lösungsansätze | Definitionen
+| Status | Quelloffen, von einer Community gepflegt | Internationale Norm
+|===
+
+Wie jedes Qualitätsmodell liefert Q42 ein Vokabular und eine Checkliste. Die konkreten Anforderungen an ein System müssen weiterhin mit den Stakeholdern erarbeitet werden, zum Beispiel als <<term-scenario,Qualitätsszenarien>>.
+
+Siehe <<ref-q42>>.
+
+// end::DE[]
