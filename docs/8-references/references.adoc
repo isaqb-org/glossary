@@ -115,6 +115,8 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.
 
 - [[[tanenbaum-2016, Tanenbaum+2016]]] Andrew Tanenbaum, Maarten van Steen: Distributed Systems, Principles and Paradigms, 2016. <https://www.distributed-systems.net/>
 
+- [[[ref-togaf, TOGAF]]] The Open Group: _The TOGAF Standard_, Version 9.2, 2018. Online: <https://pubs.opengroup.org/architecture/togaf9-doc/arch/>
+
 - [[[tornhill-2015, Tornhill 2015]]] Adam Tornhill: Your Code as a Crime Scene.
 Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your Programs. Pragmatic Programmers, 2015.
 <https://www.adamtornhill.com>

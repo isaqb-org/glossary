@@ -1,0 +1,59 @@
+[#term-architecture-domain]
+
+// tag::EN[]
+==== Architecture Domain
+
+Area of architecture work that deals with a particular subject matter, such as business processes, data, or technical infrastructure, and has its own concerns, stakeholders, and methods.
+
+There is no generally binding list. Widely used are the four domains of <<term-togaf>> (<<ref-togaf>>), which together form the enterprise architecture:
+
+[cols="2,4",options="header"]
+|===
+| Domain | Subject matter
+| <<term-business-architecture,Business architecture>> | Business goals, capabilities, organization, and processes
+| Data architecture (also: information architecture) | Structure, storage, and use of data
+| Application architecture | Applications of an organization, their interactions, and their contribution to the business processes
+| Technology architecture (also: infrastructure architecture) | Hardware, networks, platforms, and other technical infrastructure
+|===
+
+Other domains cut the subject matter differently:
+
+* *<<term-software-architecture,Software architecture>>*: structures and concepts of individual software systems. This is the focus of the iSAQB Foundation Level.
+* *<<term-enterprise-it-architecture,Enterprise IT architecture>>*: the application landscape of an entire company.
+* *Hardware architecture*: structure of devices and processors, relevant especially for embedded systems.
+
+The domains influence each other. A company-wide technology standard, for example, is a <<term-constraint,constraint>> for the software architecture of an individual system.
+Software architects should therefore know the neighboring domains and coordinate with the people responsible for them.
+
+"Domain" does not refer to a business domain here, as it does in <<term-DDD,Domain-Driven Design>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Architekturdomäne
+
+Teilgebiet der Architekturarbeit, das sich mit einem bestimmten Gegenstand befasst, etwa mit Geschäftsprozessen, Daten oder technischer Infrastruktur, und eigene Belange, Stakeholder und Methoden hat.
+
+Eine allgemein verbindliche Liste gibt es nicht. Verbreitet sind die vier Domänen von <<term-togaf>> (<<ref-togaf>>), die zusammen die Unternehmensarchitektur bilden:
+
+[cols="2,4",options="header"]
+|===
+| Domäne | Gegenstand
+| <<term-business-architecture,Geschäftsarchitektur>> | Geschäftsziele, Fähigkeiten, Organisation und Prozesse
+| Datenarchitektur (auch: Informationsarchitektur) | Struktur, Speicherung und Nutzung von Daten
+| Anwendungsarchitektur | Anwendungen einer Organisation, ihr Zusammenspiel und ihr Beitrag zu den Geschäftsprozessen
+| Technologiearchitektur (auch: Infrastrukturarchitektur) | Hardware, Netzwerke, Plattformen und weitere technische Infrastruktur
+|===
+
+Andere Domänen schneiden den Gegenstand anders zu:
+
+* *<<term-software-architecture,Softwarearchitektur>>*: Strukturen und Konzepte einzelner Softwaresysteme. Darauf konzentriert sich der iSAQB Foundation Level.
+* *<<term-enterprise-it-architecture,Unternehmens-IT-Architektur>>*: die Anwendungslandschaft eines gesamten Unternehmens.
+* *Hardwarearchitektur*: Struktur von Geräten und Prozessoren, vor allem bei eingebetteten Systemen von Bedeutung.
+
+Die Domänen beeinflussen sich gegenseitig. Ein unternehmensweiter Technologiestandard ist beispielsweise eine <<term-constraint,Randbedingung (Einschränkung)>> für die Softwarearchitektur eines einzelnen Systems.
+Softwarearchitekt:innen sollten daher die benachbarten Domänen kennen und sich mit den dort Verantwortlichen abstimmen.
+
+"Domäne" bezeichnet hier keine Fachdomäne wie im <<term-DDD,Domain-Driven Design>>.
+
+// end::DE[]
