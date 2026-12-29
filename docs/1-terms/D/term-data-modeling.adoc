@@ -1,0 +1,33 @@
+[#term-data-modeling]
+
+// tag::EN[]
+==== Data Modeling
+
+The activity of creating and evolving <<term-data-model,data models>>: identifying the relevant data, its structure, relationships, and constraints, and representing them at a suitable level of abstraction.
+
+DAMA-DMBOK defines data modeling as "the process of discovering, analyzing, representing, and communicating data requirements in a precise form called the data model" (<<ref-dama-2017>>).
+
+Data modeling usually proceeds from the conceptual via the logical to the physical data model.
+It is part of designing a <<term-data-architecture>>, which additionally covers e.g. persistence technologies, data flows, and responsibilities.
+
+Common approaches include entity-relationship modeling and modeling with <<term-product,products>> and <<term-sum,sums>> (<<sperberwehr>>).
+
+See also <<ref-kleppmann-2026>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Datenmodellierung
+
+Die Tätigkeit, <<term-data-model,Datenmodelle>> zu erstellen und weiterzuentwickeln: die relevanten Daten, ihre Struktur, Beziehungen und Einschränkungen zu ermitteln und auf einer geeigneten Abstraktionsebene darzustellen.
+
+DAMA-DMBOK definiert Datenmodellierung als "den Prozess, Datenanforderungen zu ermitteln, zu analysieren, darzustellen und zu kommunizieren, und zwar in einer präzisen Form, dem Datenmodell" (<<ref-dama-2017>>, aus dem Englischen übersetzt).
+
+Datenmodellierung führt üblicherweise vom konzeptuellen über das logische zum physischen Datenmodell.
+Sie ist Teil des Entwurfs einer <<term-data-architecture>>, die darüber hinaus z.B. Persistenztechnologien, Datenflüsse und Verantwortlichkeiten umfasst.
+
+Verbreitete Ansätze sind die Entity-Relationship-Modellierung und die Modellierung mit <<term-product,Produkten>> und <<term-sum,Summen>> (<<sperberwehr>>).
+
+Siehe auch <<ref-kleppmann-2026>>.
+
+// end::DE[]

@@ -1,0 +1,39 @@
+[#term-data-model]
+
+// tag::EN[]
+==== Data Model
+
+Abstract description of the structure of data, the relationships between data elements, and the constraints that apply to them.
+
+Commonly, three levels are distinguished:
+
+* *Conceptual*: describes the data in terms of the domain, independent of its physical representation, e.g. as an entity-relationship model with <<term-entity,entities>>, <<term-attribute,attributes>>, and relationships with <<term-cardinality,cardinalities>>.
+* *Logical*: expresses the data in the terms of a particular <<term-storage-model>>, e.g. as tables and columns, but independent of a specific product.
+* *Physical*: describes how the data is actually stored, e.g. with indexes and partitions.
+
+image::data/data-model-levels-EN.svg[The same customer and order data as conceptual logical and physical data model,width=100%]
+
+The result of <<term-data-modeling>> and a central part of a <<term-data-architecture>>.
+
+See also <<term-domain-model>>, <<term-product>>, <<term-sum>>, <<term-schema>>, <<ref-dama-2017>>, <<ref-kleppmann-2026>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Datenmodell
+
+Abstrakte Beschreibung der Struktur von Daten, der Beziehungen zwischen Datenelementen und der für sie geltenden Einschränkungen.
+
+Üblicherweise werden drei Ebenen unterschieden:
+
+* *Konzeptuell*: beschreibt die Daten in Begriffen der Fachdomäne, unabhängig von ihrer physischen Repräsentation, z.B. als Entity-Relationship-Modell mit <<term-entity,Entitäten>>, <<term-attribute,Attributen>> und Beziehungen mit <<term-cardinality,Kardinalitäten>>.
+* *Logisch*: drückt die Daten in den Begriffen eines bestimmten <<term-storage-model,Speichermodells>> aus, z.B. als Tabellen und Spalten, jedoch unabhängig von einem konkreten Produkt.
+* *Physisch*: beschreibt, wie die Daten tatsächlich gespeichert werden, z.B. mit Indizes und Partitionen.
+
+image::data/data-model-levels-DE.svg[Dieselben Kunden- und Bestelldaten als konzeptuelles logisches und physisches Datenmodell,width=100%]
+
+Ergebnis der <<term-data-modeling>> und zentraler Bestandteil einer <<term-data-architecture>>.
+
+Siehe auch <<term-domain-model>>, <<term-product>>, <<term-sum>>, <<term-schema>>, <<ref-dama-2017>>, <<ref-kleppmann-2026>>.
+
+// end::DE[]

@@ -1,0 +1,43 @@
+[#term-storage-model]
+
+// tag::EN[]
+==== Storage Model
+
+The fundamental way in which a database or storage system organizes data and makes it accessible.
+Typical storage models are:
+
+* relational (tables and columns),
+* document,
+* key-value and wide-column,
+* graph,
+* files and object storage.
+
+The choice of a storage model influences the logical <<term-data-model>>.
+Combining several storage models within one system is called _polyglot persistence_.
+
+In the literature, storage models are often also called _data models_, e.g. "relational data model".
+
+See <<ref-kleppmann-2026>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Speichermodell
+
+Die grundlegende Art, wie eine Datenbank oder ein Speichersystem Daten organisiert und zugänglich macht.
+Typische Speichermodelle sind:
+
+* relational (Tabellen und Spalten),
+* Dokument,
+* Key-Value und Wide-Column,
+* Graph,
+* Dateien und Objektspeicher.
+
+Die Wahl des Speichermodells beeinflusst das logische <<term-data-model>>.
+Die Kombination mehrerer Speichermodelle innerhalb eines Systems heißt _Polyglot Persistence_ (polyglotte Persistenz).
+
+In der Literatur werden Speichermodelle häufig auch _Datenmodelle_ genannt, z.B. "relationales Datenmodell".
+
+Siehe <<ref-kleppmann-2026>>.
+
+// end::DE[]
