@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" role="img">
+<title>Schema evolution with expand/contract</title>
+<rect x="0" y="0" width="780" height="330" fill="#ffffff"/>
+<rect x="8" y="10" width="177" height="310" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="96.5" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Before</text>
+<text x="96.5" y="55" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Only the old</text>
+<text x="96.5" y="71" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">column exists</text>
+<rect x="66.5" y="86" width="60" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1"/>
+<text x="96.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">zip</text>
+<rect x="66.5" y="110" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="96.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">50667</text>
+<rect x="66.5" y="134" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="96.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">80331</text>
+<rect x="18" y="218" width="157" height="88" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="96.5" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Code</text>
+<text x="96.5" y="266" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">reads and</text>
+<text x="96.5" y="284" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">writes zip</text>
+<polyline points="186,146 193,146" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="203,146 193,141 193,151" fill="#222222"/>
+<rect x="204" y="10" width="177" height="310" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="292.5" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">1. Expand</text>
+<text x="292.5" y="55" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Add the new</text>
+<text x="292.5" y="71" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">column</text>
+<rect x="217.5" y="86" width="60" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1"/>
+<text x="247.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">zip</text>
+<rect x="277.5" y="86" width="90" height="24" rx="0" ry="0" fill="#e8f1f7" stroke="#9a5b13" stroke-width="1"/>
+<text x="322.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">postal_code</text>
+<rect x="217.5" y="110" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="247.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">50667</text>
+<rect x="277.5" y="110" width="90" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="322.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">–</text>
+<rect x="217.5" y="134" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="247.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">80331</text>
+<rect x="277.5" y="134" width="90" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="322.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">–</text>
+<rect x="217.5" y="158" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="247.5" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">10115</text>
+<rect x="277.5" y="158" width="90" height="24" rx="0" ry="0" fill="#e8f1f7" stroke="#9a5b13" stroke-width="1"/>
+<text x="322.5" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">10115</text>
+<rect x="214" y="218" width="157" height="30" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="292.5" y="238" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">old: only zip</text>
+<rect x="214" y="254" width="157" height="52" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="292.5" y="276" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">new: writes both,</text>
+<text x="292.5" y="293" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">reads zip</text>
+<polyline points="382,146 389,146" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="399,146 389,141 389,151" fill="#222222"/>
+<rect x="400" y="10" width="177" height="310" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="488.5" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">2. Migrate</text>
+<text x="488.5" y="55" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Copy old values,</text>
+<text x="488.5" y="71" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">switch all readers</text>
+<rect x="413.5" y="86" width="60" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1"/>
+<text x="443.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">zip</text>
+<rect x="473.5" y="86" width="90" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1"/>
+<text x="518.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">postal_code</text>
+<rect x="413.5" y="110" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="443.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">50667</text>
+<rect x="473.5" y="110" width="90" height="24" rx="0" ry="0" fill="#e8f1f7" stroke="#9a5b13" stroke-width="1"/>
+<text x="518.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">50667</text>
+<rect x="413.5" y="134" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="443.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">80331</text>
+<rect x="473.5" y="134" width="90" height="24" rx="0" ry="0" fill="#e8f1f7" stroke="#9a5b13" stroke-width="1"/>
+<text x="518.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">80331</text>
+<rect x="413.5" y="158" width="60" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="443.5" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">10115</text>
+<rect x="473.5" y="158" width="90" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="518.5" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">10115</text>
+<rect x="410" y="218" width="157" height="88" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="488.5" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Code</text>
+<text x="488.5" y="266" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">writes both,</text>
+<text x="488.5" y="284" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">reads postal_code</text>
+<polyline points="578,146 585,146" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="595,146 585,141 585,151" fill="#222222"/>
+<rect x="596" y="10" width="177" height="310" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="684.5" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">3. Contract</text>
+<text x="684.5" y="55" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Remove the</text>
+<text x="684.5" y="71" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">old column</text>
+<rect x="640.5" y="86" width="88" height="24" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1"/>
+<text x="684.5" y="102" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle" font-weight="bold">postal_code</text>
+<rect x="640.5" y="110" width="88" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="684.5" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">50667</text>
+<rect x="640.5" y="134" width="88" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="684.5" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">80331</text>
+<rect x="640.5" y="158" width="88" height="24" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1"/>
+<text x="684.5" y="174" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">10115</text>
+<rect x="606" y="218" width="157" height="88" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="684.5" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Code</text>
+<text x="684.5" y="266" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">reads and writes</text>
+<text x="684.5" y="284" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">postal_code</text>
+</svg>

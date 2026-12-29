@@ -1,0 +1,77 @@
+[#term-data-migration]
+
+// tag::EN[]
+==== Data Migration
+
+The permanent transfer of existing data to a different storage system, <<term-storage-model,storage model>>, or <<term-schema,schema>>, including the necessary selection, cleansing, and transformation.
+
+Typical occasions are
+
+* replacing a legacy system,
+* changing the database technology, moving to the cloud, or splitting a database, and
+* changing the schema of an existing database (see <<term-schema-evolution>>).
+
+Unlike replication or ongoing data integration, a migration has an end: afterwards, the target is the authoritative source.
+
+There are two basic strategies:
+
+[cols="1,2,2",options="header"]
+|===
+| | Big bang | Incremental
+| Approach | All data is transferred at once, usually during a downtime | Data is transferred in portions while the source and target systems run in parallel
+| Advantage | No parallel operation, simpler technically | Short or no downtime, lower risk per step
+| Disadvantage | Downtime, high risk at the cutover | Both systems have to be kept in sync for a time
+|===
+
+Data migrations are often underestimated. Important architectural questions are:
+
+* Who decides which data is transferred, and what happens to incorrect or incomplete data?
+* How is it verified that the data has arrived completely and correctly?
+* How long may the system be unavailable, and is there a way back?
+
+Migrations should be automated, repeatable, and tested with realistic data.
+Changes within a database are usually described as versioned scripts (<<ref-sadalage-2016>>), for example with tools such as Flyway or Liquibase.
+
+For further reading, see <<ref-morris-2012>> on migration projects and <<ref-ambler-2006>> on the step-by-step change of databases.
+
+See also <<term-data-architecture>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Datenmigration
+
+Die dauerhafte Überführung vorhandener Daten in ein anderes Speichersystem, <<term-storage-model,Speichermodell>> oder <<term-schema,Schema>>, einschließlich der nötigen Auswahl, Bereinigung und Transformation.
+
+Typische Anlässe sind
+
+* die Ablösung eines Altsystems,
+* der Wechsel der Datenbanktechnologie, der Umzug in die Cloud oder die Aufteilung einer Datenbank sowie
+* die Änderung des Schemas einer bestehenden Datenbank (siehe <<term-schema-evolution>>).
+
+Anders als Replikation oder laufende Datenintegration hat eine Migration ein Ende: Danach ist das Ziel die maßgebliche Quelle.
+
+Es gibt zwei grundlegende Strategien:
+
+[cols="1,2,2",options="header"]
+|===
+| | Big Bang | Inkrementell
+| Vorgehen | Alle Daten werden auf einmal übertragen, meist während einer Betriebsunterbrechung | Daten werden in Teilen übertragen, während Quell- und Zielsystem parallel laufen
+| Vorteil | Kein Parallelbetrieb, technisch einfacher | Kurze oder keine Betriebsunterbrechung, geringeres Risiko pro Schritt
+| Nachteil | Betriebsunterbrechung, hohes Risiko bei der Umstellung | Beide Systeme müssen eine Zeit lang synchron gehalten werden
+|===
+
+Datenmigrationen werden häufig unterschätzt. Wichtige Architekturfragen sind:
+
+* Wer entscheidet, welche Daten übertragen werden, und was geschieht mit falschen oder unvollständigen Daten?
+* Wie wird geprüft, dass die Daten vollständig und korrekt angekommen sind?
+* Wie lange darf das System nicht verfügbar sein, und gibt es einen Weg zurück?
+
+Migrationen sollten automatisiert, wiederholbar und mit realistischen Daten getestet sein.
+Änderungen innerhalb einer Datenbank werden üblicherweise als versionierte Skripte beschrieben (<<ref-sadalage-2016>>), zum Beispiel mit Werkzeugen wie Flyway oder Liquibase.
+
+Zur Vertiefung siehe <<ref-morris-2012>> zu Migrationsprojekten und <<ref-ambler-2006>> zur schrittweisen Änderung von Datenbanken.
+
+Siehe auch <<term-data-architecture>>.
+
+// end::DE[]

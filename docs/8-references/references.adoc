@@ -15,6 +15,7 @@ This section contains references that are cited in the glossary or one of the cu
 **A**
 
 - [[[ref-abughazala-2026, Abughazala+2026]]] Abughazala, Moamin/Sharaf, Mohammad/Muccini, Henry: _Architecting data-intensive applications: From architectural design to data quality_, Information and Software Technology, vol. 196, August 2026, Art. no. 108156. <https://doi.org/10.1016/j.infsof.2026.108156>
+- [[[ref-ambler-2006, Ambler+2006]]] Ambler, Scott W./Sadalage, Pramod: _Refactoring Databases: Evolutionary Database Design_, Addison-Wesley, 2006.
 - [[[ref-ambler-mismatch, Ambler]]] Ambler, Scott W.: _Overcoming The Object-Relational Impedance Mismatch_, Agile Data, online: <https://agiledata.org/essays/impedanceMismatch.html>
 - [[[ref-anderson-2008, Anderson 2008]]] Ross Anderson, Security Engineering - A Guide to Building Dependable Distributed Systems, 2nd edition 2008, John Wiley & Sons.
 One of the most comprehensive books about information security available.
@@ -94,6 +95,7 @@ Some original papers have been moved around onto various locations - see link:ht
 
 - [[[ref-mcgraw-2006, McGraw 2006]]] Garry McGraw, "Software Security - Building Security In", Addison-Wesley 2006
 Covering the whole process of software design from a security perspective by the means of risk management, code reviews, risk analysis, penetration testing, security testing abuse case development.
+- [[[ref-morris-2012, Morris 2012]]] Morris, Johny: _Practical Data Migration_, 2nd edition, BCS Learning & Development, 2012, ISBN 978-1-906124-84-7.
 
 **P**
 
@@ -113,6 +115,10 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.
 
 
 **S**
+
+- [[[ref-sadalage-2016, Sadalage+2016]]] Sadalage, Pramod/Fowler, Martin: _Evolutionary Database Design_, May 2016, online: <https://martinfowler.com/articles/evodb.html>
+
+- [[[ref-sato-2014, Sato 2014]]] Sato, Danilo: _Parallel Change_, May 2014, online: <https://martinfowler.com/bliki/ParallelChange.html>
 
 - [[[posa2, Schmidt+2000]]] D. C. Schmidt, M. Stal, H. Rohnert, and F. Buschmann, _Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects_. New York, NY, USA: Wiley & Sons, 2000.
 

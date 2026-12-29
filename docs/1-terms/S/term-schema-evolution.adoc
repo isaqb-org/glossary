@@ -1,0 +1,75 @@
+[#term-schema-evolution]
+
+// tag::EN[]
+==== Schema Evolution
+
+Changing a <<term-schema,schema>> over time in such a way that existing data and the programs that use it remain usable.
+
+It is needed because data usually lives longer than code, and because old and new versions of programs often run at the same time, for example during a rolling deployment or when consumers of a message format are updated later than its producer.
+
+*Compatibility*
+
+Two directions have to be distinguished (<<ref-kleppmann-2026>>):
+
+image::data/schema-compatibility-EN.svg[Backward compatibility: new code reads old data. Forward compatibility: old code reads new data,width=100%]
+
+[cols="3,2,2",options="header"]
+|===
+| Change | New code reads old data (backward) | Old code reads new data (forward)
+| Add a field that is optional or has a default value | Yes | Yes, if unknown fields are ignored
+| Add a mandatory field without a default value | No | Yes, if unknown fields are ignored
+| Remove a field | Yes, if unknown fields are ignored | Only if the field was optional or had a default value
+| Rename a field | No | No
+|===
+
+*Incompatible changes in small steps*
+
+An incompatible change can be split into compatible steps. This approach is called _expand/contract_ or _parallel change_ (<<ref-sato-2014>>).
+The example renames a column from `zip` to `postal_code` while the system stays in operation:
+
+image::data/schema-evolution-EN.svg[Renaming a column in three phases. Expand: add the new column next to the old one. Migrate: copy existing values and switch all readers. Contract: remove the old column,width=100%]
+
+Until the last phase, it is possible to return to the previous version of the code. The old column may only be removed once no program uses it any more.
+
+For databases, such changes are usually carried out as versioned scripts that are managed together with the code (<<ref-sadalage-2016>>).
+
+See also <<term-data-migration>>, <<term-serialization>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Schema-Evolution
+
+Die Änderung eines <<term-schema,Schemas>> im Laufe der Zeit in einer Weise, dass vorhandene Daten und die Programme, die sie verwenden, nutzbar bleiben.
+
+Sie ist nötig, weil Daten meist länger leben als Code und weil alte und neue Programmversionen oft gleichzeitig laufen, zum Beispiel während eines Rolling Deployments oder wenn Konsumenten eines Nachrichtenformats später aktualisiert werden als dessen Produzent.
+
+*Kompatibilität*
+
+Zwei Richtungen sind zu unterscheiden (<<ref-kleppmann-2026>>):
+
+image::data/schema-compatibility-DE.svg[Rückwärtskompatibilität: Neuer Code liest alte Daten. Vorwärtskompatibilität: Alter Code liest neue Daten,width=100%]
+
+[cols="3,2,2",options="header"]
+|===
+| Änderung | Neuer Code liest alte Daten (rückwärts) | Alter Code liest neue Daten (vorwärts)
+| Feld hinzufügen, das optional ist oder einen Standardwert hat | Ja | Ja, wenn unbekannte Felder ignoriert werden
+| Pflichtfeld ohne Standardwert hinzufügen | Nein | Ja, wenn unbekannte Felder ignoriert werden
+| Feld entfernen | Ja, wenn unbekannte Felder ignoriert werden | Nur, wenn das Feld optional war oder einen Standardwert hatte
+| Feld umbenennen | Nein | Nein
+|===
+
+*Inkompatible Änderungen in kleinen Schritten*
+
+Eine inkompatible Änderung lässt sich in kompatible Schritte zerlegen. Dieses Vorgehen heißt _Expand/Contract_ oder _Parallel Change_ (<<ref-sato-2014>>).
+Das Beispiel benennt eine Spalte im laufenden Betrieb von `zip` in `postal_code` um:
+
+image::data/schema-evolution-DE.svg[Umbenennung einer Spalte in drei Phasen. Expand: neue Spalte neben der alten anlegen. Migrate: vorhandene Werte kopieren und alle Leser umstellen. Contract: alte Spalte entfernen,width=100%]
+
+Bis zur letzten Phase ist eine Rückkehr zur vorherigen Version des Codes möglich. Die alte Spalte darf erst entfernt werden, wenn kein Programm sie mehr verwendet.
+
+Bei Datenbanken werden solche Änderungen üblicherweise als versionierte Skripte ausgeführt, die gemeinsam mit dem Code verwaltet werden (<<ref-sadalage-2016>>).
+
+Siehe auch <<term-data-migration>>, <<term-serialization>>.
+
+// end::DE[]

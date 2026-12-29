@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="230" viewBox="0 0 780 230" role="img">
+<title>Rückwärts- und Vorwärtskompatibilität</title>
+<rect x="0" y="0" width="780" height="230" fill="#ffffff"/>
+<rect x="10" y="10" width="370" height="210" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="195" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Rückwärtskompatibel</text>
+<text x="195" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Neuer Code liest alte Daten</text>
+<rect x="22" y="72" width="150" height="130" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="22" y="72" width="150" height="26" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="97" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Alte Daten (v1)</text>
+<text x="32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">id: 7</text>
+<text x="32" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">name: Kim</text>
+<polyline points="178,137 206,137" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="216,137 206,132 206,142" fill="#222222"/>
+<text x="196" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">liest</text>
+<rect x="222" y="72" width="146" height="130" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="295" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Neuer Code (v2)</text>
+<text x="295" y="140" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">email fehlt:</text>
+<text x="295" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">nutzt den Standardwert</text>
+<rect x="400" y="10" width="370" height="210" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="585" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Vorwärtskompatibel</text>
+<text x="585" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Alter Code liest neue Daten</text>
+<rect x="412" y="72" width="150" height="130" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="412" y="72" width="150" height="26" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="487" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Neue Daten (v2)</text>
+<text x="422" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">id: 7</text>
+<text x="422" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">name: Kim</text>
+<rect x="416" y="150" width="142" height="22" rx="0" ry="0" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1"/>
+<text x="422" y="165" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="start">email: k@example.org</text>
+<polyline points="568,137 596,137" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="606,137 596,132 596,142" fill="#222222"/>
+<text x="586" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">liest</text>
+<rect x="612" y="72" width="146" height="130" rx="6" ry="6" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="685" y="90" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">Alter Code (v1)</text>
+<text x="685" y="140" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">email ist unbekannt:</text>
+<text x="685" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">ignoriert das Feld</text>
+</svg>
