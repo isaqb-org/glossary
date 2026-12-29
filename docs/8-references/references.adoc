@@ -101,6 +101,8 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.
 - [[[rozanski-11, Rozanski+2011]]] Eoin Woods and Nick Rozanski: Software Systems Architecture: Working With Stakeholders Using Viewpoints and Perspectives. 2nd edition 2011, Addison-Wesley. Presents a set of architectural viewpoints and perspectives.
 
 
+- [[[ref-russell-2021, Russell+2021]]] Russell, Stuart/Norvig, Peter: _Artificial Intelligence: A Modern Approach_, 4th edition, Pearson, 2021. <https://aima.cs.berkeley.edu/>
+
 **S**
 
 - [[[posa2, Schmidt+2000]]] D. C. Schmidt, M. Stal, H. Rohnert, and F. Buschmann, _Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects_. New York, NY, USA: Wiley & Sons, 2000.
@@ -118,6 +120,10 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.
 - [[[tornhill-2015, Tornhill 2015]]] Adam Tornhill: Your Code as a Crime Scene.
 Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your Programs. Pragmatic Programmers, 2015.
 <https://www.adamtornhill.com>
+
+**W**
+
+- [[[ref-willison-2025, Willison 2025]]] Willison, Simon: _I think "agent" may finally have a widely enough agreed upon definition to be useful jargon now_, September 2025, online: <https://simonwillison.net/2025/Sep/18/agents/>
 
 **Y**
 

@@ -1,0 +1,65 @@
+[#term-ai-agent]
+
+// tag::EN[]
+==== AI Agent
+
+Software that uses an AI model, today mostly an <<term-llm,LLM>>, to pursue a given goal with a degree of autonomy: it decides which steps to take, carries them out with the help of tools, evaluates the results, and continues until the goal is reached or it is stopped.
+
+* In AI research, the term is much broader: an agent is anything that perceives its environment through sensors and acts upon it through actuators (<<ref-russell-2021>>).
+* For LLM-based agents, Willison proposes a short definition: "An LLM agent runs tools in a loop to achieve a goal." (<<ref-willison-2025>>)
+
+An agent differs from other uses of an LLM by who controls the sequence of steps:
+
+[cols="2,3,3",options="header"]
+|===
+| Use | Who decides on the next step? | Example
+| Single LLM call | There is only one step | Summarizing a text
+| Workflow with LLM calls | The program: "predefined code paths" (link:https://www.anthropic.com/engineering/building-effective-agents[Building effective AI agents], Anthropic 2024) | Translating a text, then checking the translation
+| AI agent | The model, at runtime | Finding and fixing the cause of a failed test
+|===
+
+The term does not say what an agent is used for. It is therefore helpful to be specific:
+
+* *Coding agents* read and change source code, and run builds and tests.
+* *Business agents* handle tasks in business processes, such as processing customer inquiries.
+
+Consequences for software architecture:
+
+* Agents are not deterministic. Their results have to be verified, and their steps should be logged.
+* Agents act with the permissions they are given. These should be as limited as possible, and critical actions should require human approval.
+* Content that an agent reads can contain manipulated instructions (_prompt injection_).
+* Agents may act on ambiguous or incomplete instructions in ways a human would not. Assumptions should therefore be made explicit.
+
+// end::EN[]
+
+// tag::DE[]
+==== KI-Agent
+
+Software, die mithilfe eines KI-Modells, heute meist eines <<term-llm,LLM>>, ein vorgegebenes Ziel mit einem gewissen Grad an Autonomie verfolgt: Sie entscheidet, welche Schritte nötig sind, führt diese mithilfe von Werkzeugen (Tools) aus, bewertet die Ergebnisse und fährt fort, bis das Ziel erreicht ist oder sie gestoppt wird.
+
+* In der KI-Forschung ist der Begriff deutlich weiter gefasst: Ein Agent ist alles, was seine Umgebung über Sensoren wahrnimmt und über Aktoren auf sie einwirkt (<<ref-russell-2021>>).
+* Für LLM-basierte Agenten schlägt Willison eine kurze Definition vor: "Ein LLM-Agent führt Werkzeuge in einer Schleife aus, um ein Ziel zu erreichen." (<<ref-willison-2025>>, aus dem Englischen übersetzt)
+
+Ein Agent unterscheidet sich von anderen Verwendungen eines LLM dadurch, wer die Abfolge der Schritte steuert:
+
+[cols="2,3,3",options="header"]
+|===
+| Verwendung | Wer entscheidet über den nächsten Schritt? | Beispiel
+| Einzelner LLM-Aufruf | Es gibt nur einen Schritt | Einen Text zusammenfassen
+| Workflow mit LLM-Aufrufen | Das Programm: "vordefinierte Codepfade" (link:https://www.anthropic.com/engineering/building-effective-agents[Building effective AI agents], Anthropic 2024, aus dem Englischen übersetzt) | Einen Text übersetzen, danach die Übersetzung prüfen
+| KI-Agent | Das Modell, zur Laufzeit | Die Ursache eines fehlgeschlagenen Tests finden und beheben
+|===
+
+Der Begriff sagt nichts darüber aus, wofür ein Agent eingesetzt wird. Daher ist es hilfreich, ihn zu präzisieren:
+
+* *Coding-Agenten* lesen und ändern Quellcode und führen Builds und Tests aus.
+* *Business-Agenten* übernehmen Aufgaben in Geschäftsprozessen, etwa die Bearbeitung von Kundenanfragen.
+
+Konsequenzen für die Softwarearchitektur:
+
+* Agenten arbeiten nicht deterministisch. Ihre Ergebnisse müssen überprüft und ihre Schritte sollten protokolliert werden.
+* Agenten handeln mit den Berechtigungen, die sie erhalten. Diese sollten so gering wie möglich sein, und kritische Aktionen sollten eine Freigabe durch Menschen erfordern.
+* Inhalte, die ein Agent liest, können manipulierte Anweisungen enthalten (_Prompt Injection_).
+* Agenten können auf mehrdeutige oder unvollständige Anweisungen anders reagieren, als Menschen es tun würden. Annahmen sollten daher explizit gemacht werden.
+
+// end::DE[]
