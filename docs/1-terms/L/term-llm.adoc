@@ -1,0 +1,36 @@
+[#term-llm]
+
+// tag::EN[]
+==== LLM (Large Language Model)
+
+Machine learning model, typically based on the transformer
+architecture and trained on very large amounts of text, that
+generates text by predicting the next token of a sequence.
+LLMs can be directed to a wide range of tasks (e.g.
+summarizing, translating, writing code) through
+natural-language instructions called prompts.
+
+Their output is probabilistic and can be plausible but
+wrong. Systems that use an LLM as a building block need to
+account for this, as well as for latency, cost and data
+protection.
+
+// end::EN[]
+
+// tag::DE[]
+==== LLM (Large Language Model)
+
+Modell des maschinellen Lernens, typischerweise auf der
+Transformer-Architektur basierend und mit sehr großen
+Textmengen trainiert, das Text erzeugt, indem es das jeweils
+nächste Token einer Sequenz vorhersagt. LLMs lassen sich
+über natürlichsprachliche Anweisungen, sogenannte Prompts,
+für viele Aufgaben einsetzen (z.B. Zusammenfassen,
+Übersetzen, Programmieren).
+
+Ihre Ausgabe ist probabilistisch und kann plausibel, aber
+falsch sein. Systeme, die ein LLM als Baustein nutzen,
+müssen dies sowie Latenz, Kosten und Datenschutz
+berücksichtigen.
+
+// end::DE[]

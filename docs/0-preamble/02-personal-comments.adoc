@@ -2,7 +2,7 @@
 
 === Personal Comments
 
-Several of the terms contained in this book have been commented by one or several authors:
+Several of the terms contained in this glossary have been commented by one or several authors:
 
 [NOTE]
 ====
@@ -16,7 +16,7 @@ Some terms might be especially important, or sometimes there are some subtle asp
 
 === Persönliche Kommentare
 
-Einige der Begriffe in diesem Buch wurden von einem:r oder mehreren Autor:innen kommentiert:
+Einige der Begriffe in diesem Glossar wurden von einem:r oder mehreren Autor:innen kommentiert:
 
 [NOTE]
 ====

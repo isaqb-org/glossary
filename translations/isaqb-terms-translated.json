@@ -40,6 +40,10 @@
         "de": "API-Ökonomie"
     },
     {
+        "en": "API (Application Programming Interface)",
+        "de": "Programmierschnittstelle (API)"
+    },
+    {
         "en": "Approach",
         "de": "Ansatz"
     },
@@ -426,6 +430,10 @@
     {
         "en": "Learning goal",
         "de": "Lernziel"
+    },
+    {
+        "en": "LLM (Large Language Model)",
+        "de": "Großes Sprachmodell (LLM)"
     },
     {
         "en": "Maintainability",
