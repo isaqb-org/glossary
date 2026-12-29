@@ -1,0 +1,59 @@
+[#term-influencing-factor]
+
+// tag::EN[]
+==== Influencing Factor
+
+Any circumstance that affects <<term-architectural-decision,architectural decisions>> and thereby the architecture of a system.
+
+The term is broader than <<term-requirement,requirement>> and <<term-constraint,constraint>>. Both are influencing factors, but there are others that are not binding, such as the experience of the team or a technology trend:
+
+[cols="1,2,2",options="header"]
+|===
+| Term | Meaning | Example
+| Influencing factor | Affects decisions, whether binding or not | The team has many years of experience with PostgreSQL.
+| Constraint | Restricts the freedom of decision | Only PostgreSQL may be used in the company.
+| Requirement | States what the system shall do or which properties it shall have | Orders can be retrieved for ten years.
+|===
+
+Hofmeister et al. (<<hofmeister>>) call the systematic examination of these factors _global analysis_ and distinguish three categories:
+
+* *Organizational factors*, e.g. team structure, skills, budget, and schedule
+* *Technological factors*, e.g. existing infrastructure, available frameworks, and standards
+* *Product factors*, e.g. functions, quality requirements, and expected changes
+
+Other factors include legal regulations and market trends.
+
+Influencing factors can change during the life of a system. It is therefore worthwhile to document the important ones together with the decisions that depend on them, and to check regularly whether they still apply.
+
+See also <<term-concern>>, <<term-stakeholder>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Einflussfaktor
+
+Jeder Umstand, der sich auf <<term-architectural-decision,Architekturentscheidungen>> und damit auf die Architektur eines Systems auswirkt.
+
+Der Begriff ist weiter gefasst als <<term-requirement,Anforderung>> und <<term-constraint,Randbedingung (Einschränkung)>>. Beide sind Einflussfaktoren, daneben gibt es aber auch solche, die nicht verbindlich sind, etwa die Erfahrung des Teams oder ein Technologietrend:
+
+[cols="1,2,2",options="header"]
+|===
+| Begriff | Bedeutung | Beispiel
+| Einflussfaktor | Wirkt sich auf Entscheidungen aus, ob verbindlich oder nicht | Das Team hat langjährige Erfahrung mit PostgreSQL.
+| Randbedingung | Schränkt die Entscheidungsfreiheit ein | Im Unternehmen darf nur PostgreSQL eingesetzt werden.
+| Anforderung | Legt fest, was das System leisten oder welche Eigenschaften es haben soll | Bestellungen sind zehn Jahre lang abrufbar.
+|===
+
+Hofmeister et al. (<<hofmeister>>) nennen die systematische Untersuchung dieser Faktoren _Global Analysis_ und unterscheiden drei Kategorien:
+
+* *Organisatorische Faktoren*, z.B. Teamstruktur, Fähigkeiten, Budget und Zeitplan
+* *Technologische Faktoren*, z.B. vorhandene Infrastruktur, verfügbare Frameworks und Standards
+* *Produktfaktoren*, z.B. Funktionen, Qualitätsanforderungen und erwartete Änderungen
+
+Weitere Faktoren sind beispielsweise gesetzliche Vorgaben und Markttrends.
+
+Einflussfaktoren können sich während der Lebensdauer eines Systems ändern. Es lohnt sich daher, die wichtigen zusammen mit den davon abhängigen Entscheidungen zu dokumentieren und regelmäßig zu prüfen, ob sie noch gelten.
+
+Siehe auch <<term-concern>>, <<term-stakeholder>>.
+
+// end::DE[]

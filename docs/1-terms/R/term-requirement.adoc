@@ -1,0 +1,65 @@
+[#term-requirement]
+
+// tag::EN[]
+==== Requirement
+
+A need of a <<term-stakeholder,stakeholder>>, or a capability or property that a system shall have.
+
+The IREB glossary distinguishes three meanings (<<ref-ireb-glossary>>):
+
+. "A need perceived by a stakeholder."
+. "A capability or property that a system shall have."
+. "A documented representation of a need, capability or property."
+
+It also distinguishes three kinds of requirements:
+
+[cols="3,4,4",options="header"]
+|===
+| Kind | Meaning | Example
+| Functional requirement | A result or behavior that a function of the system shall provide | The system calculates the shipping costs of an order.
+| <<term-quality-requirement,Quality requirement>> | A quality concern that is not covered by functional requirements | At peak load, 95% of all orders are confirmed within two seconds.
+| <<term-constraint,Constraint>> | A limitation of the solution space beyond what the other requirements make necessary | The system is operated in the company's own data center.
+|===
+
+In software architecture, constraints are often listed separately, next to the requirements, as in the iSAQB curriculum.
+
+Requirements are a major basis for <<term-architectural-decision,architectural decisions>>.
+Not all of them are equally important for the architecture: those that are difficult to meet, or expensive to meet later, deserve particular attention.
+Requirements are often incomplete, contradictory, or only assumed implicitly. Software architects therefore have to clarify them with the stakeholders.
+Conversely, architectural decisions can lead to new or changed requirements.
+
+See also <<term-influencing-factor>>, <<term-concern>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Anforderung
+
+Ein Bedürfnis eines <<term-stakeholder,Stakeholders>> oder eine Fähigkeit oder Eigenschaft, die ein System haben soll.
+
+Das IREB-Glossar unterscheidet drei Bedeutungen (<<ref-ireb-glossary>>, aus dem Englischen übersetzt):
+
+. "Ein von einem Stakeholder wahrgenommenes Bedürfnis."
+. "Eine Fähigkeit oder Eigenschaft, die ein System haben soll."
+. "Eine dokumentierte Darstellung eines Bedürfnisses, einer Fähigkeit oder Eigenschaft."
+
+Es unterscheidet außerdem drei Arten von Anforderungen:
+
+[cols="3,4,4",options="header"]
+|===
+| Art | Bedeutung | Beispiel
+| Funktionale Anforderung | Ein Ergebnis oder Verhalten, das eine Funktion des Systems bereitstellen soll | Das System berechnet die Versandkosten einer Bestellung.
+| <<term-quality-requirement,Qualitätsanforderung>> | Ein Qualitätsanliegen, das nicht durch funktionale Anforderungen abgedeckt ist | Bei Spitzenlast werden 95 % aller Bestellungen innerhalb von zwei Sekunden bestätigt.
+| <<term-constraint,Randbedingung (Einschränkung)>> | Eine Begrenzung des Lösungsraums über das hinaus, was die übrigen Anforderungen notwendig machen | Das System wird im eigenen Rechenzentrum betrieben.
+|===
+
+In der Softwarearchitektur werden Randbedingungen häufig getrennt neben den Anforderungen aufgeführt, so auch im iSAQB-Lehrplan.
+
+Anforderungen sind eine wesentliche Grundlage für <<term-architectural-decision,Architekturentscheidungen>>.
+Nicht alle sind für die Architektur gleich wichtig: Besondere Aufmerksamkeit verdienen diejenigen, die schwer oder nachträglich nur mit hohem Aufwand zu erfüllen sind.
+Anforderungen sind oft unvollständig, widersprüchlich oder werden nur implizit vorausgesetzt. Softwarearchitekt:innen müssen sie daher mit den Stakeholdern klären.
+Umgekehrt können Architekturentscheidungen zu neuen oder geänderten Anforderungen führen.
+
+Siehe auch <<term-influencing-factor>>, <<term-concern>>.
+
+// end::DE[]
