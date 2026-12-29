@@ -10,8 +10,10 @@ speed.
 
 More colloquially, if one thing increases, some other thing must decrease.
 
-Even more colloquially: There is no free lunch. Every quality attribute
+Even more colloquially: There is no free lunch. Every <<term-quality-attribute,quality attribute>>
 has a price among other quality attributes.
+
+See also <<term-architectural-decision,architectural decision>>.
 
 // end::EN[]
 
@@ -28,7 +30,9 @@ Umgangssprachlicher gesagt, wenn etwas zunimmt, muss etwas anderes
 abnehmen.
 
 Und noch umgangssprachlicher: Es gibt nichts umsonst. Für jedes
-Qualitätsmerkmal ist bei anderen Qualitätsmerkmalen ein Preis zu
+<<term-quality-attribute,Qualitätsmerkmal>> ist bei anderen Qualitätsmerkmalen ein Preis zu
 zahlen.
+
+Siehe auch <<term-architectural-decision,Architekturentscheidung>>.
 
 // end::DE[]

@@ -4,9 +4,9 @@
 
 ==== Architecture Rationale
 
-Architecture rationale records explanation, justification or reasoning about architecture decisions that have been made. The rationale for a decision can include the basis for a decision, alternatives and trade-offs considered, potential consequences of the decision and citations to sources of additional information (as defined in ISO/IEC/IEEE 42010).
+Architecture rationale records explanation, justification or reasoning about <<term-architectural-decision,architecture decisions>> that have been made. The rationale for a decision can include the basis for a decision, alternatives and trade-offs considered, potential consequences of the decision and citations to sources of additional information (as defined in ISO/IEC/IEEE 42010).
 
-
+See also <<term-rationale,rationale>>.
 
 // end::EN[]
 
@@ -15,12 +15,12 @@ Architecture rationale records explanation, justification or reasoning about arc
 ==== Architekturbegründung
 
 Die Architekturbegründung enthält Erläuterungen, Rechtfertigungen oder
-Argumentationen zu getroffenen Architekturentscheidungen. Die
+Argumentationen zu getroffenen <<term-architectural-decision,Architekturentscheidungen>>. Die
 Begründung einer Entscheidung kann die Entscheidungsgrundlage,
 berücksichtige Alternativen und Kompromisse, mögliche Folgen der
 Entscheidung und Quellenangaben für zusätzliche Informationen
 enthalten (gemäß Definition in ISO/IEC/IEEE 42010).
 
-
+Siehe auch <<term-rationale,Begründung>>.
 
 // end::DE[]

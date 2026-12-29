@@ -3,24 +3,28 @@
 // tag::EN[]
 ==== Sensitivity Point
 
-(in qualitative evaluation like ATAM):
-Element of the architecture or system influencing several quality attributes.
+(in qualitative evaluation like <<term-atam,ATAM>>):
+Element of the architecture or system influencing several <<term-quality-attribute,quality attributes>>.
 For example, if one component is responsible for both runtime performance _and_ robustness, that component is a sensitivity point.
 
 Casually said, if you mess up a sensitivity point, you will most often have more than one problem.
+
+See also <<term-tradeoff,trade-off>>.
 
 // end::EN[]
 
 // tag::DE[]
 ==== Sensitivitätspunkt
 
-(In der qualitativen Bewertung, wie ATAM): Element des
-Architektursystems, das mehrere Qualitätsmerkmale beeinflusst. Wenn
+(In der qualitativen Bewertung, wie <<term-atam,ATAM>>): Element des
+Architektursystems, das mehrere <<term-quality-attribute,Qualitätsmerkmale>> beeinflusst. Wenn
 beispielsweise eine Komponente _sowohl_ für die Laufzeitleistung _als
 auch_ die Robustheit verantwortlich ist, ist diese Komponente ein
 Sensitivitätspunkt.
 
 Salopp gesagt, wenn man einen Sensitivitätspunkt in den Sand setzt,
 hat man zumeist mehr als ein Problem.
+
+Siehe auch <<term-tradeoff,Abwägung>>.
 
 // end::DE[]

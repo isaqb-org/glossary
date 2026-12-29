@@ -4,7 +4,7 @@
 ==== Registry
 
 "A well-known object that other objects can use to find common objects and services." (quoted from
-link:https://martinfowler.com/eaaCatalog/registry.html[PoEAA]). Often implemented as a <<term-singleton,singleton>> (also a well-known design pattern).
+link:https://martinfowler.com/eaaCatalog/registry.html[PoEAA]). Often implemented as a <<term-singleton,singleton>> (also a well-known <<term-design-pattern,design pattern>>).
 
 
 // end::EN[]
@@ -16,7 +16,7 @@ link:https://martinfowler.com/eaaCatalog/registry.html[PoEAA]). Often implemente
 gemeinsame Objekte und Dienste zu finden." (Übersetztes englisches
 Zitat
 link:https://martinfowler.com/eaaCatalog/registry.html[PoEAA]).
-Häufig als <<term-singleton,Singleton>> (auch ein bekanntes Entwurfsmuster)
+Häufig als <<term-singleton,Singleton>> (auch ein bekanntes <<term-design-pattern,Entwurfsmuster>>)
 implementiert.
 
 

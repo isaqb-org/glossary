@@ -3,20 +3,24 @@
 // tag::EN[]
 ==== Relationship
 
-Generic term denoting some kind of dependency between elements of
+Generic term denoting some kind of <<term-dependency,dependency>> between elements of
 an architecture. Different types of relationship are used within
 architectures, e.g. call, notification, ownership, containment,
 creation or inheritance.
+
+See also <<term-coupling,coupling>>.
 
 // end::EN[]
 
 // tag::DE[]
 ==== Beziehung
 
-Allgemeiner Begriff zur Bezeichnung einer Art von Abhängigkeit
+Allgemeiner Begriff zur Bezeichnung einer Art von <<term-dependency,Abhängigkeit>>
 zwischen Elementen einer Architektur. In Architekturen werden
 unterschiedliche Arten von Beziehungen verwendet, z.B. Aufruf,
 Benachrichtigung, Besitz, Containment,
 Erzeugung oder Vererbung.
+
+Siehe auch <<term-coupling,Kopplung>>.
 
 // end::DE[]

@@ -6,8 +6,9 @@
 Shows the cooperation or collaboration of building blocks
 (respectively their instances) at runtime in concrete scenarios.
 Should refer to elements of the <<term-building-block-view,Building Block View>>.
-Could for example (but doesn't need to) be expressed in UML sequence or activity diagrams.
+Could for example (but doesn't need to) be expressed in <<term-uml,UML>> sequence or activity diagrams.
 
+See also <<term-sequence-diagram,sequence diagram>>.
 
 // end::EN[]
 
@@ -17,8 +18,9 @@ Could for example (but doesn't need to) be expressed in UML sequence or activity
 Zeigt die Zusammenarbeit von Bausteinen (beziehungsweise ihrer
 Instanzen) zur Laufzeit in konkreten Szenarien. Sollte auf Elemente
 der <<term-building-block-view,Bausteinsicht>> verweisen. Kann beispielsweise (muss
-aber nicht) als UML-Sequenz oder Aktivitätsdiagramm ausgedrückt
+aber nicht) als <<term-uml,UML>>-Sequenz oder Aktivitätsdiagramm ausgedrückt
 werden.
 
+Siehe auch <<term-sequence-diagram,Sequenzdiagramm>>.
 
 // end::DE[] 

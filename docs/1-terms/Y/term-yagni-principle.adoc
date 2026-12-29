@@ -5,7 +5,9 @@
 ==== YAGNI
 
 YAGNI ("You Ain’t Gonna Need It") is a principle from Extreme Programming (XP) that advises against implementing functionality unless it is actually needed.
-The goal is to reduce unnecessary complexity and keep the codebase simple and maintainable.
+The goal is to reduce unnecessary <<term-complexity,complexity>> and keep the codebase simple and maintainable.
+
+See also <<term-kiss-principle,KISS>>.
 
 // end::EN[]
 
@@ -14,6 +16,8 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 ==== YAGNI
 
 YAGNI („You Ain’t Gonna Need It“) ist ein Prinzip aus Extreme Programming (XP), das besagt, dass Funktionalität nur dann implementiert werden sollte, wenn sie tatsächlich benötigt wird – und nicht auf Vorrat.
-Ziel ist es, unnötige Komplexität zu vermeiden und den Code schlank und wartbar zu halten.
+Ziel ist es, unnötige <<term-complexity,Komplexität>> zu vermeiden und den Code schlank und wartbar zu halten.
+
+Siehe auch <<term-kiss-principle,KISS>>.
 
 // end::DE[]

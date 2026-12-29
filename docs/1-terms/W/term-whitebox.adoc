@@ -4,7 +4,7 @@
 
 ==== White Box
 
-Shows the internal structure of a system or building block, made up from blackboxes and the internal/external relationships and interfaces.
+Shows the internal structure of a system or <<term-building-block,building block>>, made up from blackboxes and the internal/external relationships and interfaces.
 
 See also <<term-blackbox,black box>>.
 
@@ -15,7 +15,7 @@ See also <<term-blackbox,black box>>.
 
 ==== Whitebox
 
-Zeigt die interne Struktur eines aus Blackboxes bestehenden Systems oder Bausteins und die internen/externen Beziehungen/Schnittstellen.
+Zeigt die interne Struktur eines aus Blackboxes bestehenden Systems oder <<term-building-block,Bausteins>> und die internen/externen Beziehungen/Schnittstellen.
 
 Siehe auch <<term-blackbox,Blackbox>>.
 

@@ -15,9 +15,11 @@ image::1_architecture/ISO-25010-EN.png
 
 The future version of the ISO standard will contain 9 of these attributes.
 
-For a list of quality attributes defined by the ISO 25010 standard, refer to <<ref-iso-25010>>.
+For a list of <<term-quality-attribute,quality attributes>> defined by the ISO 25010 standard, refer to <<ref-iso-25010>>.
 
 Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE)
+
+See also <<term-quality-model,quality model>>.
 
 // end::EN[]
 
@@ -34,7 +36,9 @@ image::1_architecture/ISO-25010-EN.png
 
 Die zukünftige Version des ISO-Standards (die Stand 2022 noch im Draft-Status ist) enthält 9 dieser Attribute.
 
-Eine Liste der in der ISO 25010 Norm definierten Qualitätsmerkmale
+Eine Liste der in der ISO 25010 Norm definierten <<term-quality-attribute,Qualitätsmerkmale>>
 findet sich unter <<ref-iso-25010>>.
+
+Siehe auch <<term-quality-model,Qualitätsmodell>>.
 
 // end::DE[]

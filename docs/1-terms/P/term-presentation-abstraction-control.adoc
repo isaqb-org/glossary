@@ -3,7 +3,7 @@
 // tag::EN[]
 ==== Presentation-Abstraction-Control (PAC)
 
-Architecture pattern used for structuring interactive software systems into a hierarchy of
+<<term-architecture-pattern,Architecture pattern>> used for structuring interactive software systems into a hierarchy of
 cooperating agents. Each agent is divided into three distinct components:
 
 * Presentation is the user interface part of the agent.
@@ -15,7 +15,7 @@ cooperating agents. Each agent is divided into three distinct components:
 // tag::DE[]
 ==== Presentation-Abstraction-Control (PAC)
 
-Architekturmuster, welches ein interaktives Softwaresystemen in eine Hierarchie von kooperierenden
+<<term-architecture-pattern,Architekturmuster>>, welches ein interaktives Softwaresystemen in eine Hierarchie von kooperierenden
 Agenten aufteilt. Jeder Agent besteht aus drei verschiedene Komponenten:
 
 * Presentation ist die Benutzeroberfläche des Agenten.

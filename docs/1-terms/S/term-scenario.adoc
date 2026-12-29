@@ -3,7 +3,7 @@
 // tag::EN[]
 ==== Scenario
 
-Quality scenarios document required quality attributes.
+Quality scenarios document required <<term-quality-attribute,quality attributes>>.
 They "... are brief narratives of expected or anticipated use of a system from both development and end-user viewpoints." (<<ref-kazman-1996>>)
 Thus, they help to describe required or desired qualities of a system in pragmatic and informal manner, yet making the abstract notion of “quality” concrete and tangible.
 
@@ -21,12 +21,14 @@ Usually scenarios are differentiated into:
 * Change scenarios (modification or growth scenarios)
 * Failure scenarios (boundary, stress, or exploratory scenarios)
 
+See also <<term-quality-requirement,quality requirement>>, <<term-quality-tree,quality tree>>.
+
 // end::EN[]
 
 // tag::DE[]
 ==== Szenario
 
-Qualitätsszenarien dokumentieren die vorgegebenen Qualitätsmerkmale.
+Qualitätsszenarien dokumentieren die vorgegebenen <<term-quality-attribute,Qualitätsmerkmale>>.
 Sie helfen bei der Beschreibung der vorgegebenen oder gewünschten
 Eigenschaften eines Systems auf pragmatische und informelle Weise und
 machen dennoch das abstrakte Konzept "Qualität" konkret und greifbar.
@@ -44,5 +46,7 @@ image::schematic-Q-scenario.png[width=50%]
 * Verwendungsszenarien (Anwendungsszenarien)
 * Änderungsszenarien (Szenarien der Veränderung oder des Wachstums)
 * Fehlerszenarien (Stressszenarien oder explorative Szenarien)
+
+Siehe auch <<term-quality-requirement,Qualitätsanforderung>>, <<term-quality-tree,Qualitätsbaum>>.
 
 // end::DE[]

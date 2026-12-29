@@ -5,11 +5,15 @@
 
 See <<term-building-block,Building block>>. Structural element of an architecture.
 
+See also <<term-interface,interface>>.
+
 // end::EN[]
 
 // tag::DE[]
 ==== Komponente
 
 Siehe <<term-building-block,Baustein>>. Strukturelement einer Architektur.
+
+Siehe auch <<term-interface,Schnittstelle>>.
 
 // end::DE[]

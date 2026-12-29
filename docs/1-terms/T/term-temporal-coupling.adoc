@@ -9,6 +9,8 @@ Different interpretations exist from various sources. Temporal coupling
 * when there's an implicit relationship between two, or more, members of a class requiring clients to invoke one member before the other. Mark Seemann, see link:https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/[Design Smell Temporal Coupling].
 * means that one system needs to wait for the response of another system before it can continue processing. See link:https://www.beeworks.be/blog/2017/rest-antipattern.html[Rest Antipattern]
 
+See also <<term-coupling,coupling>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -20,5 +22,7 @@ Es gibt unterschiedliche Interpretationen aus verschiedenen Quellen. Zeitliche K
 * wenn du oft verschiedene Komponenten gleichzeitig eincheckst (_modifizierst_). Siehe <<tornhill-2015>>.
 * wenn es eine implizite Beziehung zwischen zwei oder mehr Mitgliedern einer Klasse gibt, die es erforderlich macht, dass die Clients das eine Mitglied vor dem anderen aufrufen. Mark Seemann, siehe link:https://blog.ploeh.dk/2011/05/24/DesignSmellTemporalCoupling/[Design Smell Temporal Coupling]
 * bedeutet, dass ein System auf die Antwort eines anderen Systems warten muss, bevor es mit der Bearbeitung fortfahren kann. Siehe link:https://www.beeworks.be/blog/2017/rest-antipattern.html[Rest Antipattern]
+
+Siehe auch <<term-coupling,Kopplung>>.
 
 // end::DE[]

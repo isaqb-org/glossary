@@ -4,7 +4,7 @@
 
 ==== Blackboard
 
-Architectural pattern that is useful for problems for which no
+<<term-architecture-pattern,Architectural pattern>> that is useful for problems for which no
 deterministic solution strategies are known. In blackboard, several specialized subsystems
 assemble their knowledge to build a possibly partial or approximate solution.
 (Quoted from <<buschmann1996>>)
@@ -14,7 +14,7 @@ assemble their knowledge to build a possibly partial or approximate solution.
 // tag::DE[]
 ==== Blackboard
 
-Architekturmuster, welches oft für Probleme benutzt wird, die keine
+<<term-architecture-pattern,Architekturmuster>>, welches oft für Probleme benutzt wird, die keine
 deterministische Lösungsstrategien erlauben. Mehrere spezialisierte Teilsysteme
 fügen im Blackboard
 ihr Wissen zusammen, um eine möglicherweise partielle oder ungefähre Lösung zu erarbeiten.

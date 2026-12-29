@@ -6,6 +6,8 @@
 (syn: factoring) Breaking or dividing a complex system or problem into several smaller parts
 that are easier to understand, implement or maintain.
 
+See also <<term-building-block,building block>>, <<term-top-down,top-down>>, <<term-modular-programming,modular programming>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -15,5 +17,6 @@ that are easier to understand, implement or maintain.
 oder Problems in mehrere kleinere Teile, die
 einfacher zu verstehen, zu implementieren oder zu warten sind.
 
+Siehe auch <<term-building-block,Baustein>>, <<term-top-down,Top-Down>>, <<term-modular-programming,modulare Programmierung>>.
 
 // end::DE[]

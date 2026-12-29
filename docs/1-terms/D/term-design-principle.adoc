@@ -16,6 +16,8 @@ affects many other elements.
 occur at other elements.
 * avoid *Immobility*: An element is difficult to reuse because it cannot be disentangled from the rest of the system.
 
+See also <<term-solid-principles,S.O.L.I.D. principles>>, <<term-kiss-principle,KISS>>, <<term-yagni-principle,YAGNI>>, <<term-conceptual-integrity,conceptual integrity>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -39,6 +41,6 @@ Gleichzeitig sollten folgende _gute Eigenschaften_ angestrebt werden:
 Diese Eigenschaften wurden von Robert Martin formuliert und stammen
 von link:https://www.oodesign.com/design-principles[OODesign.com]
 
-
+Siehe auch <<term-solid-principles,S.O.L.I.D.-Prinzipien>>, <<term-kiss-principle,KISS>>, <<term-yagni-principle,YAGNI>>, <<term-conceptual-integrity,konzeptionelle Integrität>>.
 
 // end::DE[]

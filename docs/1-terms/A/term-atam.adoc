@@ -4,10 +4,12 @@
 
 ==== ATAM
 
-_Architecture Tradeoff Analysis Method_. Qualitative architecture evaluation method,
-based upon a (hierarchical) quality tree and concrete quality scenarios.
+_Architecture Tradeoff Analysis Method_. Qualitative <<term-architecture-evaluation,architecture evaluation>> method,
+based upon a (hierarchical) <<term-quality-tree,quality tree>> and concrete <<term-scenario,quality scenarios>>.
 Basic idea: Compare fine-grained quality scenarios ("<<term-quality-requirement,quality-requirements>>")
-with the corresponding architectural approaches to identify risks and trade-offs.
+with the corresponding architectural approaches to identify <<term-risk,risks>> and <<term-tradeoff,trade-offs>>.
+
+See also <<term-sensitivity-point,sensitivity point>>.
 
 // end::EN[]
 
@@ -16,10 +18,12 @@ with the corresponding architectural approaches to identify risks and trade-offs
 ==== ATAM
 
 _Architecture Tradeoff Analysis Method_. Qualitative
-Architekturbewertungsmethode, basierend auf einem (hierarchischen)
-Qualitätsbaum und konkreten Qualitätsszenarien. Grundidee: Vergleich
+<<term-architecture-evaluation,Architekturbewertungsmethode>>, basierend auf einem (hierarchischen)
+<<term-quality-tree,Qualitätsbaum>> und konkreten <<term-scenario,Qualitätsszenarien>>. Grundidee: Vergleich
 feinkörniger Qualitätsszenarien ("<<term-quality-requirement,Qualitätsanforderungen>>") mit den
-entsprechenden Architekturansätzen zur Identifizierung von Risiken und
-Kompromissen.
+entsprechenden Architekturansätzen zur Identifizierung von <<term-risk,Risiken>> und
+<<term-tradeoff,Kompromissen>>.
+
+Siehe auch <<term-sensitivity-point,Sensitivitätspunkt>>.
 
 // end::DE[]

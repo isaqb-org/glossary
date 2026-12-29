@@ -2,7 +2,7 @@
 
 // tag::EN[]
 ==== Redesign
-The alteration of software units in such a way that they fulfill a similar purpose as before, but in a different manner and possibly by different means. Often mistakenly called refactoring.
+The alteration of software units in such a way that they fulfill a similar purpose as before, but in a different manner and possibly by different means. Often mistakenly called <<term-refactoring,refactoring>>.
 
 // end::EN[]
 
@@ -11,7 +11,7 @@ The alteration of software units in such a way that they fulfill a similar purpo
 
 Die Veränderung von Softwareeinheiten, sodass sie den gleichen Zweck
 wie zuvor erfüllen, jedoch auf andere Weise und gegebenenfalls mit
-anderen Mitteln. Häufig fälschlicherweise Refactoring genannt.
+anderen Mitteln. Häufig fälschlicherweise <<term-refactoring,Refactoring>> genannt.
 
 
 // end::DE[]

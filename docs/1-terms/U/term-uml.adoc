@@ -5,9 +5,11 @@
 
 link:https://www.uml.org[Unified Modeling Language (UML)] is a graphical language for visualizing, specifying and documenting the artifacts and structures of a software system.
 
-* For building block views or the context view, use component diagrams, with either components, packages or classes to denote building blocks.
-* For runtime views, use sequence- or activity diagrams (with swim-lanes). Object diagrams can theoretically be used, but are practically not advised, as they become cluttered even for small scenarios.
-* For Deployment views, use deployment diagrams with node symbols.
+* For <<term-building-block-view,building block views>> or the context view, use component diagrams, with either components, packages or classes to denote building blocks.
+* For <<term-runtime-view,runtime views>>, use sequence- or activity diagrams (with swim-lanes). Object diagrams can theoretically be used, but are practically not advised, as they become cluttered even for small scenarios.
+* For <<term-deployment-view,Deployment views>>, use deployment diagrams with <<term-node-uml,node>> symbols.
+
+See also <<term-sequence-diagram,sequence diagram>>.
 
 // end::EN[]
 
@@ -19,13 +21,15 @@ link:https://www.uml.org[Unified Modeling Language / Vereinheitlichte Modellieru
 Grafische Sprache zur Visualisierung, Spezifizierung und
 Dokumentation der Artefakte und Strukturen eines Softwaresystems.
 
-* Verwenden Sie für Bausteinsichten oder die Kontextabgrenzung
+* Verwenden Sie für <<term-building-block-view,Bausteinsichten>> oder die Kontextabgrenzung
 Komponentendiagramme mit Komponenten, Paketen oder Klassen zur
 Bezeichnung von Bausteinen.
-* Für Laufzeitsichten verwenden Sie Sequenz- oder Aktivitätsdiagramme
+* Für <<term-runtime-view,Laufzeitsichten>> verwenden Sie Sequenz- oder Aktivitätsdiagramme
 (mit Schwimmbahnen). Objektdiagramme können theoretisch verwendet
 werden, sind aber praktisch nicht zu empfehlen, da sie auch bei
 kleinen Szenarien überhäuft erscheinen.
-* Verwenden Sie für Verteilungssichten Verteilungsdiagramme mit Knotensymbolen.
+* Verwenden Sie für <<term-deployment-view,Verteilungssichten>> Verteilungsdiagramme mit <<term-node-uml,Knotensymbolen>>.
+
+Siehe auch <<term-sequence-diagram,Sequenzdiagramm>>.
 
 // end::DE[]
