@@ -95,7 +95,7 @@ One of the most influential articles ever written in software engineering, intro
 
 **Q**
 
-- [[[ref-q42-how-to, Q42 How-to]]] _How to Use this Site_, The arc42 Quality Model, online: <https://quality.arc42.org/how-to-use-this-site/> (retrieved 2026-12-29). Licensed under link:https://creativecommons.org/licenses/by-sa/4.0/[CC BY-SA 4.0].
+- [[[ref-q42-how-to, Q42 How-to]]] _How to Use this Site_, The arc42 Quality Model, online: <https://quality.arc42.org/how-to-use-this-site/> (retrieved 2026-12-29). Quoted with permission from the authors.
 
 **R**
 
