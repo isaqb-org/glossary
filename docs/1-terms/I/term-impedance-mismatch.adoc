@@ -1,0 +1,57 @@
+[#term-impedance-mismatch]
+
+// tag::EN[]
+==== Impedance Mismatch (Object-Relational)
+
+The conceptual differences between the data model used in program code and the data model used for storage, which make it necessary to translate between the two.
+The term usually refers to object-oriented code and relational databases, but similar differences exist for functional programs and for document databases.
+
+"Because the underlying paradigms are different the two technologies do not work together seamlessly." (<<ref-ambler-mismatch>>)
+
+image::data/impedance-mismatch-EN.svg[An order as a nested object graph in memory compared to rows in three flat tables,width=100%]
+
+Typical differences:
+
+[cols="1,2,2",options="header"]
+|===
+| Aspect | Objects | Relational tables
+| Identity | Object reference | Primary key
+| Relationships | References and collections, with a direction | Foreign keys, without a direction
+| Access | Traversing from object to object | Queries and joins on sets of rows
+| Inheritance | Supported by the language | No direct equivalent
+|===
+
+An <<term-object-relational-mapper>> automates much of the translation, but does not remove the differences.
+The name is borrowed from impedance matching in electrical engineering.
+
+See also <<term-data-model>>, <<term-storage-model>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Impedance Mismatch (objekt-relational)
+
+Die konzeptionellen Unterschiede zwischen dem Datenmodell im Programmcode und dem Datenmodell der Speicherung, die eine Übersetzung zwischen beiden erforderlich machen.
+Meist sind objektorientierter Code und relationale Datenbanken gemeint, ähnliche Unterschiede bestehen aber auch bei funktionalen Programmen und bei Dokumentdatenbanken.
+
+"Weil die zugrunde liegenden Paradigmen verschieden sind, arbeiten die beiden Technologien nicht nahtlos zusammen." (<<ref-ambler-mismatch>>, aus dem Englischen übersetzt)
+
+image::data/impedance-mismatch-DE.svg[Eine Bestellung als verschachtelter Objektgraph im Hauptspeicher im Vergleich zu Zeilen in drei flachen Tabellen,width=100%]
+
+Typische Unterschiede:
+
+[cols="1,2,2",options="header"]
+|===
+| Aspekt | Objekte | Relationale Tabellen
+| Identität | Objektreferenz | Primärschlüssel
+| Beziehungen | Referenzen und Collections, mit Richtung | Fremdschlüssel, ohne Richtung
+| Zugriff | Navigation von Objekt zu Objekt | Abfragen und Joins auf Mengen von Zeilen
+| Vererbung | Von der Sprache unterstützt | Keine direkte Entsprechung
+|===
+
+Ein <<term-object-relational-mapper>> automatisiert einen großen Teil der Übersetzung, beseitigt die Unterschiede aber nicht.
+Der Name ist der Impedanzanpassung in der Elektrotechnik entlehnt.
+
+Siehe auch <<term-data-model>>, <<term-storage-model>>.
+
+// end::DE[]
