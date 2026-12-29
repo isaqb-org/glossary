@@ -6,19 +6,19 @@
 ====
 **Contributions are welcome**
 
-In case find errors, omissions or typos, or want to contribute additional content -
-please feel free to do this via one of the following ways:
+In case you find errors, omissions or typos, or would like to contribute additional content -
+please feel free to contribute in one of the following ways:
 
-- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository]
+- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository].
 - Fork the repository and create a pull request.
 
 Your input is highly appreciated by the authors.
 
 ====
-*+Writing an entry**
+**Writing an entry**
 
-The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
-Therefore, each entry should at least provide a complete and precise definition of the respective term.
+The Glossary aims to serve as the authoritative reference for terminology within the iSAQB.
+Therefore, each entry should provide at least a complete and precise definition of the respective term.
 Wherever possible, the definition should be consistent with established usage within the software architecture community.
 
 ====
@@ -68,16 +68,107 @@ If you want to add your opinion or comment to any term in the glossary, please u
 ====
 Comment (Gernot Starke)
 
-----
-
-The tiny differences found in literature regarding this term often don’t matter in real-life.
-Wrapping a component or building-block shall have a clear semantics within a single software system.
+The tiny differences found in the literature regarding this term often don’t matter in real-life.
+Wrapping a component or building block shall have clearly defined semantics within a single software system.
 ====
 
-This will yield the following output:
+----
 
-image::admonition-sample.png[Admonition sample]
+This produces the following output:
 
+[NOTE]
+====
+Comment (Gernot Starke)
+
+The tiny differences found in the literature regarding this term often don’t matter in real-life.
+Wrapping a component or building block shall have clearly defined semantics within a single software system.
 ====
 
 // end::EN[]
+
+// tag::DE[]
+
+=== Beiträge
+
+[TIP]
+====
+**Beiträge sind willkommen**
+
+Falls Du Fehler, Auslassungen oder Tippfehler findest, oder falls Du neue Inhalte beitragen möchtest, bitten wir Dich darum, dies auf eine der folgenden Weisen zu tun:
+
+- Öffne ein Issue in unserem https://github.com/isaqb-org/glossary/issues[GitHub-Repository].
+- Forke das Repository und mache einen Pull-Request.
+
+Die Autor:innen freuen sich über Deinen Input.
+
+====
+**Einträge schreiben**
+
+Das Glossar soll als maßgebliche Referenz für die innerhalb des iSAQB verwendete Terminologie dienen.
+Aus diesem Grund sollte jeder Eintrag mindestens eine vollständige und präzise Definition des jeweiligen Begriffs enthalten.
+Wann immer möglich, sollte die Definition konsistent mit etablierter Verwendung innerhalb der Softwarearchitektur-Community sein.
+
+====
+**Sprachen**
+
+Jeder Eintrag eines Begriffs sollte eine englische und eine deutsche Definition enthalten.
+Falls Du nicht in der Lage bist, den Eintrag in einer bestimmten Sprache zu formulieren, bitte um Hilfe im Pull-Request.
+
+====
+**Quellen**
+
+Idealerweise sollte jede Definition in jedem Eintrag durch eine maßgebliche Quelle unterstützt werden.
+Je breiter anerkannt und akzeptiert die Quelle innerhalb der Softwarearchitektur-Community ist, desto besser.
+Stelle Dir die folgenden Fragen:
+
+- Gibt es einen nationalen oder internationalen Standard, der den Begriff definiert?
+- Gibt es ein Buch einer anerkannten Fachperson auf diesem Gebiet, das den Begriff definiert oder erklärt?
+- Gibt es einen Eintrag für den Begriff im https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB-Glossar] oder im https://glossary.istqb.org[ISTQB-Glossar]?
+- Gibt es einen oft zitierten Blog-Post oder anderen Web-Content?
+  (Idealerweise einen, der nicht primär Marketing-Material ist.)
+
+Füge für Bücher und Standards einen entsprechenden Eintrag in den Abschnitt mit den Quellenangaben ein und verlinke ihn im Glossareintrag.
+
+Falls keine geeignete anerkannte Quelle verfügbar ist, kann dennoch ein Glossareintrag verfasst werden.
+In solchen Fällen sind die Beitragenden aufgerufen, aktiv Rückmeldung von der Softwarearchitektur-Community einzuholen.
+
+====
+**Worauf Du achten solltest**
+
+- Gilt Deine Definition nur für eine bestimmte Domäne oder einen bestimmten Kontext?
+  Falls ja, gib die entsprechende Domäne bzw. den Kontext explizit an.
+- Gibt es widersprüchliche Definitionen desselben Begriffs?
+  Falls ja, weise darauf hin und beschreibe die Unterschiede kurz.
+
+====
+**Persönliche Meinung und Kommentare**
+
+Da das Glossar von mehreren Autor:innen gemeinsam erarbeitet wird, können persönliche Meinungen und Kommentare aufgenommen werden, um einzelne Definitionen durch zusätzlichen Kontext oder weitere Perspektiven zu ergänzen.
+
+Solche Meinungen und Kommentare sollten klar von den offiziellen Definitionen abgesetzt und den jeweiligen Autor:innen zugeordnet werden.
+
+Falls Du Deine Meinung oder einen Kommentar zu einem Eintrag im Glossar hinzufügen möchtest, benutze das AsciiDoc-"admonition"-Feature wie folgt:
+
+[source,asciidoc]
+----
+[NOTE]
+====
+Kommentar (Gernot Starke)
+
+Die in der Literatur zu diesem Begriff beschriebenen geringfügigen Unterschiede spielen in der Praxis häufig keine Rolle.
+Innerhalb eines Softwaresystems muss jedoch eindeutig definiert sein, was es bedeutet, eine Komponente oder einen Baustein mit einem Wrapper zu versehen.
+====
+
+----
+
+Das erzeugt die folgende Ausgabe:
+
+[NOTE]
+====
+Kommentar (Gernot Starke)
+
+Die in der Literatur zu diesem Begriff beschriebenen geringfügigen Unterschiede spielen in der Praxis häufig keine Rolle.
+Innerhalb eines Softwaresystems muss jedoch eindeutig definiert sein, was es bedeutet, eine Komponente oder einen Baustein mit einem Wrapper zu versehen.
+====
+
+// end::DE[]
