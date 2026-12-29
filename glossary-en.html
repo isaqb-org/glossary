@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossary of Software Architecture Terminology</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.29-1-EN,</span>
+<span id="revnumber"> 2026.12.29-2-EN,</span>
 <span id="revdate">20261229</span>
 </div>
 <div id="toc" class="toc2">
@@ -1325,6 +1325,21 @@ The context view (or context diagram) shows the boundary between a system and it
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-contract-testing">Contract Testing</h4>
+<div class="paragraph">
+<p>Testing technique that verifies that a provider and its
+consumers agree on the interface contract, by checking each
+side against a shared, explicit contract instead of testing
+both together in an integrated environment.</p>
+</div>
+<div class="paragraph">
+<p>In consumer-driven contract testing, consumers record their
+expectations and the provider verifies them, so breaking
+changes are detected before release. Schema-based variants
+verify against an API description such as OpenAPI.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-correspondence">Correspondence</h4>
 <div class="paragraph">
 <p>A correspondence defines a relation between architectural description elements. Correspondences are used to express architecture relations of interest within an architecture description (or between architecture descriptions) (as defined in ISO/IEC/IEEE 42010).</p>
@@ -1698,6 +1713,20 @@ See <a href="#term-pipes-and-filters">pipes and filters</a>.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-forward-compatibility">Forward Compatibility</h4>
+<div class="paragraph">
+<p>Property of an interface or data format that allows software
+built for an older version to work with data or messages
+produced according to a newer version, typically by ignoring
+what it does not understand (e.g. unknown fields).</p>
+</div>
+<div class="paragraph">
+<p>See also backward compatibility. The terms are used
+inconsistently, depending on whether they are defined from
+the perspective of the provider or of the receiver.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-function-signature">Function Signature</h4>
 <div class="paragraph">
 <p>(Synonym: type or method signature) defines input and output of functions or methods.</p>
@@ -1792,6 +1821,39 @@ Global analysis is described in <a href="#hofmeister">[Hofmeister+2000]</a>.</p>
 The reasoning behind this is that once a measure is used as a metric for some kind of performance, there will be some focus on improving the metric instead of following the initial rationale, which was improving that which is measured by the metric.</p>
 </div>
 </div>
+<div class="sect3">
+<h4 id="term-graphql">GraphQL</h4>
+<div class="paragraph">
+<p>Query language for APIs and a runtime for executing queries
+against a typed schema. Clients describe exactly the data
+they need and typically receive it in a single response from
+a single endpoint, instead of fixed responses per resource.</p>
+</div>
+<div class="paragraph">
+<p>The schema defines the types and operations (query,
+mutation, subscription) and serves as the API contract.
+GraphQL is defined in
+<a href="https://spec.graphql.org">its specification</a> and is
+independent of the transport, though it is commonly used
+over HTTP.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-grpc">gRPC</h4>
+<div class="paragraph">
+<p>Open-source framework for
+<a href="#term-remote-procedure-call">remote procedure calls</a>,
+originally developed at Google. Interfaces and messages are
+defined in Protocol Buffers, an IDL, from which client and
+server code is generated for many languages. Calls are
+transported via HTTP/2.</p>
+</div>
+<div class="paragraph">
+<p>Besides simple request-response calls, gRPC supports
+streaming in either or both directions. See
+<a href="https://grpc.io">grpc.io</a>.</p>
+</div>
+</div>
 </div>
 <div class="sect2">
 <h3 id="_h">H</h3>
@@ -1827,6 +1889,22 @@ HTTP.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-http-caching">HTTP Caching</h4>
+<div class="paragraph">
+<p>Mechanism by which HTTP responses are stored and reused by
+clients and intermediaries (shared caches such as proxies
+and CDNs), reducing latency, load and bandwidth. Servers
+control it with headers such as Cache-Control and validators
+(ETag, Last-Modified), which let caches revalidate stored
+responses with conditional requests.</p>
+</div>
+<div class="paragraph">
+<p>Cacheability is a constraint of REST and a key tactic for
+the performance of web APIs. It is specified in
+<a href="https://www.rfc-editor.org/rfc/rfc9111">RFC 9111</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-hyrums-law">Hyrums Law</h4>
 <div class="paragraph">
 <p>Hyrums Law (named after Google engineer Hyrum Wright) states that with a large enough number of consumers, every observable behavior of your interface will be depended upon by somebody.
@@ -1837,6 +1915,20 @@ The implication of Hyrums Law is that every version that changes observable beha
 </div>
 <div class="sect2">
 <h3 id="_i">I</h3>
+<div class="sect3">
+<h4 id="term-idl">IDL (Interface Definition Language)</h4>
+<div class="paragraph">
+<p>Language-neutral notation for specifying an
+<a href="#term-interface">interface</a>, i.e. its operations and data
+types, independent of the programming language of the
+implementation. Tools generate stubs, skeletons,
+documentation or validation code from it.</p>
+</div>
+<div class="paragraph">
+<p>Examples are CORBA IDL, Protocol Buffers, Apache Thrift and
+the GraphQL schema language.</p>
+</div>
+</div>
 <div class="sect3">
 <h4 id="term-ieee-1471">IEEE-1471</h4>
 <div class="paragraph">
@@ -2663,6 +2755,24 @@ production environment. See <a href="#cockburn">[Cockburn 2005]</a>, <a href="#l
 <div class="paragraph">
 <p>Pattern-oriented Software Architecture. Series of books on software architecture
 patterns.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-postels-law">Postels Law</h4>
+<div class="paragraph">
+<p>Design guideline for communicating systems, named after Jon
+Postel and also known as the robustness principle: be
+conservative in what you send, and liberal in what you
+accept. It originates in early Internet protocol
+specifications and aims at interoperability between
+imperfect implementations.</p>
+</div>
+<div class="paragraph">
+<p>Critics point out that accepting deviations lets them spread
+and become de facto requirements, which makes protocols
+harder to evolve (see
+<a href="https://www.rfc-editor.org/rfc/rfc9413">RFC 9413</a> and
+<a href="#term-hyrums-law">Hyrums Law</a>).</p>
 </div>
 </div>
 <div class="sect3">
@@ -4283,6 +4393,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <td class="tableblock halign-left valign-top"><p class="tableblock">Kontextabgrenzung</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Contract testing</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vertragstests</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Coupling</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Kopplung, Abhängigkeit</p></td>
 </tr>
@@ -4379,6 +4493,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <td class="tableblock halign-left valign-top"><p class="tableblock">Fitnessfunktion</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Forward compatibility</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vorwärtskompatibilität</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Functional Appropriateness</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Funktionale Angemessenheit</p></td>
 </tr>
@@ -4393,6 +4511,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Functional Suitability</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Funktionale Eignung</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">IDL (Interface Definition Language)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Schnittstellenbeschreibungssprache (IDL)</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Improvement</p></td>
@@ -4545,6 +4667,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Portability</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Portierbarkeit</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Postels Law</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Robustheitsprinzip</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Principle</p></td>
@@ -5300,6 +5426,10 @@ from German to English.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Resource Utilization</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Robustheitsprinzip</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Postels Law</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Sachziele</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Security Goals</p></td>
 </tr>
@@ -5310,6 +5440,10 @@ from German to English.</p>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Schnittstellenbeschreibung</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Interface description</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Schnittstellenbeschreibungssprache (IDL)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">IDL (Interface Definition Language)</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Schnittstellendokumentation</p></td>
@@ -5408,8 +5542,16 @@ from German to English.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Deployment view</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vertragstests</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Contract testing</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Vertraulichkeit</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Confidentiality</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vorwärtskompatibilität</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Forward compatibility</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Wartbarkeit</p></td>
@@ -5814,8 +5956,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.29-1-EN<br>
-Last updated 2026-12-29 16:36:46 UTC
+ 2026.12.29-2-EN<br>
+Last updated 2026-12-29 16:39:13 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
