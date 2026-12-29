@@ -1,0 +1,63 @@
+[#term-domain]
+
+// tag::EN[]
+==== Domain
+
+Subject area to which a software system is applied, with its own knowledge, rules, and terminology.
+
+Eric Evans defines it as "a sphere of knowledge, influence, or activity. The subject area to which the user applies a program is the domain of the software." (<<ref-evans-2015>>)
+
+Examples are lending, medical diagnostics, or warehouse logistics. A domain exists independently of any software. The <<term-domain-model,domain model>> describes only those aspects of it that are relevant for solving particular problems.
+
+*Subdomains*
+
+Large domains are divided into subdomains. <<term-DDD,Domain-Driven Design>> distinguishes three types. This helps to decide where development effort pays off:
+
+[cols="2,4,3",options="header"]
+|===
+| Type | Meaning | Example: online shop
+| Core domain | The part that sets an organization apart from its competitors. It deserves the most attention and the best people. | Personal product recommendations
+| Supporting subdomain | Necessary and specific to the organization, but not a competitive advantage | Maintenance of product data
+| Generic subdomain | Needed in the same way by many organizations, often available as a ready-made solution | Accounting, sending e-mails
+|===
+
+Which type a subdomain belongs to depends on the organization: accounting is a generic subdomain for an online shop, but part of the core domain for a vendor of accounting software.
+
+*Domain and bounded context*
+
+Domains and subdomains belong to the problem. A <<term-bounded-context,bounded context>> belongs to the solution: it defines where a particular model applies. The two may coincide, but do not have to.
+
+See also <<term-domain-event,domain event>>, <<term-ubiquitous-language,ubiquitous language>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Domäne (Fachdomäne)
+
+Fachgebiet, für das ein Softwaresystem eingesetzt wird, mit eigenem Wissen, eigenen Regeln und eigenen Begriffen.
+
+Eric Evans definiert sie als "Wissens-, Einfluss- oder Tätigkeitsbereich. Das Fachgebiet, auf das Anwender:innen ein Programm anwenden, ist die Domäne der Software." (übersetztes englisches Zitat aus <<ref-evans-2015>>)
+
+Beispiele sind Kreditvergabe, medizinische Diagnostik oder Lagerlogistik. Eine Domäne existiert unabhängig von Software. Das <<term-domain-model,Domänenmodell>> beschreibt davon nur die Aspekte, die zur Lösung bestimmter Probleme wichtig sind.
+
+*Subdomänen*
+
+Große Domänen werden in Subdomänen unterteilt. <<term-DDD,Domain-Driven Design>> unterscheidet drei Arten. Das hilft bei der Entscheidung, wo sich Entwicklungsaufwand lohnt:
+
+[cols="2,4,3",options="header"]
+|===
+| Art | Bedeutung | Beispiel: Onlineshop
+| Kerndomäne (Core Domain) | Der Teil, durch den sich eine Organisation von ihrer Konkurrenz abhebt. Er verdient die meiste Aufmerksamkeit und die besten Leute. | Persönliche Produktempfehlungen
+| Unterstützende Subdomäne (Supporting Subdomain) | Notwendig und spezifisch für die Organisation, aber kein Wettbewerbsvorteil | Pflege der Produktdaten
+| Generische Subdomäne (Generic Subdomain) | Wird von vielen Organisationen in gleicher Weise benötigt und ist oft als fertige Lösung erhältlich | Buchhaltung, Versand von E-Mails
+|===
+
+Zu welcher Art eine Subdomäne gehört, hängt von der Organisation ab: Buchhaltung ist für einen Onlineshop eine generische Subdomäne, für einen Hersteller von Buchhaltungssoftware dagegen Teil der Kerndomäne.
+
+*Domäne und Kontextgrenze*
+
+Domänen und Subdomänen gehören zum Problem. Eine <<term-bounded-context,Kontextgrenze (Bounded Context)>> gehört zur Lösung: Sie legt fest, wo ein bestimmtes Modell gilt. Beide können übereinstimmen, müssen es aber nicht.
+
+Siehe auch <<term-domain-event,fachliches Ereignis>>, <<term-ubiquitous-language,allgegenwärtige Sprache>>.
+
+// end::DE[]
