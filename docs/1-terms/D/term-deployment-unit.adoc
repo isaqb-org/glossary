@@ -1,0 +1,73 @@
+[#term-deployment-unit]
+
+// tag::EN[]
+==== Deployment Unit
+
+<<term-artifact,Artifact>> or group of artifacts that is installed, updated, and rolled back as a whole.
+
+Typical examples are container images, executable files, Java archives (JAR, WAR), functions of a serverless platform, or installation packages for mobile apps.
+
+*Relationship to building blocks*
+
+The <<term-building-block-view,building block view>> shows how the source code is structured, the <<term-deployment-view,deployment view>> shows which deployment units run where. The two structures are related, but need not be identical:
+
+* In a monolith, all building blocks form a single deployment unit. It can nevertheless be cleanly divided into <<term-module,modules>>.
+* With <<term-microservice,microservices>>, each service is its own deployment unit.
+* A shared library may be contained in several deployment units.
+
+One deployment unit can run in several instances, for example on different <<term-node-uml,nodes>>.
+
+*Few or many deployment units?*
+
+[cols="1,2,2",options="header"]
+|===
+| | Advantages | Disadvantages
+| Few, large | Simple operation, calls within a process, simpler transactions | Every change requires deploying a large unit, parts cannot be scaled individually
+| Many, small | Independent releases, individual scaling, separate teams | Communication over the network, more effort for operation, monitoring, and versioning
+|===
+
+The advantages of many units only take effect if they really can be deployed independently. If several units always have to be deployed together, their <<term-coupling,coupling>> is too tight.
+
+*In practice*
+
+A deployment unit should be built only once and then pass unchanged through all environments, from test to production (see link:https://continuousdelivery.com/implementing/patterns/[Continuous Delivery]). Settings that differ between the environments are therefore kept outside.
+
+See also <<term-deployment,deployment>>, <<term-self-contained-system,self-contained system>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Verteilungsartefakt (Deployment-Einheit)
+
+<<term-artifact,Artefakt>> oder Gruppe von Artefakten, die als Ganzes installiert, aktualisiert und zurückgerollt wird.
+
+Typische Beispiele sind Container-Images, ausführbare Dateien, Java-Archive (JAR, WAR), Funktionen einer Serverless-Plattform oder Installationspakete für mobile Apps.
+
+*Verhältnis zu Bausteinen*
+
+Die <<term-building-block-view,Bausteinsicht>> zeigt, wie der Quellcode strukturiert ist, die <<term-deployment-view,Verteilungssicht>>, welche Verteilungsartefakte wo laufen. Beide Strukturen hängen zusammen, müssen aber nicht gleich sein:
+
+* In einem Monolithen bilden alle Bausteine ein einziges Verteilungsartefakt. Er kann trotzdem sauber in <<term-module,Module>> gegliedert sein.
+* Bei <<term-microservice,Microservices>> ist jeder Service ein eigenes Verteilungsartefakt.
+* Eine gemeinsam genutzte Bibliothek kann in mehreren Verteilungsartefakten enthalten sein.
+
+Ein Verteilungsartefakt kann in mehreren Instanzen laufen, zum Beispiel auf verschiedenen <<term-node-uml,Knoten>>.
+
+*Wenige oder viele Verteilungsartefakte?*
+
+[cols="1,2,2",options="header"]
+|===
+| | Vorteile | Nachteile
+| Wenige, große | Einfacher Betrieb, Aufrufe innerhalb eines Prozesses, einfachere Transaktionen | Jede Änderung erfordert die Verteilung einer großen Einheit, Teile lassen sich nicht einzeln skalieren
+| Viele, kleine | Unabhängige Releases, einzelne Skalierung, getrennte Teams | Kommunikation über das Netzwerk, mehr Aufwand für Betrieb, Überwachung und Versionierung
+|===
+
+Die Vorteile vieler Einheiten kommen nur zum Tragen, wenn sie sich wirklich unabhängig voneinander verteilen lassen. Müssen mehrere immer gemeinsam verteilt werden, ist ihre <<term-coupling,Kopplung>> zu eng.
+
+*In der Praxis*
+
+Ein Verteilungsartefakt sollte nur einmal gebaut werden und dann unverändert alle Umgebungen durchlaufen, vom Test bis zur Produktion (siehe link:https://continuousdelivery.com/implementing/patterns/[Continuous Delivery]). Einstellungen, die sich zwischen den Umgebungen unterscheiden, liegen deshalb außerhalb.
+
+Siehe auch <<term-deployment,Verteilung>>, <<term-self-contained-system,Self-contained System>>.
+
+// end::DE[]
