@@ -11,6 +11,8 @@ See <<ref-evans-2004>>.
 
 See also:
 
+* <<term-domain,Domain>>
+* <<term-domain-event,Domain Event>>
 * <<term-entity,Entity>>
 * <<term-value-object,Value Object>>
 * <<term-aggregate,Aggregate>>
@@ -31,6 +33,8 @@ Siehe <<ref-evans-2004>>.
 
 Siehe auch:
 
+* <<term-domain,Domäne>>
+* <<term-domain-event,Fachliches Ereignis (Domain Event)>>
 * <<term-entity,Entität>>
 * <<term-value-object,Wertobjekt>>
 * <<term-aggregate,Aggregat>>

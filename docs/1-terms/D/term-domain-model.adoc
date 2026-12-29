@@ -2,7 +2,7 @@
 
 // tag::EN[]
 ==== Domain Model
-The domain model is a concept of <<term-DDD,Domain-Driven Design>>. It provides a system of abstractions that describes selected aspects of a domain and can be used to solve problems related to that domain.
+The domain model is a concept of <<term-DDD,Domain-Driven Design>>. It provides a system of abstractions that describes selected aspects of a <<term-domain,domain>> and can be used to solve problems related to that domain.
 
 
 // end::EN[]
@@ -11,7 +11,7 @@ The domain model is a concept of <<term-DDD,Domain-Driven Design>>. It provides 
 ==== Domänenmodell
 
 Das Domänenmodell ist ein Konzept von <<term-DDD,Domain-Driven Design>>. Das Domänenmodell ist ein System aus
-Abstraktionen zur Beschreibung ausgewählter Aspekte einer Fachdomäne
+Abstraktionen zur Beschreibung ausgewählter Aspekte einer <<term-domain,Fachdomäne>>
 und kann zur Lösung von Problemen in Zusammenhang mit
 dieser Domäne verwendet werden.
 

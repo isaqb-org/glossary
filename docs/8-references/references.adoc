@@ -34,6 +34,7 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 **E**
 
 - [[[ref-evans-2004, Evans 2004]]] Evans, Eric: _Domain-Driven Design: Tackling Complexity in the Heart of Software,_ 1st edition, Addison-Wesley, 2004.
+- [[[ref-evans-2015, Evans 2015]]] Evans, Eric: _Domain-Driven Design Reference: Definitions and Pattern Summaries_, 2015, online: <https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf>
 
 **F**
 

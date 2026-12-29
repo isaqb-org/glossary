@@ -1,0 +1,51 @@
+[#term-domain-event]
+
+// tag::EN[]
+==== Domain Event
+
+Something that happened in the <<term-domain,domain>> and is relevant to domain experts, represented as part of the <<term-domain-model,domain model>>.
+
+Domain events are named in the past tense, using the <<term-ubiquitous-language,ubiquitous language>>, for example "order placed", "payment received", or "contract terminated".
+
+*Properties* (according to <<ref-evans-2015>>)
+
+* Domain events are ordinarily immutable, as they record something in the past.
+* They typically contain the time at which the event occurred and the identity of the <<term-entity,entities>> involved.
+
+*Distinction*
+
+* A *<<term-command,command>>* expresses an intention ("place order") and can be rejected. A domain event states a fact ("order placed").
+* A *technical event* reflects activity within the software itself, such as "button clicked" or "connection lost". It can carry information about a domain event into the system, but is not one itself.
+
+*Usage*
+
+* Building blocks or systems react to domain events of others without the sender having to know the receivers. This reduces <<term-coupling,coupling>>, but makes the overall flow harder to follow. Receivers do depend on the content and structure of the events.
+* With <<term-event-sourcing,event sourcing>>, the stored events are the source from which the current state is derived. Domain events can also be used without event sourcing.
+* Workshops such as link:https://www.eventstorming.com/[EventStorming] collect domain events in order to explore a domain together with domain experts.
+
+// end::EN[]
+
+// tag::DE[]
+==== Fachliches Ereignis (Domain Event)
+
+Etwas, das in der <<term-domain,Domäne>> geschehen und für Fachleute von Bedeutung ist, dargestellt als Teil des <<term-domain-model,Domänenmodells>>.
+
+Fachliche Ereignisse werden in der Vergangenheitsform und in der <<term-ubiquitous-language,allgegenwärtigen Sprache>> benannt, zum Beispiel "Bestellung aufgegeben", "Zahlung eingegangen" oder "Vertrag gekündigt".
+
+*Eigenschaften* (nach <<ref-evans-2015>>)
+
+* Fachliche Ereignisse sind in der Regel unveränderlich, denn sie halten etwas Vergangenes fest.
+* Sie enthalten typischerweise den Zeitpunkt des Ereignisses und die Identität der beteiligten <<term-entity,Entitäten>>.
+
+*Abgrenzung*
+
+* Ein *<<term-command,Kommando>>* drückt eine Absicht aus ("Bestellung aufgeben") und kann abgelehnt werden. Ein fachliches Ereignis stellt eine Tatsache fest ("Bestellung aufgegeben").
+* Ein *technisches Ereignis* spiegelt Vorgänge innerhalb der Software selbst wider, etwa "Schaltfläche angeklickt" oder "Verbindung unterbrochen". Es kann Informationen über ein fachliches Ereignis in das System tragen, ist aber selbst keines.
+
+*Verwendung*
+
+* Bausteine oder Systeme reagieren auf fachliche Ereignisse anderer, ohne dass der Sender die Empfänger kennen muss. Das verringert die <<term-coupling,Kopplung>>, macht aber den Gesamtablauf schwerer nachvollziehbar. Von Inhalt und Struktur der Ereignisse hängen die Empfänger weiterhin ab.
+* Beim <<term-event-sourcing,Event Sourcing>> sind die gespeicherten Ereignisse die Quelle, aus der sich der aktuelle Zustand ergibt. Fachliche Ereignisse lassen sich auch ohne Event Sourcing einsetzen.
+* Workshops wie link:https://www.eventstorming.com/[EventStorming] sammeln fachliche Ereignisse, um eine Domäne gemeinsam mit Fachleuten zu erkunden.
+
+// end::DE[]
