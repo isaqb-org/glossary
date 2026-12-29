@@ -63,6 +63,7 @@ A classic on design patterns.
 
 - [[[ref-kazman-1996, Kazman+1996]]] Kazman, R., Abowd, G., Bass, L., & Clements, P.: _Scenario-based analysis of software architecture_, IEEE software, 13(6), 47-55, 1996.
 - [[[ref-khononov-2024, Khononov 2024]]] Khononov, V.: _Balancing Coupling in Software Design_, Pearson, 2021.
+- [[[ref-kopetz-2022, Kopetz+2022]]] Kopetz, Hermann/Steiner, Wilfried: _Real-Time Systems: Design Principles for Distributed Embedded Applications_, 3rd edition, Springer, 2022.
 - [[[kruchten,Kruchten 1995]]] Kruchten, P.: Architectural Blueprints – The 4-1 View Model of Architecture. IEEE Software November 1995; 12(6), p. 42-50.
 
 **L**
