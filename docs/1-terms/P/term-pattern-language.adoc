@@ -1,0 +1,67 @@
+[#term-pattern-language]
+
+// tag::EN[]
+==== Pattern Language
+
+A set of related <<term-pattern,patterns>> for a common domain that refer to each other and are meant to be combined.
+Applying one pattern creates a new context with new problems, for which the language offers further patterns.
+
+These relationships distinguish a pattern language from a plain collection of patterns: it tells its readers not only _how_ to solve a problem, but also which problems to expect _next_.
+
+The term was coined by the architect Christopher Alexander. His book describes 253 patterns for towns, buildings, and construction, ordered from large to small (<<ref-alexander-1977>>).
+
+*Examples of pattern languages*
+
+[cols="2,2,3",options="header"]
+|===
+| Pattern language | Domain | Some of its patterns
+| Enterprise Integration Patterns (<<ref-hohpe-2003>>) | Integration of applications by messaging | Message Channel, Content-Based Router, Aggregator, Idempotent Receiver
+| Microservices patterns (<<ref-richardson-microservices>>) | <<term-microservice,Microservices>> | Database per Service, Saga, API Composition, CQRS
+| Pattern-Oriented Software Architecture, Volume 4 (<<ref-buschmann-2007>>) | Distributed systems | Layers, Broker, Proxy
+|===
+
+*Example: from one pattern to the next*
+
+The microservices pattern language leads from one decision to the problems that follow from it:
+
+. _Database per Service_ keeps services loosely coupled, because each service has its own private database.
+. New problem: a business transaction now spans several databases. _Saga_ replaces it with a sequence of local transactions.
+. New problem: a query needs data from several services. _API Composition_ or <<term-cqrs,CQRS>> solve this in different ways.
+. New problem: a service has to update its database and send a message reliably. _Transactional Outbox_ solves this.
+
+See also <<term-architecture-pattern,architecture pattern>>, <<term-design-pattern,design pattern>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Mustersprache
+
+Eine Menge zusammengehöriger <<term-pattern,Muster>> für ein gemeinsames Themengebiet, die aufeinander verweisen und miteinander kombiniert werden sollen.
+Die Anwendung eines Musters schafft einen neuen Kontext mit neuen Problemen, für welche die Mustersprache weitere Muster anbietet.
+
+Diese Beziehungen unterscheiden eine Mustersprache von einer bloßen Mustersammlung: Sie zeigt nicht nur, _wie_ sich ein Problem lösen lässt, sondern auch, welche Probleme _als Nächstes_ zu erwarten sind.
+
+Der Begriff geht auf den Architekten Christopher Alexander zurück. Sein Buch beschreibt 253 Muster für Städte, Gebäude und Konstruktion, geordnet von groß nach klein (<<ref-alexander-1977>>).
+
+*Beispiele für Mustersprachen*
+
+[cols="2,2,3",options="header"]
+|===
+| Mustersprache | Themengebiet | Einige ihrer Muster
+| Enterprise Integration Patterns (<<ref-hohpe-2003>>) | Integration von Anwendungen durch Messaging | Message Channel, Content-Based Router, Aggregator, Idempotent Receiver
+| Microservices-Muster (<<ref-richardson-microservices>>) | <<term-microservice,Microservices>> | Database per Service, Saga, API Composition, CQRS
+| Pattern-Oriented Software Architecture, Volume 4 (<<ref-buschmann-2007>>) | Verteilte Systeme | Layers, Broker, Proxy
+|===
+
+*Beispiel: von einem Muster zum nächsten*
+
+Die Mustersprache für Microservices führt von einer Entscheidung zu den Problemen, die daraus folgen:
+
+. _Database per Service_ hält Services lose gekoppelt, weil jeder Service seine eigene, private Datenbank hat.
+. Neues Problem: Eine fachliche Transaktion erstreckt sich nun über mehrere Datenbanken. _Saga_ ersetzt sie durch eine Folge lokaler Transaktionen.
+. Neues Problem: Eine Abfrage benötigt Daten mehrerer Services. _API Composition_ oder <<term-cqrs,CQRS>> lösen dies auf unterschiedliche Weise.
+. Neues Problem: Ein Service muss zuverlässig seine Datenbank ändern und eine Nachricht senden. Dies löst _Transactional Outbox_.
+
+Siehe auch <<term-architecture-pattern,Architekturmuster>>, <<term-design-pattern,Entwurfsmuster>>.
+
+// end::DE[]
