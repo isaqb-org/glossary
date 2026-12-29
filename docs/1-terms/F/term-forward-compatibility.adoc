@@ -1,0 +1,30 @@
+[#term-forward-compatibility]
+
+// tag::EN[]
+==== Forward Compatibility
+
+Property of an interface or data format that allows software
+built for an older version to work with data or messages
+produced according to a newer version, typically by ignoring
+what it does not understand (e.g. unknown fields).
+
+See also backward compatibility. The terms are used
+inconsistently, depending on whether they are defined from
+the perspective of the provider or of the receiver.
+
+// end::EN[]
+
+// tag::DE[]
+==== Vorwärtskompatibilität
+
+Eigenschaft einer Schnittstelle oder eines Datenformats, die
+es Software für eine ältere Version erlaubt, mit Daten oder
+Nachrichten nach einer neueren Version zu arbeiten,
+typischerweise indem sie ignoriert, was sie nicht versteht
+(z.B. unbekannte Felder).
+
+Siehe auch Rückwärtskompatibilität. Die Begriffe werden
+uneinheitlich verwendet, je nachdem ob sie aus Sicht des
+Anbieters oder des Empfängers definiert werden.
+
+// end::DE[]
