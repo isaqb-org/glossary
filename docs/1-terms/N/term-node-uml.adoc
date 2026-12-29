@@ -3,8 +3,9 @@
 // tag::EN[]
 ==== Node (in UML)
 
-A processing resource (execution environment, processor, machine, virtual machine, application server) where artifacts can be deployed and executed.
+A processing resource (execution environment, processor, machine, virtual machine, application server) where <<term-artifact,artifacts>> can be deployed and executed.
 
+See also <<term-deployment-view,deployment view>>.
 
 // end::EN[]
 
@@ -13,6 +14,8 @@ A processing resource (execution environment, processor, machine, virtual machin
 
 Eine Verarbeitungsressource (Ausführungsumgebung, Prozessor, Maschine,
 virtuelle Maschine, Anwendungsserver) zur Verteilung und Ausführung
-von Artefakten.
+von <<term-artifact,Artefakten>>.
+
+Siehe auch <<term-deployment-view,Verteilungssicht>>.
 
 // end::DE[]

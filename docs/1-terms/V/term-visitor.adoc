@@ -3,7 +3,7 @@
 // tag::EN[]
 ==== Visitor
 
-Design pattern for representing operations to be performed on the elements of an object
+<<term-design-pattern,Design pattern>> for representing operations to be performed on the elements of an object
 structure. Visitor lets you define a new operation without changing the
 classes of the elements on which it operates.
 (Quoted from <<gof>>.)
@@ -14,7 +14,7 @@ classes of the elements on which it operates.
 
 ==== Visitor
 
-Entwurfsmuster, um Operationen zu modellieren, die auf den Elementen einer Objektstruktur
+<<term-design-pattern,Entwurfsmuster>>, um Operationen zu modellieren, die auf den Elementen einer Objektstruktur
 durchgeführt werden. Visitor erlaubt die Definition neuer Operation, ohne bestehende
 Klassen zu ändern.
 (Nach <<gof>>.)

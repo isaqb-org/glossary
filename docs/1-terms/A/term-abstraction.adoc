@@ -10,6 +10,7 @@ A view of an element that focuses on the information relevant to a particular pu
 
 A design construct as in "Building blocks should depend on abstractions rather than on implementations."
 
+See also <<term-interface,interface>>, <<term-information-hiding,information hiding>>.
 
 // end::EN[]
 
@@ -21,5 +22,6 @@ Betrachtung eines Elements, die sich auf die für einen bestimmten
 Zweck maßgeblichen Informationen konzentriert und die übrigen
 Informationen ignoriert.
 
+Siehe auch <<term-interface,Schnittstelle>>, <<term-information-hiding,Information Hiding>>.
 
 // end::DE[]

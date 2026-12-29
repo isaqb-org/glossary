@@ -4,9 +4,11 @@
 
 ==== Wrapper
 
-(syn: Decorator, Adapter, Gateway) Patterns to abstract away the concrete interface or implementation of a component. Attach additional responsibilities to an object dynamically.
+(syn: Decorator, <<term-adapter,Adapter>>, <<term-gateway,Gateway>>) Patterns to abstract away the concrete interface or implementation of a component. Attach additional responsibilities to an object dynamically.
 
 Depending on the sources, the semantics of the term _wrapper_ may vary.
+
+See also <<term-facade,facade>>.
 
 [NOTE]
 ====
@@ -21,8 +23,10 @@ _Wrapping_ a component or building-block shall have clear semantics within a sin
 
 ==== Wrapper
 
-(Syn.: Decorator, Adapter, Gateway) Muster zum abstrahieren der konkreten Schnittstelle oder Implementierung oder Komponente.
+(Syn.: Decorator, <<term-adapter,Adapter>>, <<term-gateway,Gateway>>) Muster zum abstrahieren der konkreten Schnittstelle oder Implementierung oder Komponente.
 Wrapper fügen zusätzliche Verantwortlichkeiten dynamisch zu einem Objekt hinzu.
+
+Siehe auch <<term-facade,Fassade>>.
 
 [NOTE]
 ====

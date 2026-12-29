@@ -12,6 +12,8 @@ depict interactions between these components. See the following example.
 .Example of Sequence Diagram
 image::sequence-diagram-sample.png[]
 
+See also <<term-uml,UML>>, <<term-runtime-view,runtime view>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -26,5 +28,7 @@ zwischen diesen Komponenten. Siehe folgendes Beispiel.
 
 .Beispiel eines Sequenzdiagramms
 image::sequence-diagram-sample.png[]
+
+Siehe auch <<term-uml,UML>>, <<term-runtime-view,Laufzeitsicht>>.
 
 // end::DE[]

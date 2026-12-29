@@ -5,8 +5,8 @@
 
 Multiple meanings, depending on context:
 
-1. Boundary across which two building blocks interact or communicate with each other.
-2. Design construct that provides an abstraction of the behavior of concrete components, declares possible interactions with these components and constraints for these interactions.
+1. Boundary across which two <<term-building-block,building blocks>> interact or communicate with each other.
+2. Design construct that provides an <<term-abstraction,abstraction>> of the behavior of concrete components, declares possible interactions with these components and constraints for these interactions.
 
 An example for the second meaning is the programming language construct interface from the object-oriented language Java(tm):
 
@@ -38,8 +38,8 @@ public class Horse implements Animal {
 
 Mehrere Bedeutungen, je nach Kontext:
 
-1. Grenze, über die zwei Bausteine hinweg interagieren oder miteinander kommunizieren.
-2. Entwurfskonstrukt, welches eine Abstraktion des Verhaltens konkreter Komponenten bereitstellt und mögliche Interaktionen sowie Einschränkungen für die Interaktionen mit diesen Komponenten deklariert.
+1. Grenze, über die zwei <<term-building-block,Bausteine>> hinweg interagieren oder miteinander kommunizieren.
+2. Entwurfskonstrukt, welches eine <<term-abstraction,Abstraktion>> des Verhaltens konkreter Komponenten bereitstellt und mögliche Interaktionen sowie Einschränkungen für die Interaktionen mit diesen Komponenten deklariert.
 
 Ein Beispiel für die zweite Bedeutung ist das Programmiersprachenkonstrukt Interface aus der objektorientierten Sprache Java(tm):
 

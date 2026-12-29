@@ -4,11 +4,11 @@
 
 ==== Architecture Evaluation
 
-Quantitative or qualitative assessment of a (software or system) architecture.
+<<term-quantative-evaluation,Quantitative>> or <<term-qualitative-evaluation,qualitative>> assessment of a (software or system) architecture.
 Determines if an architecture can achieve its target qualities or
 quality attributes.
 
-See <<term-assessment,Assessment>>
+See also <<term-assessment,Assessment>>, <<term-atam,ATAM>>, <<term-scenario,scenario>>, <<term-risk,risk>>.
 
 [NOTE]
 ====
@@ -22,11 +22,11 @@ In my opinion the terms _architecture analysis_ or _architecture assessment_ are
 
 ==== Architekturbewertung
 
-Quantitative oder qualitative Beurteilung einer (Software- oder
+<<term-quantative-evaluation,Quantitative>> oder <<term-qualitative-evaluation,qualitative>> Beurteilung einer (Software- oder
 System-) Architektur. Erlaubt es, festzustellen, ob eine Architektur ihre
 Zieleigenschaften oder Qualitätsmerkmale erreichen kann.
 
-Siehe <<term-assessment,Beurteilung>>
+Siehe auch <<term-assessment,Beurteilung>>, <<term-atam,ATAM>>, <<term-scenario,Szenario>>, <<term-risk,Risiko>>.
 
 [NOTE]
 ====

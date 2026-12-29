@@ -4,7 +4,9 @@
 ==== Fitness Function
 "An architectural fitness function provides an objective integrity assessment of some architectural characteristics." (<<ref-ford-2017>>).
 
-A fitness function is derived from manual evaluations and automated tests and shows to which extent architectural or quality requirements are met.
+A fitness function is derived from manual evaluations and automated tests and shows to which extent architectural or <<term-quality-requirement,quality requirements>> are met.
+
+See also <<term-architecture-evaluation,architecture evaluation>>.
 
 // end::EN[]
 
@@ -12,6 +14,8 @@ A fitness function is derived from manual evaluations and automated tests and sh
 ==== Fitnessfunktion
 "Eine architektonische Fitnessfunktion bietet eine objektive Integritätsbewertung einiger architektonischer Merkmale." (<<ref-ford-2017>>).
 
-Eine Fitnessfunktion wird aus manuellen Bewertungen und automatisierten Tests abgeleitet und zeigt, inwieweit die Architektur- oder Qualitätsanforderungen erfüllt werden.
+Eine Fitnessfunktion wird aus manuellen Bewertungen und automatisierten Tests abgeleitet und zeigt, inwieweit die Architektur- oder <<term-quality-requirement,Qualitätsanforderungen>> erfüllt werden.
+
+Siehe auch <<term-architecture-evaluation,Architekturbewertung>>.
 
 // end::DE[]

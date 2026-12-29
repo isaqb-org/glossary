@@ -4,7 +4,7 @@
 
 ==== Adapter
 
-The adapter is a design pattern that allows the interface of an existing component to be used from another interface. It is often used to make existing components cooperate with others without modifying their source code.
+The adapter is a <<term-design-pattern,design pattern>> that allows the interface of an existing component to be used from another interface. It is often used to make existing components cooperate with others without modifying their source code.
 
 
 // end::EN[]
@@ -13,7 +13,7 @@ The adapter is a design pattern that allows the interface of an existing compone
 
 ==== Adapter
 
-Ein Adapter ist ein Entwurfsmuster, das die Nutzung einer vorhandenen
+Ein Adapter ist ein <<term-design-pattern,Entwurfsmuster>>, das die Nutzung einer vorhandenen
 Schnittstelle von einer anderen Schnittstelle aus ermöglicht. Er wird
 häufig dazu verwendet, vorhandene Komponenten ohne Veränderung ihres
 Quellcodes dazu zu bringen, mit anderen Komponenten

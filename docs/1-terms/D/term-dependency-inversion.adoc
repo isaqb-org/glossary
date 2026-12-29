@@ -5,6 +5,8 @@
 
 High level (abstract) elements should not depend upon low level (specific) elements. "Details should depend upon abstractions" (<<martin-2003>>). One of the <<term-solid-principles,SOLID principles>>, nicely explained by link:https://martinfowler.com/articles/dipInTheWild.html[Brett Schuchert], and closely related to the <<term-stable-dependencies-principle,SDP>> and <<term-stable-abstractions-principle,SAP>>.
 
+See also <<term-abstraction,abstraction>>, <<term-dependency-injection,dependency injection>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -16,5 +18,7 @@ Abstraktionen abhängen (<<martin-2003>>). Eines der
 <<term-solid-principles,SOLID-Prinzipien>>, das link:https://martinfowler.com/articles/dipInTheWild.html[Brett Schuchert]
 anschaulich erläutert, und das eng mit dem <<term-stable-dependencies-principle,SDP>> und
 <<term-stable-abstractions-principle,SAP>> zusammenhängt.
+
+Siehe auch <<term-abstraction,Abstraktion>>, <<term-dependency-injection,Dependency Injection>>.
 
 // end::DE[]

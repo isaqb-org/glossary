@@ -9,6 +9,8 @@ structure without prescribing the content of these single files.
 
 A well known example of such templates is link:https://www.arc42.de/[arc42]
 
+See also <<term-arc42,arc42>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -20,5 +22,7 @@ andere Dateien, insbesondere Dokumente, in eine vordefinierte Struktur
 einzubetten, ohne den Inhalt dieser einzelnen Dateien vorzugeben.
 
 Ein sehr bekanntes Template ist link:https://www.arc42.de/[arc42]
+
+Siehe auch <<term-arc42,arc42>>.
 
 // end::DE[]

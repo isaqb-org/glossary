@@ -3,7 +3,7 @@
 // tag::EN[]
 ==== Principal
 
-Principals in a security context are entities which have been authenticated and
+Principals in a security context are entities which have been <<term-authentication,authenticated>> and
 can be assigned permissions to. A principal can be a user but for example also
 other services or a process running on a system. The term is used in the 
 link:https://docs.oracle.com/javase/8/docs/api/java/security/Principal.html[Java environment]
@@ -20,7 +20,7 @@ link:https://www.rfc-editor.org/rfc/rfc4121[Kerberos RFC4121]).
 // tag::DE[]
 ==== Principal
 
-Im Sicherheitskontext sind Principals Entitäten, die authentifiziert
+Im Sicherheitskontext sind Principals Entitäten, die <<term-authentication,authentifiziert>>
 wurden und denen Berechtigungen zugewiesen werden können. Principals
 können Benutzer, aber auch andere Dienste oder ein auf einem System
 laufender Prozess sein. Der Begriff wird in der

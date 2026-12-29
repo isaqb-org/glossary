@@ -11,6 +11,8 @@ Coupling is usually contrasted with <<term-cohesion,cohesion>>. Low coupling oft
 and vice versa. Low coupling is often a sign of a well-structured system.
 When combined with high cohesion, it supports understandability and maintainability.
 
+See also <<term-static-coupling,static coupling>>, <<term-dynamic-coupling,dynamic coupling>>, <<term-temporal-coupling,temporal coupling>>.
+
 // end::EN[]
 
 // tag::DE[]
@@ -26,6 +28,6 @@ der Regel im Gegensatz zu <<term-cohesion,Kohäsion>>. Lose Kopplung korreliert 
 Lose Kopplung ist oft ein Zeichen für ein gut strukturiertes System.
 Zusammen mit starker Kohäsion unterstützt sie Verständlichkeit und Wartbarkeit.
 
-
+Siehe auch <<term-static-coupling,statische Kopplung>>, <<term-dynamic-coupling,dynamische Kopplung>>, <<term-temporal-coupling,zeitliche Kopplung>>.
 
 // end::DE[]

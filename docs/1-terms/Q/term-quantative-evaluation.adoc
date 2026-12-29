@@ -4,8 +4,10 @@
 ==== Quantitative Evaluation
 
 (syn: quantative analysis): Measure or count values of software artifacts,
-e.g. <<term-coupling,coupling>>, cyclomatic complexity, size, test coverage. Metrics like these
+e.g. <<term-coupling,coupling>>, <<term-cyclomatic-complexity,cyclomatic complexity>>, size, test coverage. Metrics like these
 can help to identify critical parts or elements of systems.
+
+See also <<term-goodharts-law,Goodhart's Law>>.
 
 // end::EN[]
 
@@ -13,9 +15,9 @@ can help to identify critical parts or elements of systems.
 ==== Quantitative Bewertung
 
 (Syn.: quantitative Analyse): Messung oder Zählung von Werten von
-Softwareartefakten, z.B. <<term-coupling,Kopplung>>, zyklomatische
-Komplexität, Größe, Testabdeckung. Kennzahlen wie diese helfen bei der
+Softwareartefakten, z.B. <<term-coupling,Kopplung>>, <<term-cyclomatic-complexity,zyklomatische Komplexität>>, Größe, Testabdeckung. Kennzahlen wie diese helfen bei der
 Identifizierung von kritischen Teilen oder Elementen von Systemen.
 
+Siehe auch <<term-goodharts-law,Goodharts Law>>.
 
 // end::DE[]

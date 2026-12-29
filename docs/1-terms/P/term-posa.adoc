@@ -3,8 +3,7 @@
 // tag::EN[]
 ==== POSA
 
-Pattern-oriented Software Architecture. Series of books on software architecture
-patterns.
+Pattern-oriented Software Architecture. Series of books on <<term-architecture-pattern,software architecture patterns>>.
 
 // end::EN[]
 
@@ -12,6 +11,6 @@ patterns.
 ==== POSA
 
 Pattern-oriented Software Architecture.
-Buchreihe zu Softwarearchitekturmustern.
+Buchreihe zu <<term-architecture-pattern,Softwarearchitekturmustern>>.
 
 // end::DE[]

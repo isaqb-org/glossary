@@ -5,8 +5,10 @@
 
 KISS ("Keep It Simple, Stupid") is a software development principle
 that encourages keeping systems and code as simple as possible.
-The goal is to avoid unnecessary complexity,
+The goal is to avoid unnecessary <<term-complexity,complexity>>,
 improve maintainability, and reduce potential sources of errors.
+
+See also <<term-yagni-principle,YAGNI>>.
 
 // end::EN[]
 
@@ -15,7 +17,9 @@ improve maintainability, and reduce potential sources of errors.
 
 KISS („Keep It Simple, Stupid“) ist ein Prinzip aus der Softwareentwicklung,
 das dazu ermutigt, Systeme und Code so einfach wie möglich zu halten.
-Ziel ist es, unnötige Komplexität zu vermeiden,
+Ziel ist es, unnötige <<term-complexity,Komplexität>> zu vermeiden,
 die Wartbarkeit zu verbessern und Fehlerquellen zu reduzieren.
+
+Siehe auch <<term-yagni-principle,YAGNI>>.
 
 // end::DE[]

@@ -3,7 +3,7 @@
 // tag::EN[]
 ==== Model-View-Update (MVU)
 
-Architecture pattern, often used to implement user interfaces. It emphasizes immutability
+<<term-architecture-pattern,Architecture pattern>>, often used to implement user interfaces. It emphasizes immutability
 and unidirectional data flow. It consists of three parts:
 
 * Model represents the application's state as an immutable data structure.
@@ -15,7 +15,7 @@ and unidirectional data flow. It consists of three parts:
 // tag::DE[]
 ==== Model-View-Update (MVU)
 
-Architekturmuster, das häufig zur Implementierung von Benutzeroberflächen verwendet wird.
+<<term-architecture-pattern,Architekturmuster>>, das häufig zur Implementierung von Benutzeroberflächen verwendet wird.
 Es beruht auf unveränderbaren Daten und unidirektionalem Datenfluss. Es besteht aus drei Teilen:
 
 * Model repräsentiert den Zustand der Anwendung als unveränderbare Datenstruktur.
