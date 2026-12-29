@@ -75,6 +75,21 @@ Before each render, the Ruby extension `extensions/glossary-generators.rb` (load
 These files are not under version control. If the translation JSON violates the <<rules-for-translation,rules>>, the build will fail.
 To (re-)generate them without a full build, e.g. for an AsciiDoc preview in your IDE, run `ruby extensions/glossary-generators.rb` (requires a local Ruby).
 
+[[data-export]]
+=== Data Export for isaqb.org
+
+Every build also writes `build/glossary.json` (see `extensions/glossary-export.rb`): every term and every reference, in English and German, and the links between them.
+A release publishes the file as https://public.isaqb.org/glossary/glossary.json.
+The website isaqb.org builds a page per term and per reference and the glossary graph from it (issue https://github.com/isaqb-org/glossary/issues/275[#275]).
+
+* **The structure of the file is an interface to the website.** A field that changes its meaning or goes away needs a higher `FORMAT` in `extensions/glossary-export.rb` and a change on the website.
+* The address of a term on the website is its anchor without `term-`, in lower case: `[#term-coupling]` becomes `/glossary/coupling/`. Do not change the anchor of a released term.
+* A definition is exported as HTML. A link to another term or to a reference (`<<term-coupling>>`, `<<ref-iso-25010>>`) names its target, and the website adds the address. These links are the lines of the graph.
+* `topics/glossary-topics.json` assigns the terms to topics, which group the list and the graph. The topics are a proposal until the working group has reviewed them. A term that no topic lists is exported in the topic "Other terms", and the build prints its name.
+* The build fails if a definition links a term or a reference that does not exist, if two terms get the same address, or if a term takes an address the website needs itself (`graph`, `references`).
+
+To write the file without a full build, run `./curriculum-build.sh html EN`, or `ruby extensions/glossary-export.rb` (requires a local Ruby with the `asciidoctor` gem).
+
 [[about-translation-tables]]
 == About Translation Tables
 
