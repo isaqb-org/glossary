@@ -1,0 +1,73 @@
+[#term-software-architect]
+
+// tag::EN[]
+==== Software Architect
+
+Role with responsibility for the <<term-software-architecture,software architecture>> of one or more systems.
+
+It is a role, not necessarily a position or job title. Depending on the organization and the system, it can be filled by one person, by several people, or by an entire team. People can also combine it with other roles, such as developer.
+
+*Tasks and responsibilities*
+
+According to the link:https://public.isaqb.org/curriculum-foundation/[iSAQB Foundation Level curriculum], they include:
+
+* clarifying requirements and <<term-constraint,constraints>> with the <<term-stakeholder,stakeholders>>
+* deciding on the decomposition into <<term-building-block,building blocks>>, their interfaces and dependencies, and on <<term-cross-cutting-concern,cross-cutting concerns>>
+* communicating and documenting the architecture, and explaining the consequences of <<term-architectural-decision,architectural decisions>>
+* accompanying the implementation and incorporating feedback
+* analyzing and evaluating the architecture, especially with regard to <<term-risk,risks>>
+
+*Who fills the role?*
+
+Every system has an architecture, whether it was consciously designed or not. Organizations can, however, choose whether and how they employ architects.
+Gregor Hohpe describes four models (<<ref-hohpe-2021>>, based on work by Stefan Toth and Michael Plöd):
+
+[cols="2,3,3",options="header"]
+|===
+| Model | Who does the architecture work? | Assessment
+| Benevolent dictator | An architect or a team of architects gives directions to the developers | Often a necessary starting point in large organizations, but feedback from the implementation may be lacking
+| Primus inter pares ("first among equals") | Architects are members of the development teams and focus on structure and trade-offs | Short feedback loops; needs a common foundation for the teams and documented decisions
+| Architecture without architects | Several or all team members share the task | Works well for mature teams with decision discipline
+| Inmates running the asylum | Nobody does it consciously | Often leads to excessive complexity and slows teams down
+|===
+
+The last two models look alike, as nobody has the title "architect" in either of them. The difference is whether the task is performed consciously.
+There is no single best model: large organizations often combine several of them or move from one to another over time.
+
+// end::EN[]
+
+// tag::DE[]
+==== Softwarearchitekt:in
+
+Rolle mit Verantwortung für die <<term-software-architecture,Softwarearchitektur>> eines oder mehrerer Systeme.
+
+Es handelt sich um eine Rolle, nicht zwingend um eine Stelle oder einen Titel. Je nach Organisation und System kann sie von einer Person, von mehreren Personen oder von einem ganzen Team ausgefüllt werden. Sie lässt sich auch mit anderen Rollen verbinden, etwa mit der Softwareentwicklung.
+
+*Aufgaben und Verantwortung*
+
+Laut link:https://public.isaqb.org/curriculum-foundation/[iSAQB-Lehrplan für den Foundation Level] gehören dazu:
+
+* Anforderungen und <<term-constraint,Randbedingungen (Einschränkungen)>> mit den <<term-stakeholder,Stakeholdern>> klären
+* über die Zerlegung in <<term-building-block,Bausteine>>, deren Schnittstellen und Abhängigkeiten sowie über <<term-cross-cutting-concern,Querschnittsthemen>> entscheiden
+* die Architektur kommunizieren und dokumentieren sowie die Konsequenzen von <<term-architectural-decision,Architekturentscheidungen>> erläutern
+* die Umsetzung begleiten und Rückmeldungen einarbeiten
+* die Architektur analysieren und bewerten, insbesondere im Hinblick auf <<term-risk,Risiken>>
+
+*Wer füllt die Rolle aus?*
+
+Jedes System hat eine Architektur, ob bewusst entworfen oder nicht. Organisationen können jedoch wählen, ob und wie sie Architekt:innen einsetzen.
+Gregor Hohpe beschreibt vier Modelle (<<ref-hohpe-2021>>, nach Stefan Toth und Michael Plöd):
+
+[cols="2,3,3",options="header"]
+|===
+| Modell | Wer leistet die Architekturarbeit? | Einschätzung
+| Benevolent Dictator ("wohlwollender Diktator") | Eine Person oder ein Architekturteam macht den Entwicklungsteams Vorgaben | In großen Organisationen oft ein notwendiger Ausgangspunkt, aber Rückmeldungen aus der Umsetzung können fehlen
+| Primus inter Pares ("Erster unter Gleichen") | Architekt:innen gehören zu den Entwicklungsteams und achten besonders auf Struktur und Kompromisse | Kurze Feedbackschleifen; braucht eine gemeinsame Grundlage für die Teams und dokumentierte Entscheidungen
+| Architecture without Architects ("Architektur ohne Architekt:innen") | Mehrere oder alle Teammitglieder teilen sich die Aufgabe | Funktioniert gut bei reifen Teams mit Entscheidungsdisziplin
+| Inmates Running the Asylum ("Die Insassen leiten die Anstalt") | Niemand tut es bewusst | Führt oft zu übermäßiger Komplexität und bremst die Teams
+|===
+
+Die letzten beiden Modelle sehen ähnlich aus, da in beiden niemand den Titel "Architekt:in" trägt. Der Unterschied liegt darin, ob die Aufgabe bewusst wahrgenommen wird.
+Es gibt nicht das eine beste Modell: Große Organisationen kombinieren oft mehrere oder wechseln im Laufe der Zeit von einem zum anderen.
+
+// end::DE[]

@@ -51,6 +51,7 @@ A classic on design patterns.
 **H**
 
 - [[[hargis,Hargis+2004]]] Hargis, Gretchen et al.: Quality Technical Information: A Handbook for Writers and Editors. Prentice Hall, IBM Press, 2004.
+- [[[ref-hohpe-2021, Hohpe 2021]]] Hohpe, Gregor: _Would you like architects with your architecture?_, The Architect Elevator, June 2021, online: <https://architectelevator.com/architecture/organizing-architecture/>
 - [[[hofmeister, Hofmeister+2000]]] Hofmeister, Christine/Nord, Robert/Soni, Dilip]]]: _Applied Software Architecture,_ 1st edition, Addison-Wesley, 1999
 - [[[hombergs,Hombergs 2024]]] Hombergs, Tom: Get Your Hands Dirty on Clean Architecture, Packt, 2nd edition 2024.
 
