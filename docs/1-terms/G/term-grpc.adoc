@@ -1,0 +1,33 @@
+[#term-grpc]
+
+// tag::EN[]
+==== gRPC
+
+Open-source framework for
+<<term-remote-procedure-call,remote procedure calls>>,
+originally developed at Google. Interfaces and messages are
+defined in Protocol Buffers, an IDL, from which client and
+server code is generated for many languages. Calls are
+transported via HTTP/2.
+
+Besides simple request-response calls, gRPC supports
+streaming in either or both directions. See
+link:https://grpc.io[grpc.io].
+
+// end::EN[]
+
+// tag::DE[]
+==== gRPC
+
+Open-Source-Framework für
+<<term-remote-procedure-call,Remote Procedure Calls>>,
+ursprünglich bei Google entwickelt. Schnittstellen und
+Nachrichten werden in Protocol Buffers definiert, einer IDL,
+aus der Client- und Servercode für viele Sprachen generiert
+wird. Aufrufe werden über HTTP/2 transportiert.
+
+Neben einfachen Anfrage-Antwort-Aufrufen unterstützt gRPC
+Streaming in eine oder beide Richtungen. Siehe
+link:https://grpc.io[grpc.io].
+
+// end::DE[]
