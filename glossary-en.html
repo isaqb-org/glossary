@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossary of Software Architecture Terminology</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.29-2-EN,</span>
+<span id="revnumber"> 2026.12.29-3-EN,</span>
 <span id="revdate">20261229</span>
 </div>
 <div id="toc" class="toc2">
@@ -518,6 +518,24 @@ using mocks) and enables generating documentation and code.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-api-gateway">API Gateway</h4>
+<div class="paragraph">
+<p>Building block that is the single entry point for API
+consumers. It receives requests, routes them to backend
+services and handles cross-cutting concerns such as
+authentication, rate limiting, caching, monitoring and
+protocol translation. A specialization of the
+<a href="#term-gateway">gateway</a> pattern, often used in
+<a href="#term-microservice">microservice</a> architectures to hide the
+internal service structure from consumers.</p>
+</div>
+<div class="paragraph">
+<p>Risks are a single point of failure, a performance
+bottleneck and the tendency to accumulate business logic,
+which should remain in the services.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-appropriateness">Appropriateness</h4>
 <div class="paragraph">
 <p>(syn: adequacy) Suitability for a particular purpose.</p>
@@ -782,6 +800,21 @@ signatures.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-asyncapi">AsyncAPI</h4>
+<div class="paragraph">
+<p>Specification for describing message-driven and event-driven
+APIs in a machine-readable format (YAML or JSON): channels,
+messages, payload schemas and protocol bindings (e.g. Kafka,
+AMQP, MQTT, WebSockets). It does for asynchronous APIs what
+OpenAPI does for HTTP request-response APIs.</p>
+</div>
+<div class="paragraph">
+<p>Maintained by the AsyncAPI Initiative, an open-source
+project hosted by the Linux Foundation. See
+<a href="https://www.asyncapi.com/docs/reference/specification/latest">the specification</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-atam">ATAM</h4>
 <div class="paragraph">
 <p><em>Architecture Tradeoff Analysis Method</em>. Qualitative architecture evaluation method,
@@ -872,6 +905,20 @@ Refer to <a href="#ref-iso-25010">[ISO-25010]</a>.</p>
 </div>
 <div class="sect2">
 <h3 id="_b">B</h3>
+<div class="sect3">
+<h4 id="term-backward-compatibility">Backward Compatibility</h4>
+<div class="paragraph">
+<p>Property of an interface or data format that allows a new
+version to be used by software built for an earlier version,
+without changes to that software. A change that preserves
+backward compatibility does not break existing consumers.</p>
+</div>
+<div class="paragraph">
+<p>See also forward compatibility. The terms are used
+inconsistently, depending on whether they are defined from
+the perspective of the provider or of the receiver.</p>
+</div>
+</div>
 <div class="sect3">
 <h4 id="term-blackbox">Black Box</h4>
 <div class="paragraph">
@@ -4313,6 +4360,10 @@ The goal is to reduce unnecessary complexity and keep the codebase simple and ma
 <td class="tableblock halign-left valign-top"><p class="tableblock">Verfügbarkeit</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Backward compatibility</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rückwärtskompatibilität</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Bounded Context</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Kontextgrenze</p></td>
 </tr>
@@ -5430,6 +5481,10 @@ from German to English.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Postels Law</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rückwärtskompatibilität</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Backward compatibility</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Sachziele</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Security Goals</p></td>
 </tr>
@@ -5956,8 +6011,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.29-2-EN<br>
-Last updated 2026-12-29 16:39:13 UTC
+ 2026.12.29-3-EN<br>
+Last updated 2026-12-29 16:46:23 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>

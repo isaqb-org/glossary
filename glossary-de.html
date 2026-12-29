@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossar für Begriffe rund um Softwarearchitektur</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.29-2-DE,</span>
+<span id="revnumber"> 2026.12.29-3-DE,</span>
 <span id="revdate">20261229</span>
 </div>
 <div id="toc" class="toc2">
@@ -405,6 +405,25 @@ Dokumentation und Code.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-api-gateway">API Gateway</h4>
+<div class="paragraph">
+<p>Baustein, der als zentraler Einstiegspunkt für
+API-Konsumenten dient. Er nimmt Anfragen entgegen, leitet
+sie an Backend-Services weiter und übernimmt
+querschnittliche Aufgaben wie Authentifizierung,
+Ratenbegrenzung, Caching, Monitoring und
+Protokollübersetzung. Eine Spezialisierung des
+<a href="#term-gateway">Gateway</a>-Musters, oft in
+<a href="#term-microservice">Microservice</a>-Architekturen genutzt, um
+die interne Servicestruktur vor Konsumenten zu verbergen.</p>
+</div>
+<div class="paragraph">
+<p>Risiken sind ein Single Point of Failure, ein
+Performance-Engpass und die Tendenz, Fachlogik anzusammeln,
+die in den Services bleiben sollte.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-arc42">arc42</h4>
 <div class="paragraph">
 <p>Kostenfreies Open-Source <a href="https://arc42.org/">Template</a> zur
@@ -694,6 +713,22 @@ werden. Siehe <a href="#schneier-96">[Schneier 1996]</a>.</p>
 <div class="paragraph">
 <p>Asymmetrische Kryptografie ist die Grundlage für <a href="#term-pki">PKI</a>
 und digitale Signaturen.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-asyncapi">AsyncAPI</h4>
+<div class="paragraph">
+<p>Spezifikation zur Beschreibung nachrichten- und
+ereignisgesteuerter APIs in einem maschinenlesbaren Format
+(YAML oder JSON): Kanäle, Nachrichten, Payload-Schemata und
+Protokollbindungen (z.B. Kafka, AMQP, MQTT, WebSockets). Sie
+leistet für asynchrone APIs, was OpenAPI für
+HTTP-Anfrage-Antwort-APIs leistet.</p>
+</div>
+<div class="paragraph">
+<p>Wird von der AsyncAPI Initiative gepflegt, einem
+Open-Source-Projekt der Linux Foundation. Siehe
+<a href="https://www.asyncapi.com/docs/reference/specification/latest">die Spezifikation</a>.</p>
 </div>
 </div>
 <div class="sect3">
@@ -3644,6 +3679,21 @@ Engineering tatsächlich funktioniert hat.</p>
 <p>Eine großartige Programmiersprache.</p>
 </div>
 </div>
+<div class="sect3">
+<h4 id="term-backward-compatibility">Rückwärtskompatibilität</h4>
+<div class="paragraph">
+<p>Eigenschaft einer Schnittstelle oder eines Datenformats, die
+es erlaubt, eine neue Version mit Software zu nutzen, die
+für eine frühere Version gebaut wurde, ohne diese Software
+zu ändern. Eine Änderung, die Rückwärtskompatibilität
+bewahrt, beeinträchtigt bestehende Konsumenten nicht.</p>
+</div>
+<div class="paragraph">
+<p>Siehe auch Vorwärtskompatibilität. Die Begriffe werden
+uneinheitlich verwendet, je nachdem ob sie aus Sicht des
+Anbieters oder des Empfängers definiert werden.</p>
+</div>
+</div>
 </div>
 <div class="sect2">
 <h3 id="_s">S</h3>
@@ -4765,6 +4815,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Verfügbarkeit</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Backward compatibility</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rückwärtskompatibilität</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Bounded Context</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Kontextgrenze</p></td>
 </tr>
@@ -5861,6 +5915,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Postels Law</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Rückwärtskompatibilität</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Backward compatibility</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Sachziele</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Security Goals</p></td>
 </tr>
@@ -6386,8 +6444,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.29-2-DE<br>
-Last updated 2026-12-29 16:39:13 UTC
+ 2026.12.29-3-DE<br>
+Last updated 2026-12-29 16:46:23 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
