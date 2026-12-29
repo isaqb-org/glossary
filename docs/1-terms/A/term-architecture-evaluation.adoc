@@ -11,8 +11,8 @@ quality attributes.
 See <<term-assessment,Assessment>>
 
 [NOTE]
+.Comment (Gernot Starke)
 ====
-###### Comment (Gernot Starke)
 In my opinion the terms _architecture analysis_ or _architecture assessment_ are more appropriate, as _evaluation_ contains _value_, implying numerical assessment or metrics, which is usually only _part_ of what you should do in architecture analysis.
 ====
 
@@ -29,9 +29,8 @@ Zieleigenschaften oder Qualitätsmerkmale erreichen kann.
 Siehe <<term-assessment,Beurteilung>>
 
 [NOTE]
+.Anmerkung (Gernot Starke)
 ====
-Anmerkung (Gernot Starke)
-
 Ich halte die Begriffe _Architekturanalyse_ oder
 _Architekturbeurteilung_ für passender, da in _Bewertung Wert_
 mitschwingt und eine numerische Beurteilung oder Kennzahlen impliziert

@@ -19,7 +19,7 @@ spezifizierten Zielen in einem spezifizierten Nutzungskontext genutzt
 werden kann. Es besteht aus folgenden Teilmerkmalen: 
 <<term-appropriateness-recognizability-quality-attribute,Erkennbarkeit der Brauchbarkeit>>, 
 <<term-learnability-quality-attribute,Erlernbarkeit>>,
-<<term-usability-quality-attribute,Bedienbarkeit>>, 
+<<term-operability-quality-attribute,Bedienbarkeit>>, 
 <<term-user-error-protection-quality-attribute,Schutz vor Fehlbedienung>>, 
 <<term-user-interface-aesthetics-quality-attribute,Ästhetik der Benutzeroberfläche>>, 
 <<term-accessibility-quality-attribute,Zugänglichkeit>>.
