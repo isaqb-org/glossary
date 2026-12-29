@@ -34,6 +34,7 @@ Gleichzeitig sollten folgende _gute Eigenschaften_ angestrebt werden:
 * Lose <<term-coupling,Kopplung>>
 * Hohe <<term-cohesion,Kohäsion>>
 * <<term-separation-of-concern,Separation of Concerns>> oder das Einhalten des <<term-single-responsibility-principle,Single-Responsibility-Prinzips>>.
+* Einhalten des Prinzips <<term-information-hiding,Verbergen von Informationen>> (Information Hiding).
 
 
 Diese Eigenschaften wurden von Robert Martin formuliert und stammen

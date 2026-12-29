@@ -13,7 +13,8 @@ The term was coined by <<bass>>.
 // tag::DE[]
 
 ==== Architekturtaktik
-// FIXME
-TODO
+
+Eine Technik, eine Strategie, ein Ansatz oder eine Entscheidung, die dazu beiträgt, eine oder mehrere Qualitätsanforderungen zu erreichen.
+Der Begriff wurde von <<bass>> geprägt.
 
 // end::DE[]
