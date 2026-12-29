@@ -263,6 +263,10 @@
         "de": "Datenarchitektur"
     },
     {
+        "en": "Data Migration",
+        "de": "Datenmigration"
+    },
+    {
         "en": "Data Model",
         "de": "Datenmodell"
     },
@@ -675,6 +679,10 @@
     {
         "en": "Runtime view",
         "de": "Laufzeitsicht"
+    },
+    {
+        "en": "Schema Evolution",
+        "de": "Schema-Evolution"
     },
     {
         "en": "Security",
