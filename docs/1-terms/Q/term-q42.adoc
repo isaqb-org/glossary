@@ -1,0 +1,55 @@
+[#term-q42]
+
+// tag::EN[]
+==== Q42 (arc42 Quality Model)
+
+Open-source <<term-quality-model,quality model>> for software and systems, published by the <<term-arc42>> project.
+It describes itself as "a simple, pragmatic yet effective approach to product and system quality" (link:https://quality.arc42.org/articles/arc42-quality-model[The arc42 Quality Model]).
+
+Q42 has nine top-level dimensions, written as adjectives:
+
+_efficient_, _flexible_, _maintainable_, _operable_, _reliable_, _safe_, _secure_, _suitable_, _usable_
+
+The dimensions are used as tags (labels). Each specific <<term-quality-characteristic,quality characteristic>> has one or more of them.
+Availability, for example, is tagged both _reliable_ and _usable_.
+
+[cols="1,2,2",options="header"]
+|===
+| | Q42 | <<term-iso-25010>>
+| Structure | Tags that overlap by design | Tree: each subcharacteristic belongs to exactly one characteristic
+| Content | Definitions, examples of quality requirements, and solution approaches | Definitions
+| Status | Open-source, maintained by a community | International standard
+|===
+
+Like every quality model, Q42 provides a vocabulary and a checklist. The specific requirements for a system still have to be worked out with its stakeholders, for example as quality <<term-scenario,scenarios>>.
+
+See <<ref-q42>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Q42 (arc42-Qualitätsmodell)
+
+Quelloffenes <<term-quality-model,Qualitätsmodell>> für Software und Systeme, veröffentlicht vom Projekt <<term-arc42>>.
+Es beschreibt sich selbst als "einfachen, pragmatischen und dennoch wirksamen Ansatz für Produkt- und Systemqualität" (link:https://quality.arc42.org/articles/arc42-quality-model[The arc42 Quality Model], aus dem Englischen übersetzt).
+
+Q42 hat neun Dimensionen auf oberster Ebene, die als Adjektive formuliert sind:
+
+_efficient_ (effizient), _flexible_ (flexibel), _maintainable_ (wartbar), _operable_ (betreibbar), _reliable_ (zuverlässig), _safe_ (gefahrlos), _secure_ (sicher), _suitable_ (geeignet), _usable_ (benutzbar)
+
+Die Dimensionen dienen als Tags (Etiketten). Jedes spezifische <<term-quality-characteristic,Qualitätsmerkmal>> trägt eines oder mehrere davon.
+Verfügbarkeit ist beispielsweise sowohl mit _reliable_ als auch mit _usable_ gekennzeichnet.
+
+[cols="1,2,2",options="header"]
+|===
+| | Q42 | <<term-iso-25010>>
+| Struktur | Tags, die sich bewusst überschneiden | Baum: Jedes Untermerkmal gehört zu genau einem Merkmal
+| Inhalt | Definitionen, Beispiele für Qualitätsanforderungen und Lösungsansätze | Definitionen
+| Status | Quelloffen, von einer Community gepflegt | Internationale Norm
+|===
+
+Wie jedes Qualitätsmodell liefert Q42 ein Vokabular und eine Checkliste. Die konkreten Anforderungen an ein System müssen weiterhin mit den Stakeholdern erarbeitet werden, zum Beispiel als <<term-scenario,Qualitätsszenarien>>.
+
+Siehe <<ref-q42>>.
+
+// end::DE[]
