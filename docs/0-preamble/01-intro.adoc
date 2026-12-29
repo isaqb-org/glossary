@@ -1,5 +1,5 @@
 // tag::EN[]
-This book contains a glossary of _software architecture terminology_.
+This is a glossary of _software architecture terminology_.
 
 It can aid in preparation for the iSAQB® e.{nbsp}V.
  examination
@@ -10,14 +10,14 @@ on software architecture, but just a collection of definitions and links to furt
 
 Furthermore, you find proposals for <<section-translations,translations>> of the iSAQB® terminology, currently between English and German (and vice-versa).
 
-Finally, this book contains numerous <<section-references,references>> to books and other resources, many of which we quoted in the definitions.
+Finally, this glossary contains numerous <<section-references,references>> to books and other resources, many of which we quoted in the definitions.
 
 [CAUTION]
 ====
-This book is work in progress.
+This glossary is work in progress.
 ====
 
-Errors or omissions can also be reported in our issue tracker on link:https://github.com/isaqb-org/glossary/issues[GitHub], where the authors maintain the original sources for this book.
+Errors or omissions can also be reported in our issue tracker on link:https://github.com/isaqb-org/glossary/issues[GitHub], where the authors maintain the original sources for this glossary.
 
 // end::EN[]
 
@@ -30,13 +30,13 @@ Bitte beachten Sie: Dieses Glossar ist **nicht** als Einführung oder Lehrbuch z
 
 Außerdem finden Sie Vorschläge für <<section-translations,Übersetzungen>> der iSAQB® Fachausdrücke, aktuell für Deutsch nach Englisch und andersherum.
 
-Zu guter Letzt beinhaltet dieses Buch zahlreiche <<section-references,Verweise>> auf Bücher sowie auf andere Quellen, aus welchen wir in etlichen Definitionen zitieren.
+Zu guter Letzt beinhaltet dieses Glossar zahlreiche <<section-references,Verweise>> auf Bücher sowie auf andere Quellen, aus welchen wir in etlichen Definitionen zitieren.
 
 [CAUTION]
 ====
-Dieses Buch ist in Arbeit und unfertig.
+Dieses Glossar ist in Arbeit und unfertig.
 ====
 
-Sie können Fehler oder Auslassungen in unserem Issue-Tracker auf link:https://github.com/isaqb-org/glossary/issues[GitHub] melden, wo wir die Quellen für dieses Buch verwalten.
+Sie können Fehler oder Auslassungen in unserem Issue-Tracker auf link:https://github.com/isaqb-org/glossary/issues[GitHub] melden, wo wir die Quellen für dieses Glossar verwalten.
 
 // end::DE[]

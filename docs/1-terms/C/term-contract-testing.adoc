@@ -1,0 +1,33 @@
+[#term-contract-testing]
+
+// tag::EN[]
+==== Contract Testing
+
+Testing technique that verifies that a provider and its
+consumers agree on the interface contract, by checking each
+side against a shared, explicit contract instead of testing
+both together in an integrated environment.
+
+In consumer-driven contract testing, consumers record their
+expectations and the provider verifies them, so breaking
+changes are detected before release. Schema-based variants
+verify against an API description such as OpenAPI.
+
+// end::EN[]
+
+// tag::DE[]
+==== Contract Testing
+
+Testverfahren, das prüft, ob sich ein Anbieter und seine
+Konsumenten über den Schnittstellenvertrag einig sind, indem
+jede Seite gegen einen gemeinsamen, expliziten Vertrag
+geprüft wird, statt beide gemeinsam in einer integrierten
+Umgebung zu testen.
+
+Beim Consumer-Driven Contract Testing halten Konsumenten
+ihre Erwartungen fest und der Anbieter verifiziert sie,
+sodass inkompatible Änderungen vor dem Release erkannt
+werden. Schemabasierte Varianten prüfen gegen eine
+API-Beschreibung wie OpenAPI.
+
+// end::DE[]
