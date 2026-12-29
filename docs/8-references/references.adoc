@@ -119,6 +119,10 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.
 Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your Programs. Pragmatic Programmers, 2015.
 <https://www.adamtornhill.com>
 
+**W**
+
+- [[[ref-woods-2016, Woods 2016]]] Woods, Eoin: _Using Software Architecture Principles in Practice_, presentation, 2016, online: <https://speakerdeck.com/eoinwoods/using-software-architecture-principles-in-practice>
+
 **Y**
 
 - [[[yorgey,Yorgey 2012]]] Brent A. Yorgey, Monoids: Theme and Variations. Proceedings of the 2012 Haskell Symposium, September 2012 <https://doi.org/10.1145/2364506.2364520>

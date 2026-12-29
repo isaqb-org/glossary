@@ -1,0 +1,75 @@
+[#term-principle]
+
+// tag::EN[]
+==== Principle
+
+Statement that guides many individual decisions in the design and development of a system.
+
+Eoin Woods defines an architecture principle as "a declarative statement made with the intention of guiding architectural design decisions in order to achieve one or more qualities of a system" (<<ref-woods-2016>>).
+
+*General and specific principles*
+
+* *General principles* apply to many systems, such as <<term-separation-of-concern,separation of concerns>>, <<term-information-hiding,information hiding>>, or the <<term-kiss-principle,KISS principle>>. See <<term-design-principle,design principle>>.
+* *Specific principles* are set by an organization or a team for its own systems, for example "Our services exchange data only via published interfaces, so that teams can change their databases independently of each other."
+
+*What makes a principle useful?*
+
+* It gives a rationale and names the quality it is intended to support.
+* It states where it applies.
+* It helps to choose between alternatives. "We build good software" excludes nothing and is therefore not a helpful principle.
+
+Principles can contradict each other: redundant data makes services more independent, but violates "don't repeat yourself". Such cases require a deliberate <<term-tradeoff,trade-off>>. Deviations are possible, but should be justified.
+
+*Distinction*
+
+[cols="2,5",options="header"]
+|===
+| Term | Difference from a principle
+| <<term-architectural-decision,Architectural decision>> | Settles one specific question. A principle guides many decisions.
+| <<term-constraint,Constraint>> | Is imposed and restricts the freedom of design. Teams choose principles themselves or agree on them. Principles prescribed by an organization act as constraints for the individual system.
+| <<term-cross-cutting-concept,Cross-cutting concept>> | Describes _how_ something is solved uniformly in the system. A principle states what the solution should be guided by.
+| <<term-pattern,Pattern>> | Proven solution to a recurring problem. Patterns often put principles into practice.
+|===
+
+Principles that are followed consistently contribute to the <<term-conceptual-integrity,conceptual integrity>> of a system.
+
+Not to be confused with <<term-principal,principal>>, a term from security.
+
+// end::EN[]
+
+// tag::DE[]
+==== Prinzip
+
+Aussage, an der sich viele einzelne Entscheidungen bei Entwurf und Entwicklung eines Systems orientieren.
+
+Eoin Woods definiert ein Architekturprinzip als "eine deklarative Aussage mit der Absicht, Entwurfsentscheidungen zur Architektur zu leiten, um eine oder mehrere Qualitäten eines Systems zu erreichen" (übersetztes englisches Zitat aus <<ref-woods-2016>>).
+
+*Allgemeine und spezifische Prinzipien*
+
+* *Allgemeine Prinzipien* gelten für viele Systeme, etwa <<term-separation-of-concern,Separation of Concerns>>, <<term-information-hiding,Information Hiding>> oder das <<term-kiss-principle,KISS-Prinzip>>. Siehe <<term-design-principle,Entwurfsprinzip>>.
+* *Spezifische Prinzipien* legt eine Organisation oder ein Team für die eigenen Systeme fest, zum Beispiel "Unsere Services tauschen Daten nur über veröffentlichte Schnittstellen aus, damit Teams ihre Datenbanken unabhängig voneinander ändern können."
+
+*Was macht ein Prinzip nützlich?*
+
+* Es enthält eine Begründung und nennt die Qualität, die es fördern soll.
+* Es sagt, wo es gilt.
+* Es hilft bei der Wahl zwischen Alternativen. "Wir bauen gute Software" schließt nichts aus und ist deshalb kein hilfreiches Prinzip.
+
+Prinzipien können sich widersprechen: Redundante Daten machen Services unabhängiger, verletzen aber "Don't repeat yourself". Solche Fälle erfordern einen bewussten <<term-tradeoff,Kompromiss>>. Abweichungen sind möglich, sollten aber begründet werden.
+
+*Abgrenzung*
+
+[cols="2,5",options="header"]
+|===
+| Begriff | Unterschied zum Prinzip
+| <<term-architectural-decision,Architektur&#173;entscheidung>> | Klärt eine bestimmte Frage. Ein Prinzip leitet viele Entscheidungen.
+| <<term-constraint,Randbedingung (Einschränkung)>> | Ist vorgegeben und schränkt den Entwurfsspielraum ein. Prinzipien wählen Teams selbst oder einigen sich darauf. Von einer Organisation vorgeschriebene Prinzipien wirken für das einzelne System wie Randbedingungen.
+| <<term-cross-cutting-concept,Querschnitts&#173;konzept>> | Beschreibt, _wie_ etwas im System einheitlich gelöst wird. Ein Prinzip sagt, woran sich die Lösung orientieren soll.
+| <<term-pattern,Muster>> | Bewährte Lösung für ein wiederkehrendes Problem. Muster setzen oft Prinzipien um.
+|===
+
+Konsequent befolgte Prinzipien tragen zur <<term-conceptual-integrity,konzeptionellen Integrität>> eines Systems bei.
+
+Nicht zu verwechseln mit <<term-principal,Principal>>, einem Begriff aus der Sicherheit.
+
+// end::DE[]
