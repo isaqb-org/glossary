@@ -36,6 +36,10 @@
         "de": "Analysierbarkeit"
     },
     {
+        "en": "API (Application Programming Interface)",
+        "de": "Programmierschnittstelle (API)"
+    },
+    {
         "en": "API first",
         "de": "API-First-Ansatz"
     },
@@ -426,6 +430,10 @@
     {
         "en": "Learning goal",
         "de": "Lernziel"
+    },
+    {
+        "en": "LLM (Large Language Model)",
+        "de": "Großes Sprachmodell (LLM)"
     },
     {
         "en": "Maintainability",

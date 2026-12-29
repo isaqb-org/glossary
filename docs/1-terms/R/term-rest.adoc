@@ -1,0 +1,42 @@
+[#term-rest]
+
+// tag::EN[]
+==== REST
+
+Representational State Transfer: an architectural style for
+distributed hypermedia systems, introduced by Roy Fielding
+in his
+link:https://ics.uci.edu/~fielding/pubs/dissertation/top.htm[2000 dissertation].
+Its constraints are client-server, statelessness,
+cacheability, a uniform interface (identification of
+resources, manipulation through representations,
+self-descriptive messages, hypermedia as the engine of
+application state), a layered system and, optionally, code
+on demand.
+
+In practice, "REST" or "RESTful" is often used for any
+HTTP-based API built around resources, even if it does not
+satisfy all constraints, in particular hypermedia.
+
+// end::EN[]
+
+// tag::DE[]
+==== REST
+
+Representational State Transfer: ein Architekturstil für
+verteilte Hypermedia-Systeme, eingeführt von Roy Fielding in
+seiner
+link:https://ics.uci.edu/~fielding/pubs/dissertation/top.htm[Dissertation von 2000].
+Seine Randbedingungen sind Client-Server, Zustandslosigkeit,
+Cache-Fähigkeit, eine einheitliche Schnittstelle
+(Identifikation von Ressourcen, Manipulation über
+Repräsentationen, selbstbeschreibende Nachrichten,
+Hypermedia als Motor des Anwendungszustands), ein
+mehrschichtiges System und optional Code on Demand.
+
+In der Praxis werden "REST" oder "RESTful" oft für jede
+HTTP-basierte API rund um Ressourcen verwendet, auch wenn
+sie nicht alle Randbedingungen erfüllt, insbesondere
+Hypermedia.
+
+// end::DE[]

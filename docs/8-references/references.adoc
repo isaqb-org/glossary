@@ -37,8 +37,8 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 
 **F**
 
-- [[[ref-ford-2017, Ford+2017]]] Neil Ford, Rebecca Parsons, Patrick Kua: Building Evolutionary Architectures: Support Constant Change. OReilly 2017
-
+- [[[ref-ford-2017, Ford+2017]]] Neil Ford, Rebecca Parsons, Patrick Kua: Building Evolutionary Architectures: Support Constant Change. OReilly 2017.
+- [[[ref-ford-2021, Ford+2021]]] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: _Software Architecture: The Hard Parts_, O_Reilly 2021.
 
 **G**
 
@@ -62,6 +62,7 @@ A classic on design patterns.
 **K**
 
 - [[[ref-kazman-1996, Kazman+1996]]] Kazman, R., Abowd, G., Bass, L., & Clements, P.: _Scenario-based analysis of software architecture_, IEEE software, 13(6), 47-55, 1996.
+- [[[ref-khononov-2024, Khononov 2024]]] Khononov, V.: _Balancing Coupling in Software Design_, Pearson, 2021.
 - [[[kruchten,Kruchten 1995]]] Kruchten, P.: Architectural Blueprints – The 4-1 View Model of Architecture. IEEE Software November 1995; 12(6), p. 42-50.
 
 **L**
