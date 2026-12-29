@@ -4,7 +4,6 @@
 // include::term-XX.adoc[{include_configuration}]
 
 include::term-scenario.adoc[{include_configuration}]
-include::term-sdl.adoc[{include_configuration}]
 include::term-security-goals.adoc[{include_configuration}]
 include::term-security-quality-attribute.adoc[{include_configuration}]
 include::term-self-contained-system.adoc[{include_configuration}]
