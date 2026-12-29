@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="290" viewBox="0 0 780 290" role="img">
+<title>Three levels of a data model</title>
+<rect x="0" y="0" width="780" height="290" fill="#ffffff"/>
+<rect x="10" y="10" width="240" height="270" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="130" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Conceptual</text>
+<text x="130" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">What exists in the domain?</text>
+<rect x="270" y="10" width="240" height="270" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="390" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Logical</text>
+<text x="390" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Which tables and columns?</text>
+<rect x="530" y="10" width="240" height="270" rx="6" ry="6" fill="#fafafa" stroke="#bbbbbb" stroke-width="1"/>
+<text x="650" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Physical</text>
+<text x="650" y="54" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">How is it stored?</text>
+<rect x="65" y="72" width="130" height="52" rx="0" ry="0" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="65" y="72" width="130" height="26" rx="0" ry="0" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="130.0" y="90" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Customer</text>
+<text x="75" y="116" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">name</text>
+<rect x="65" y="202" width="130" height="52" rx="0" ry="0" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="65" y="202" width="130" height="26" rx="0" ry="0" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="130.0" y="220" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Order</text>
+<text x="75" y="246" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">date</text>
+<polyline points="130,124 130,202" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="139" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">1</text>
+<text x="138" y="168" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start">places</text>
+<text x="138" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">n</text>
+<rect x="305" y="72" width="170" height="72" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="305" y="72" width="170" height="26" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="390.0" y="90" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">customer</text>
+<text x="315" y="116" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">id (PK)</text>
+<text x="315" y="136" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">name</text>
+<rect x="305" y="178" width="170" height="92" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="305" y="178" width="170" height="26" rx="0" ry="0" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="390.0" y="196" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">orders</text>
+<text x="315" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">id (PK)</text>
+<text x="315" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">customer_id (FK)</text>
+<text x="315" y="262" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">date</text>
+<polyline points="305,232 287,232 287,108 295,108" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="305,108 295,103 295,113" fill="#222222"/>
+<text x="546" y="84" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">CREATE TABLE orders (</text>
+<text x="566" y="104" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">id BIGINT,</text>
+<text x="566" y="124" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">customer_id BIGINT,</text>
+<text x="566" y="144" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">date DATE</text>
+<text x="546" y="164" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">) PARTITION BY</text>
+<text x="566" y="184" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">RANGE (date);</text>
+<text x="546" y="224" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">CREATE INDEX idx_cust</text>
+<text x="566" y="244" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">ON orders</text>
+<text x="566" y="264" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="start">(customer_id);</text>
+<polyline points="250,145 262,145" fill="none" stroke="#222222" stroke-width="2.5"/>
+<polygon points="270,145 260,140 260,150" fill="#222222"/>
+<polyline points="510,145 522,145" fill="none" stroke="#222222" stroke-width="2.5"/>
+<polygon points="530,145 520,140 520,150" fill="#222222"/>
+</svg>

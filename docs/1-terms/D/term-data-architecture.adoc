@@ -1,0 +1,63 @@
+[#term-data-architecture]
+
+// tag::EN[]
+==== Data Architecture
+
+The set of fundamental design decisions and artifacts that determine how data is collected, modeled, stored, processed, provided, and removed within a system or an organization.
+
+It comprises
+
+* <<term-data-model,data models>>, from conceptual to physical,
+* persistence technologies (see <<term-storage-model>>) and their underlying data structures,
+* data flows and interfaces between components, including <<term-serialization,serialization>> formats and the evolution of <<term-schema,schemas>>, and
+* organizational responsibilities for data.
+
+Its goal is to satisfy business requirements and quality attributes such as scalability, reliability, maintainability, and data quality.
+
+The term is used at two levels:
+
+* At the *system level*, the focus is on the data of a single software system. This is the focus of the iSAQB Foundation Level.
+* At the *enterprise level*, data integration across systems, master data management, analytical data platforms, and data governance are added.
+
+Other definitions mostly take the enterprise perspective:
+
+* TOGAF: Data architecture describes "the structure of an organization's logical and physical data assets and data management resources" (<<ref-togaf>>).
+* Reis and Housley: "the design of systems to support the evolving data needs of an enterprise" (<<ref-reis-2022>>).
+* DAMA-DMBOK describes data architecture as the blueprint for managing data assets, aligned with the strategy of the organization (<<ref-dama-2017>>).
+
+For further reading, see <<ref-kleppmann-2026>> on storage technologies and data structures, <<ref-dehghani-2022>> on decentralized responsibility for data, and <<ref-abughazala-2026>> on the relationship between data architecture and data quality.
+
+See also <<term-data-modeling>>, <<term-software-architecture>>, <<term-enterprise-it-architecture>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Datenarchitektur
+
+Die Menge der grundlegenden Entwurfsentscheidungen und Artefakte, die festlegen, wie Daten in einem System oder einer Organisation erhoben, modelliert, gespeichert, verarbeitet, bereitgestellt und entfernt werden.
+
+Sie umfasst
+
+* <<term-data-model,Datenmodelle>>, von konzeptuell bis physisch,
+* Persistenztechnologien (siehe <<term-storage-model>>) und ihre zugrunde liegenden Datenstrukturen,
+* Datenflüsse und Schnittstellen zwischen Komponenten, einschließlich der Formate für die <<term-serialization,Serialisierung>> und der Evolution von <<term-schema,Schemata>>, sowie
+* organisatorische Verantwortlichkeiten für Daten.
+
+Ziel ist es, Geschäftsanforderungen und Qualitätsmerkmale wie Skalierbarkeit, Zuverlässigkeit, Wartbarkeit und Datenqualität zu erfüllen.
+
+Der Begriff wird auf zwei Ebenen verwendet:
+
+* Auf *Systemebene* stehen die Daten eines einzelnen Softwaresystems im Mittelpunkt. Darauf konzentriert sich der iSAQB Foundation Level.
+* Auf *Unternehmensebene* kommen systemübergreifende Datenintegration, Stammdatenmanagement, analytische Datenplattformen und Data Governance hinzu.
+
+Andere Definitionen nehmen überwiegend die Unternehmensperspektive ein (Zitate aus dem Englischen übersetzt):
+
+* TOGAF: Datenarchitektur beschreibt "die Struktur der logischen und physischen Datenbestände und der Datenmanagement-Ressourcen einer Organisation" (<<ref-togaf>>).
+* Reis und Housley: "der Entwurf von Systemen, welche die sich entwickelnden Datenbedürfnisse eines Unternehmens unterstützen" (<<ref-reis-2022>>).
+* DAMA-DMBOK beschreibt Datenarchitektur als Bauplan für das Management von Datenbeständen, ausgerichtet an der Strategie der Organisation (<<ref-dama-2017>>).
+
+Zur Vertiefung siehe <<ref-kleppmann-2026>> zu Speichertechnologien und Datenstrukturen, <<ref-dehghani-2022>> zu dezentraler Verantwortung für Daten und <<ref-abughazala-2026>> zum Zusammenhang von Datenarchitektur und Datenqualität.
+
+Siehe auch <<term-data-modeling>>, <<term-software-architecture>>, <<term-enterprise-it-architecture>>.
+
+// end::DE[]
