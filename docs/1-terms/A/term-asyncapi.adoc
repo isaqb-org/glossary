@@ -1,0 +1,32 @@
+[#term-asyncapi]
+
+// tag::EN[]
+==== AsyncAPI
+
+Specification for describing message-driven and event-driven
+APIs in a machine-readable format (YAML or JSON): channels,
+messages, payload schemas and protocol bindings (e.g. Kafka,
+AMQP, MQTT, WebSockets). It does for asynchronous APIs what
+OpenAPI does for HTTP request-response APIs.
+
+Maintained by the AsyncAPI Initiative, an open-source
+project hosted by the Linux Foundation. See
+link:https://www.asyncapi.com/docs/reference/specification/latest[the specification].
+
+// end::EN[]
+
+// tag::DE[]
+==== AsyncAPI
+
+Spezifikation zur Beschreibung nachrichten- und
+ereignisgesteuerter APIs in einem maschinenlesbaren Format
+(YAML oder JSON): Kanäle, Nachrichten, Payload-Schemata und
+Protokollbindungen (z.B. Kafka, AMQP, MQTT, WebSockets). Sie
+leistet für asynchrone APIs, was OpenAPI für
+HTTP-Anfrage-Antwort-APIs leistet.
+
+Wird von der AsyncAPI Initiative gepflegt, einem
+Open-Source-Projekt der Linux Foundation. Siehe
+link:https://www.asyncapi.com/docs/reference/specification/latest[die Spezifikation].
+
+// end::DE[]
