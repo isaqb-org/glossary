@@ -15,7 +15,7 @@ please feel free to do this via one of the following ways:
 Your input is highly appreciated by the authors.
 
 ====
-*+Writing an entry**
+**Writing an entry**
 
 The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
 Therefore, each entry should at least provide a complete and precise definition of the respective term.
@@ -68,16 +68,13 @@ If you want to add your opinion or comment to any term in the glossary, please u
 ====
 Comment (Gernot Starke)
 
-----
-
 The tiny differences found in literature regarding this term often don’t matter in real-life.
 Wrapping a component or building-block shall have a clear semantics within a single software system.
 ====
+----
 
 This will yield the following output:
 
 image::admonition-sample.png[Admonition sample]
-
-====
 
 // end::EN[]
