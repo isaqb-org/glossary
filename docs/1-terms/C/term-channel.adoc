@@ -1,0 +1,51 @@
+[#term-channel]
+
+// tag::EN[]
+==== Channel
+
+Physical or logical connection over which building blocks, <<term-node-uml,nodes>>, or systems exchange data.
+
+The term is used at two levels:
+
+* *Infrastructure*: Connection between nodes, or between a system and its environment, for example a local network, an internet connection, or a field bus. Channels in this sense are part of the <<term-deployment-view,deployment view>> and the <<term-technical-context,technical context>>. In <<term-uml,UML>> deployment diagrams, they are shown as communication paths between nodes.
+* *Messaging*: Logical connection between applications. "One application writes information to the channel and the other one reads that information from the channel." (link:https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageChannel.html[Message Channel], <<ref-hohpe-2003>>) With a _point-to-point channel_, exactly one receiver consumes each message. With a _publish-subscribe channel_, every subscriber receives a copy.
+
+Related terms, using the example of a shop that sends orders to a payment provider:
+
+[cols="1,2,2",options="header"]
+|===
+| Term | Question | Example
+| Channel | Over which connection is data exchanged? | Encrypted internet connection
+| Protocol | Which rules does the exchange follow? | HTTPS
+| <<term-interface>> | What can be used, and how? | Operation "authorize payment" with its parameters, results, and errors
+|===
+
+Properties of a channel, such as bandwidth, latency, availability, and protection against eavesdropping, influence whether a system can meet its quality requirements.
+Architecture documentation should therefore show which interfaces use which channels (see <<term-arc42>>, link:https://docs.arc42.org/section-3/[section 3] and link:https://docs.arc42.org/section-7/[section 7]).
+
+// end::EN[]
+
+// tag::DE[]
+==== Kanal
+
+Physische oder logische Verbindung, über die Bausteine, <<term-node-uml,Knoten>> oder Systeme Daten austauschen.
+
+Der Begriff wird auf zwei Ebenen verwendet:
+
+* *Infrastruktur*: Verbindung zwischen Knoten oder zwischen einem System und seiner Umgebung, zum Beispiel ein lokales Netzwerk, eine Internetverbindung oder ein Feldbus. Kanäle in diesem Sinne gehören zur <<term-deployment-view,Verteilungssicht>> und zum <<term-technical-context,technischen Kontext>>. In Verteilungsdiagrammen der <<term-uml,UML>> werden sie als Kommunikationspfade zwischen Knoten dargestellt.
+* *Messaging*: Logische Verbindung zwischen Anwendungen. "Eine Anwendung schreibt Informationen in den Kanal, und die andere liest diese Informationen aus dem Kanal." (link:https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageChannel.html[Message Channel], <<ref-hohpe-2003>>, aus dem Englischen übersetzt) Bei einem _Point-to-Point Channel_ verarbeitet genau ein Empfänger jede Nachricht. Bei einem _Publish-Subscribe Channel_ erhält jeder Abonnent eine Kopie.
+
+Verwandte Begriffe am Beispiel eines Shops, der Bestellungen an einen Zahlungsdienstleister übermittelt:
+
+[cols="1,2,2",options="header"]
+|===
+| Begriff | Frage | Beispiel
+| Kanal | Über welche Verbindung werden Daten ausgetauscht? | Verschlüsselte Internetverbindung
+| Protokoll | Welchen Regeln folgt der Austausch? | HTTPS
+| <<term-interface>> | Was lässt sich wie nutzen? | Operation "Zahlung autorisieren" mit Parametern, Ergebnissen und Fehlern
+|===
+
+Eigenschaften eines Kanals wie Bandbreite, Latenz, Verfügbarkeit und Abhörsicherheit beeinflussen, ob ein System seine Qualitätsanforderungen erfüllen kann.
+Die Architekturdokumentation sollte daher zeigen, welche Schnittstellen welche Kanäle verwenden (siehe <<term-arc42>>, link:https://docs.arc42.org/section-3/[Abschnitt 3] und link:https://docs.arc42.org/section-7/[Abschnitt 7]).
+
+// end::DE[]
