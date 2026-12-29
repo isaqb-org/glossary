@@ -14,7 +14,7 @@
 <div id="header">
 <h1>iSAQB® Glossar für Begriffe rund um Softwarearchitektur</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.29-4-DE,</span>
+<span id="revnumber"> 2026.12.29-5-DE,</span>
 <span id="revdate">20261229</span>
 </div>
 <div id="toc" class="toc2">
@@ -760,6 +760,19 @@ Kompromissen.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-attribute">Attribut</h4>
+<div class="paragraph">
+<p>In einem <a href="#term-data-model">Datenmodell</a> eine benannte Eigenschaft einer <a href="#term-entity">Entität</a>, eines <a href="#term-value-object">Wertobjekts</a> oder einer Beziehung.
+Ein Attribut hat in der Regel einen Typ, der die zulässigen Werte bestimmt.</p>
+</div>
+<div class="paragraph">
+<p>Beispiel: Eine Kundin hat die Attribute Kundennummer, Name und Geburtsdatum.</p>
+</div>
+<div class="paragraph">
+<p>Nicht zu verwechseln mit <a href="#term-quality-attribute">Qualitätsmerkmal</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-authentication">Authentifizierung</h4>
 <div class="paragraph">
 <p>Authentifizierung ist der Vorgang der Bestätigung der
@@ -1204,6 +1217,121 @@ cachen, als Daten, die auch abgeändert werden können).</p>
 </div>
 <div class="sect2">
 <h3 id="_d">D</h3>
+<div class="sect3">
+<h4 id="term-data-architecture">Datenarchitektur</h4>
+<div class="paragraph">
+<p>Die Menge der grundlegenden Entwurfsentscheidungen und Artefakte, die festlegen, wie Daten in einem System oder einer Organisation erhoben, modelliert, gespeichert, verarbeitet, bereitgestellt und entfernt werden.</p>
+</div>
+<div class="paragraph">
+<p>Sie umfasst</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#term-data-model">Datenmodelle</a>, von konzeptuell bis physisch,</p>
+</li>
+<li>
+<p>Persistenztechnologien (siehe <a href="#term-storage-model">Speichermodell</a>) und ihre zugrunde liegenden Datenstrukturen,</p>
+</li>
+<li>
+<p>Datenflüsse und Schnittstellen zwischen Komponenten, einschließlich der Formate für die <a href="#term-serialization">Serialisierung</a> und der Evolution von <a href="#term-schema">Schemata</a>, sowie</p>
+</li>
+<li>
+<p>organisatorische Verantwortlichkeiten für Daten.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Ziel ist es, Geschäftsanforderungen und Qualitätsmerkmale wie Skalierbarkeit, Zuverlässigkeit, Wartbarkeit und Datenqualität zu erfüllen.</p>
+</div>
+<div class="paragraph">
+<p>Der Begriff wird auf zwei Ebenen verwendet:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Auf <strong>Systemebene</strong> stehen die Daten eines einzelnen Softwaresystems im Mittelpunkt. Darauf konzentriert sich der iSAQB Foundation Level.</p>
+</li>
+<li>
+<p>Auf <strong>Unternehmensebene</strong> kommen systemübergreifende Datenintegration, Stammdatenmanagement, analytische Datenplattformen und Data Governance hinzu.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Andere Definitionen nehmen überwiegend die Unternehmensperspektive ein (Zitate aus dem Englischen übersetzt):</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>TOGAF: Datenarchitektur beschreibt "die Struktur der logischen und physischen Datenbestände und der Datenmanagement-Ressourcen einer Organisation" (<a href="#ref-togaf">[TOGAF]</a>).</p>
+</li>
+<li>
+<p>Reis und Housley: "der Entwurf von Systemen, welche die sich entwickelnden Datenbedürfnisse eines Unternehmens unterstützen" (<a href="#ref-reis-2022">[Reis+2022]</a>).</p>
+</li>
+<li>
+<p>DAMA-DMBOK beschreibt Datenarchitektur als Bauplan für das Management von Datenbeständen, ausgerichtet an der Strategie der Organisation (<a href="#ref-dama-2017">[DAMA 2017]</a>).</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Zur Vertiefung siehe <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a> zu Speichertechnologien und Datenstrukturen, <a href="#ref-dehghani-2022">[Dehghani 2022]</a> zu dezentraler Verantwortung für Daten und <a href="#ref-abughazala-2026">[Abughazala+2026]</a> zum Zusammenhang von Datenarchitektur und Datenqualität.</p>
+</div>
+<div class="paragraph">
+<p>Siehe auch <a href="#term-data-modeling">Datenmodellierung</a>, <a href="#term-software-architecture">Softwarearchitektur</a>, <a href="#term-enterprise-it-architecture">Unternehmens-IT-Architektur</a>.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-data-model">Datenmodell</h4>
+<div class="paragraph">
+<p>Abstrakte Beschreibung der Struktur von Daten, der Beziehungen zwischen Datenelementen und der für sie geltenden Einschränkungen.</p>
+</div>
+<div class="paragraph">
+<p>Üblicherweise werden drei Ebenen unterschieden:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Konzeptuell</strong>: beschreibt die Daten in Begriffen der Fachdomäne, unabhängig von ihrer physischen Repräsentation, z.B. als Entity-Relationship-Modell mit <a href="#term-entity">Entitäten</a>, <a href="#term-attribute">Attributen</a> und Beziehungen mit <a href="#term-cardinality">Kardinalitäten</a>.</p>
+</li>
+<li>
+<p><strong>Logisch</strong>: drückt die Daten in den Begriffen eines bestimmten <a href="#term-storage-model">Speichermodells</a> aus, z.B. als Tabellen und Spalten, jedoch unabhängig von einem konkreten Produkt.</p>
+</li>
+<li>
+<p><strong>Physisch</strong>: beschreibt, wie die Daten tatsächlich gespeichert werden, z.B. mit Indizes und Partitionen.</p>
+</li>
+</ul>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/data/data-model-levels-DE.svg" alt="Dieselben Kunden- und Bestelldaten als konzeptuelles logisches und physisches Datenmodell" width="100%">
+</div>
+</div>
+<div class="paragraph">
+<p>Ergebnis der <a href="#term-data-modeling">Datenmodellierung</a> und zentraler Bestandteil einer <a href="#term-data-architecture">Datenarchitektur</a>.</p>
+</div>
+<div class="paragraph">
+<p>Siehe auch <a href="#term-domain-model">Domänenmodell</a>, <a href="#term-product">Produkt</a>, <a href="#term-sum">Summe</a>, <a href="#term-schema">Schema</a>, <a href="#ref-dama-2017">[DAMA 2017]</a>, <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a>.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-data-modeling">Datenmodellierung</h4>
+<div class="paragraph">
+<p>Die Tätigkeit, <a href="#term-data-model">Datenmodelle</a> zu erstellen und weiterzuentwickeln: die relevanten Daten, ihre Struktur, Beziehungen und Einschränkungen zu ermitteln und auf einer geeigneten Abstraktionsebene darzustellen.</p>
+</div>
+<div class="paragraph">
+<p>DAMA-DMBOK definiert Datenmodellierung als "den Prozess, Datenanforderungen zu ermitteln, zu analysieren, darzustellen und zu kommunizieren, und zwar in einer präzisen Form, dem Datenmodell" (<a href="#ref-dama-2017">[DAMA 2017]</a>, aus dem Englischen übersetzt).</p>
+</div>
+<div class="paragraph">
+<p>Datenmodellierung führt üblicherweise vom konzeptuellen über das logische zum physischen Datenmodell.
+Sie ist Teil des Entwurfs einer <a href="#term-data-architecture">Datenarchitektur</a>, die darüber hinaus z.B. Persistenztechnologien, Datenflüsse und Verantwortlichkeiten umfasst.</p>
+</div>
+<div class="paragraph">
+<p>Verbreitete Ansätze sind die Entity-Relationship-Modellierung und die Modellierung mit <a href="#term-product">Produkten</a> und <a href="#term-sum">Summen</a> (<a href="#sperberwehr">[Sperber+2024]</a>).</p>
+</div>
+<div class="paragraph">
+<p>Siehe auch <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a>.</p>
+</div>
+</div>
 <div class="sect3">
 <h4 id="term-service">Dienst</h4>
 <div class="paragraph">
@@ -1669,6 +1797,67 @@ und die GraphQL-Schemasprache.</p>
 Software-Intensive Systems</em>, definiert als ISO/IEC 42010:2007. Legt
 einen (abstrakten) Rahmen für die Beschreibung von
 Softwarearchitekturen fest.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-impedance-mismatch">Impedance Mismatch (objekt-relational)</h4>
+<div class="paragraph">
+<p>Die konzeptionellen Unterschiede zwischen dem Datenmodell im Programmcode und dem Datenmodell der Speicherung, die eine Übersetzung zwischen beiden erforderlich machen.
+Meist sind objektorientierter Code und relationale Datenbanken gemeint, ähnliche Unterschiede bestehen aber auch bei funktionalen Programmen und bei Dokumentdatenbanken.</p>
+</div>
+<div class="paragraph">
+<p>"Weil die zugrunde liegenden Paradigmen verschieden sind, arbeiten die beiden Technologien nicht nahtlos zusammen." (<a href="#ref-ambler-mismatch">[Ambler]</a>, aus dem Englischen übersetzt)</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/data/impedance-mismatch-DE.svg" alt="Eine Bestellung als verschachtelter Objektgraph im Hauptspeicher im Vergleich zu Zeilen in drei flachen Tabellen" width="100%">
+</div>
+</div>
+<div class="paragraph">
+<p>Typische Unterschiede:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 40%;">
+<col style="width: 40%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Aspekt</th>
+<th class="tableblock halign-left valign-top">Objekte</th>
+<th class="tableblock halign-left valign-top">Relationale Tabellen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Identität</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Objektreferenz</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Primärschlüssel</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Beziehungen</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Referenzen und Collections, mit Richtung</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Fremdschlüssel, ohne Richtung</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Zugriff</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Navigation von Objekt zu Objekt</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Abfragen und Joins auf Mengen von Zeilen</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Vererbung</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Von der Sprache unterstützt</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Keine direkte Entsprechung</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>Ein <a href="#term-object-relational-mapper">Objekt-relationaler Mapper (ORM)</a> automatisiert einen großen Teil der Übersetzung, beseitigt die Unterschiede aber nicht.
+Der Name ist der Impedanzanpassung in der Elektrotechnik entlehnt.</p>
+</div>
+<div class="paragraph">
+<p>Siehe auch <a href="#term-data-model">Datenmodell</a>, <a href="#term-storage-model">Speichermodell</a>.</p>
 </div>
 </div>
 <div class="sect3">
@@ -2395,6 +2584,24 @@ korrekten Implementierung von B ab.</p>
 </div>
 <div class="sect2">
 <h3 id="_o">O</h3>
+<div class="sect3">
+<h4 id="term-object-relational-mapper">Objekt-relationaler Mapper (ORM)</h4>
+<div class="paragraph">
+<p>Bibliothek oder Framework zur Abbildung zwischen den Objekten eines Programms und den Tabellen einer relationalen Datenbank, z.B. JPA/Hibernate oder Entity Framework.</p>
+</div>
+<div class="paragraph">
+<p>Ein ORM reduziert den Code, der zur Überbrückung der Unterschiede zwischen beiden Modellen (siehe <a href="#term-impedance-mismatch">Impedance Mismatch (objekt-relational)</a>) nötig ist, beseitigt diese Unterschiede jedoch nicht.
+Typische Risiken sind übermäßige <a href="#term-coupling">Kopplung</a> zwischen Code und Datenbankschema (siehe <a href="#term-schema">Schema</a>) sowie Performance-Probleme, z.B. durch Lazy Loading und N+1-Queries.</p>
+</div>
+<div class="imageblock">
+<div class="content">
+<img src="images/data/orm-mapping-DE.svg" alt="Ein ORM bildet Klassen und Attribute eines Programms auf Tabellen und Spalten ab und erzeugt das SQL zum Laden und Speichern von Objekten" width="90%">
+</div>
+</div>
+<div class="paragraph">
+<p>Siehe <a href="#ref-fowler-2003">[Fowler 2003]</a> für die zugrunde liegenden Muster wie Data Mapper, Active Record und Lazy Load.</p>
+</div>
+</div>
 <div class="sect3">
 <h4 id="term-onion-architecture">Onion Architektur</h4>
 <div class="paragraph">
@@ -3730,6 +3937,29 @@ leicht zu wartenden und im Laufe der Zeit erweiterbaren Code schreibt.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-schema">Schema</h4>
+<div class="paragraph">
+<p>Formale Beschreibung der Struktur von Daten, einschließlich Namen, Typen und Einschränkungen, gegen die Daten validiert werden können.
+Beispiele sind die Tabellendefinitionen einer relationalen Datenbank, JSON Schema, XML Schema und Nachrichtendefinitionen in Protocol Buffers.</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><strong>Schema-on-Write</strong>: Das Schema ist vorab definiert und wird beim Schreiben der Daten durchgesetzt.</p>
+</li>
+<li>
+<p><strong>Schema-on-Read</strong>: Die Struktur ist implizit und wird erst beim Lesen der Daten interpretiert.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Ein Schema so zu ändern, dass vorhandene Daten und deren Konsumenten nutzbar bleiben, heißt <em>Schema-Evolution</em>.</p>
+</div>
+<div class="paragraph">
+<p>Siehe <a href="#term-data-model">Datenmodell</a>, <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-layer">Schicht</h4>
 <div class="paragraph">
 <p>Zusammenstellung von Bausteinen oder Komponenten die (zusammen) anderen Schichten
@@ -3916,6 +4146,21 @@ zwischen diesen Komponenten. Siehe folgendes Beispiel.</p>
 </div>
 </div>
 <div class="sect3">
+<h4 id="term-serialization">Serialisierung</h4>
+<div class="paragraph">
+<p>Übersetzung von Datenstrukturen im Hauptspeicher in eine Folge von Bytes oder Zeichen, die gespeichert oder übertragen werden kann.
+Die Umkehrung heißt <em>Deserialisierung</em>.
+Auch als <em>Encoding</em> oder <em>Marshalling</em> bezeichnet.</p>
+</div>
+<div class="paragraph">
+<p>Verbreitet sind Textformate wie JSON, XML und CSV sowie Binärformate wie Protocol Buffers und Avro.
+Sie unterscheiden sich in der Unterstützung von <a href="#term-schema">Schemata</a>, menschlicher Lesbarkeit, Größe und Kompatibilität zwischen Versionen.</p>
+</div>
+<div class="paragraph">
+<p>Siehe <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a>.</p>
+</div>
+</div>
+<div class="sect3">
 <h4 id="term-service-ddd">Service (DDD)</h4>
 <div class="paragraph">
 <p>Ein Service ist ein Baustein des <a href="#term-DDD">Domain-driven Design</a>. Services implementieren eine Logik oder
@@ -4074,6 +4319,42 @@ Untereigenschaften unterteilt werden, einteilt.</p>
 <h4 id="term-economicalness">Sparsamkeit</h4>
 <div class="paragraph">
 <p>Wirtschaftlich, einfach, schlank oder mit relativ geringem Aufwand machbar sein.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="term-storage-model">Speichermodell</h4>
+<div class="paragraph">
+<p>Die grundlegende Art, wie eine Datenbank oder ein Speichersystem Daten organisiert und zugänglich macht.
+Typische Speichermodelle sind:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>relational (Tabellen und Spalten),</p>
+</li>
+<li>
+<p>Dokument,</p>
+</li>
+<li>
+<p>Key-Value und Wide-Column,</p>
+</li>
+<li>
+<p>Graph,</p>
+</li>
+<li>
+<p>Dateien und Objektspeicher.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Die Wahl des Speichermodells beeinflusst das logische <a href="#term-data-model">Datenmodell</a>.
+Die Kombination mehrerer Speichermodelle innerhalb eines Systems heißt <em>Polyglot Persistence</em> (polyglotte Persistenz).</p>
+</div>
+<div class="paragraph">
+<p>In der Literatur werden Speichermodelle häufig auch <em>Datenmodelle</em> genannt, z.B. "relationales Datenmodell".</p>
+</div>
+<div class="paragraph">
+<p>Siehe <a href="#ref-kleppmann-2026">[Kleppmann+2026]</a>.</p>
 </div>
 </div>
 <div class="sect3">
@@ -4828,6 +5109,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Angriffsbäume</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Attribute</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Attribut</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Authenticity</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Authentifizierbarkeit</p></td>
 </tr>
@@ -4934,6 +5219,18 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Curriculum</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Lehrplan</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Architecture</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenarchitektur</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Model</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenmodell</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Modeling</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenmodellierung</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Decomposition</p></td>
@@ -5164,6 +5461,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Benachrichtigung</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Object-Relational Mapper (ORM)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Objekt-relationaler Mapper (ORM)</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Objective</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Ziel</p></td>
 </tr>
@@ -5300,12 +5601,20 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Schutzziele, Sachziele</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Serialization</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Serialisierung</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Skill</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Fähigkeit, Fertigkeit</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Specification (of software architecture)</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Beschreibung (von Softwarearchitektur)</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Storage Model</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Speichermodell</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Structure</p></td>
@@ -5492,6 +5801,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Aspect</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Attribut</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Attribute</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Aufgabe</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Task</p></td>
 </tr>
@@ -5578,6 +5891,18 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Beziehungsart</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Relationship (kind of)</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenarchitektur</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Architecture</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenmodell</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Model</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datenmodellierung</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Data Modeling</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Domäne</p></td>
@@ -5884,6 +6209,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Rights of use</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Objekt-relationaler Mapper (ORM)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Object-Relational Mapper (ORM)</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Performance</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Performance Efficiency</p></td>
 </tr>
@@ -5984,6 +6313,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <td class="tableblock halign-left valign-top"><p class="tableblock">resilient</p></td>
 </tr>
 <tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Serialisierung</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Serialization</p></td>
+</tr>
+<tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Sicherheit</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Security</p></td>
 </tr>
@@ -5994,6 +6327,10 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Sparsamkeit</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Economicalness, Thriftyness</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Speichermodell</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Storage Model</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Struktur</p></td>
@@ -6136,6 +6473,12 @@ Komplexität mit der Anzahl der Fehler zusammenhängt.</p>
 <div class="ulist bibliography">
 <ul class="bibliography">
 <li>
+<p><a id="ref-abughazala-2026"></a>[Abughazala+2026] Abughazala, Moamin/Sharaf, Mohammad/Muccini, Henry: <em>Architecting data-intensive applications: From architectural design to data quality</em>, Information and Software Technology, vol. 196, August 2026, Art. no. 108156. <a href="https://doi.org/10.1016/j.infsof.2026.108156" class="bare">https://doi.org/10.1016/j.infsof.2026.108156</a></p>
+</li>
+<li>
+<p><a id="ref-ambler-mismatch"></a>[Ambler] Ambler, Scott W.: <em>Overcoming The Object-Relational Impedance Mismatch</em>, Agile Data, online: <a href="https://agiledata.org/essays/impedanceMismatch.html" class="bare">https://agiledata.org/essays/impedanceMismatch.html</a></p>
+</li>
+<li>
 <p><a id="ref-anderson-2008"></a>[Anderson 2008] Ross Anderson, Security Engineering - A Guide to Building Dependable Distributed Systems, 2nd edition 2008, John Wiley &amp; Sons.
 One of the most comprehensive books about information security available.</p>
 </li>
@@ -6174,6 +6517,19 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 </ul>
 </div>
 <div class="paragraph">
+<p><strong>D</strong></p>
+</div>
+<div class="ulist bibliography">
+<ul class="bibliography">
+<li>
+<p><a id="ref-dama-2017"></a>[DAMA 2017] DAMA International: <em>DAMA-DMBOK: Data Management Body of Knowledge</em>, 2nd edition, Technics Publications, 2017, ISBN 978-1-63462-234-9. <a href="https://www.damadmbok.org/" class="bare">https://www.damadmbok.org/</a></p>
+</li>
+<li>
+<p><a id="ref-dehghani-2022"></a>[Dehghani 2022] Dehghani, Zhamak: <em>Data Mesh: Delivering Data-Driven Value at Scale</em>, O&#8217;Reilly, 2022, ISBN 978-1-4920-9239-1. <a href="https://www.oreilly.com/library/view/data-mesh/9781492092384/" class="bare">https://www.oreilly.com/library/view/data-mesh/9781492092384/</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
 <p><strong>E</strong></p>
 </div>
 <div class="ulist bibliography">
@@ -6193,6 +6549,9 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 </li>
 <li>
 <p><a id="ref-ford-2021"></a>[Ford+2021] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: <em>Software Architecture: The Hard Parts</em>, O_Reilly 2021.</p>
+</li>
+<li>
+<p><a id="ref-fowler-2003"></a>[Fowler 2003] Fowler, Martin: <em>Patterns of Enterprise Application Architecture</em>, Addison-Wesley, 2003. Pattern catalog online: <a href="https://martinfowler.com/eaaCatalog/" class="bare">https://martinfowler.com/eaaCatalog/</a></p>
 </li>
 </ul>
 </div>
@@ -6250,6 +6609,9 @@ A classic on design patterns.</p>
 </li>
 <li>
 <p><a id="ref-khononov-2024"></a>[Khononov 2024] Khononov, V.: <em>Balancing Coupling in Software Design</em>, Pearson, 2021.</p>
+</li>
+<li>
+<p><a id="ref-kleppmann-2026"></a>[Kleppmann+2026] Kleppmann, Martin/Riccomini, Chris: <em>Designing Data-Intensive Applications</em>, 2nd edition, O&#8217;Reilly, 2026. <a href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/" class="bare">https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/</a></p>
 </li>
 <li>
 <p><a id="kruchten"></a>[Kruchten 1995] Kruchten, P.: Architectural Blueprints – The 4-1 View Model of Architecture. IEEE Software November 1995; 12(6), p. 42-50.</p>
@@ -6311,6 +6673,9 @@ One of the most influential articles ever written in software engineering, intro
 <div class="ulist bibliography">
 <ul class="bibliography">
 <li>
+<p><a id="ref-reis-2022"></a>[Reis+2022] Reis, Joe/Housley, Matt: <em>Fundamentals of Data Engineering</em>, O&#8217;Reilly, 2022. <a href="https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/" class="bare">https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/</a></p>
+</li>
+<li>
 <p><a id="ref-rmias-2013"></a>[Cherdantseva+2013] Yulia Cherdantseva, Jeremy Hilton, A Reference Model of Information Assurance &amp; Security, 2013 Eight International Conference on Availability, Reliability and Security (ARES), DOI: 10.1109/ARES.2013.72, <a href="http://users.cs.cf.ac.uk/Y.V.Cherdantseva/RMIAS.pdf" class="bare">http://users.cs.cf.ac.uk/Y.V.Cherdantseva/RMIAS.pdf</a>
 Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.</p>
 </li>
@@ -6345,6 +6710,9 @@ Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.</
 <ul class="bibliography">
 <li>
 <p><a id="tanenbaum-2016"></a>[Tanenbaum+2016] Andrew Tanenbaum, Maarten van Steen: Distributed Systems, Principles and Paradigms, 2016. <a href="https://www.distributed-systems.net/" class="bare">https://www.distributed-systems.net/</a></p>
+</li>
+<li>
+<p><a id="ref-togaf"></a>[TOGAF] The Open Group: <em>The TOGAF Standard</em>, Version 9.2, 2018. Online: <a href="https://pubs.opengroup.org/architecture/togaf9-doc/arch/" class="bare">https://pubs.opengroup.org/architecture/togaf9-doc/arch/</a></p>
 </li>
 <li>
 <p><a id="tornhill-2015"></a>[Tornhill 2015] Adam Tornhill: Your Code as a Crime Scene.
@@ -6469,8 +6837,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.29-4-DE<br>
-Last updated 2026-12-29 17:05:42 UTC
+ 2026.12.29-5-DE<br>
+Last updated 2026-12-29 17:36:21 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
