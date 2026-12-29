@@ -13,6 +13,40 @@ _efficient_, _flexible_, _maintainable_, _operable_, _reliable_, _safe_, _secure
 The dimensions are used as tags (labels). Each specific <<term-quality-characteristic,quality characteristic>> has one or more of them.
 Availability, for example, is tagged both _reliable_ and _usable_.
 
+*Domain language*
+
+"Q42 helps you specify quality requirements for your system. The site uses five connected concepts: dimensions, characteristics, requirements, approaches, and standards." (<<ref-q42-how-to>>)
+
+.Domain language of Q42 (source: <<ref-q42-how-to>>, CC BY-SA 4.0)
+image::q42/q42-domain-language.png[Q42 domain language: quality is structured into nine dimensions and described by characteristics, which are specified by example requirements, improved by approaches, and related to standards,width=100%]
+
+The website explains the concepts with an example, summarized here:
+
+[cols="1,3",options="header"]
+|===
+| Concept | Example
+| Dimension | _secure_
+| Quality characteristic | <<term-confidentiality,Confidentiality>>, refining the dimension
+| Requirement | "Sensitive data must not be accessible if storage is compromised: No (0%, zero) unencrypted sensitive data on persistent storage"
+| Approach | "Encrypted in-memory caching with short TTL"
+| Standard | ISO/IEC 27001, which calls for confidentiality
+|===
+
+Q42 distinguishes between characteristic and attribute: once the approaches are implemented, the characteristic becomes a quality attribute of the concrete system. In this glossary, the two terms are <<term-quality-characteristic,synonyms>>.
+
+*Three axes of quality*
+
+A quality term such as "secure" or "fast" is not enough by itself. According to Q42, three questions have to be answered:
+
+. *Qualities*: Which characteristics are relevant?
+. *Specific requirements*: How much of each is needed? The acceptance criteria define what is good enough, for example "99% availability".
+. *Stakeholders*: For whom is it relevant? <<term-stakeholder,Stakeholders>> have different requirements and priorities.
+
+.Three axes of quality (source: <<ref-q42-how-to>>, CC BY-SA 4.0)
+image::q42/q42-three-axes.png[Three axes of quality: qualities and specific requirements and stakeholders,width=60%]
+
+*Comparison with ISO 25010*
+
 [cols="1,2,2",options="header"]
 |===
 | | Q42 | <<term-iso-25010>>
@@ -39,6 +73,40 @@ _efficient_ (effizient), _flexible_ (flexibel), _maintainable_ (wartbar), _opera
 
 Die Dimensionen dienen als Tags (Etiketten). Jedes spezifische <<term-quality-characteristic,Qualitätsmerkmal>> trägt eines oder mehrere davon.
 Verfügbarkeit ist beispielsweise sowohl mit _reliable_ als auch mit _usable_ gekennzeichnet.
+
+*Domänensprache*
+
+"Q42 hilft dabei, Qualitätsanforderungen für ein System zu spezifizieren. Die Website verwendet fünf miteinander verbundene Konzepte: Dimensionen, Merkmale, Anforderungen, Lösungsansätze und Standards." (<<ref-q42-how-to>>, aus dem Englischen übersetzt)
+
+.Domänensprache von Q42 (Quelle: <<ref-q42-how-to>>, CC BY-SA 4.0)
+image::q42/q42-domain-language.png[Domänensprache von Q42: Qualität ist in neun Dimensionen gegliedert und wird durch Merkmale beschrieben; diese werden durch Beispielanforderungen spezifiziert und durch Lösungsansätze verbessert und stehen mit Standards in Beziehung,width=100%]
+
+Die Website erläutert die Konzepte an einem Beispiel, hier zusammengefasst und übersetzt:
+
+[cols="1,3",options="header"]
+|===
+| Konzept | Beispiel
+| Dimension | _secure_ (sicher)
+| Qualitätsmerkmal (Quality Characteristic) | <<term-confidentiality,Vertraulichkeit>>, verfeinert die Dimension
+| Anforderung (Requirement) | "Sensible Daten dürfen nicht zugänglich sein, wenn der Speicher kompromittiert ist: Keine (0 %, null) unverschlüsselten sensiblen Daten auf persistentem Speicher"
+| Lösungsansatz (Approach) | "Verschlüsseltes In-Memory-Caching mit kurzer TTL"
+| Standard | ISO/IEC 27001, die Vertraulichkeit fordert
+|===
+
+Q42 unterscheidet zwischen _characteristic_ und _attribute_: Sind die Lösungsansätze umgesetzt, wird aus der _quality characteristic_ ein _quality attribute_ des konkreten Systems. In diesem Glossar sind die beiden Begriffe <<term-quality-characteristic,Synonyme>>.
+
+*Drei Achsen der Qualität*
+
+Ein Qualitätsbegriff wie "sicher" oder "schnell" reicht für sich allein nicht aus. Laut Q42 sind drei Fragen zu beantworten:
+
+. *Qualitäten (Qualities)*: Welche Merkmale sind wichtig?
+. *Spezifische Anforderungen (Specific Requirements)*: Wie viel davon wird benötigt? Akzeptanzkriterien legen fest, was gut genug ist, zum Beispiel "99 % Verfügbarkeit".
+. *Stakeholder*: Für wen ist es wichtig? <<term-stakeholder,Stakeholder>> haben unterschiedliche Anforderungen und Prioritäten.
+
+.Drei Achsen der Qualität (Quelle: <<ref-q42-how-to>>, CC BY-SA 4.0)
+image::q42/q42-three-axes.png[Drei Achsen der Qualität: Qualitäten und spezifische Anforderungen und Stakeholder,width=60%]
+
+*Vergleich mit ISO 25010*
 
 [cols="1,2,2",options="header"]
 |===
