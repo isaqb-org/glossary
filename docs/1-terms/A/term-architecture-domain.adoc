@@ -11,7 +11,7 @@ There is no generally binding list. Widely used are the four domains of <<term-t
 |===
 | Domain | Subject matter
 | <<term-business-architecture,Business architecture>> | Business goals, capabilities, organization, and processes
-| Data architecture (also: information architecture) | Structure, storage, and use of data
+| <<term-data-architecture,Data architecture>> (also: information architecture) | Structure, storage, and use of data
 | Application architecture | Applications of an organization, their interactions, and their contribution to the business processes
 | Technology architecture (also: infrastructure architecture) | Hardware, networks, platforms, and other technical infrastructure
 |===
@@ -40,7 +40,7 @@ Eine allgemein verbindliche Liste gibt es nicht. Verbreitet sind die vier Domän
 |===
 | Domäne | Gegenstand
 | <<term-business-architecture,Geschäftsarchitektur>> | Geschäftsziele, Fähigkeiten, Organisation und Prozesse
-| Datenarchitektur (auch: Informationsarchitektur) | Struktur, Speicherung und Nutzung von Daten
+| <<term-data-architecture,Datenarchitektur>> (auch: Informationsarchitektur) | Struktur, Speicherung und Nutzung von Daten
 | Anwendungsarchitektur | Anwendungen einer Organisation, ihr Zusammenspiel und ihr Beitrag zu den Geschäftsprozessen
 | Technologiearchitektur (auch: Infrastrukturarchitektur) | Hardware, Netzwerke, Plattformen und weitere technische Infrastruktur
 |===
