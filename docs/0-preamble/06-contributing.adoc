@@ -1,60 +1,118 @@
+// The samples below write "tag:{empty}:" and "end:{empty}:" for the language marks of a term file.
+// Written out, the build would take them for marks of this file.
+
 // tag::EN[]
 
 === Contributing
 
+Contributions are welcome.
+If you find errors, omissions or typos, or want to contribute additional content, your input is highly appreciated by the authors.
+
 [TIP]
 ====
-**Contributions are welcome**
-
-In case find errors, omissions or typos, or want to contribute additional content -
-please feel free to do this via one of the following ways:
-
-- Open an issue in our https://github.com/isaqb-org/glossary/issues[GitHub repository]
-- Fork the repository and create a pull request.
-
-Your input is highly appreciated by the authors.
-
+Contributions work by pull request in our GitHub repository https://github.com/isaqb-org/glossary[isaqb-org/glossary].
 ====
-*+Writing an entry**
+
+[discrete#contributing-how]
+==== How to Contribute
+
+. Fork the repository https://github.com/isaqb-org/glossary[isaqb-org/glossary] on GitHub and create a branch in your fork.
+. Change or add the files of the terms, see <<contributing-term-file,The File of a Term>>.
+. Create a pull request to the branch `main` of our repository.
+Say in a few words what you changed and why.
+. The glossary working group of the iSAQB reviews the pull request and may ask for changes.
+. Once the pull request is merged, your contribution is published with the next release of the glossary.
+
+If you do not want to write the text yourself, open an https://github.com/isaqb-org/glossary/issues[issue] in the same repository, for example to report an error or to propose a term.
+
+The file `README.adoc` of the repository explains how to build the glossary on your own machine.
+
+[discrete#contributing-term-file]
+==== The File of a Term
+
+Every term has its own file `docs/1-terms/<letter>/term-<name>.adoc`, in the directory of its first letter.
+The build collects these files and sorts the terms by their captions, so a new file needs no entry anywhere else.
+
+[source,asciidoc,subs="attributes+"]
+----
+[#term-my-new-term]
+
+// tag:{empty}:EN[]
+==== My New Term
+
+The English definition.
+It links to another term like <<term-coupling,coupling>>
+and names its source like <<ref-ford-2021>>.
+
+// end:{empty}:EN[]
+
+// tag:{empty}:DE[]
+==== Mein neuer Begriff
+
+Die deutsche Definition.
+Sie verweist auf einen anderen Begriff wie <<term-coupling,Kopplung>>
+und nennt ihre Quelle wie <<ref-ford-2021>>.
+
+// end:{empty}:DE[]
+----
+
+* The anchor in the first line is `term-` followed by the English name of the term in lower case, with hyphens instead of blanks.
+It is the same for both languages, and the file has the name of the anchor.
+* The anchor is part of the address of the term, see <<Terms Can Be Referenced>>.
+Therefore keep the anchor of an existing term.
+* The comment lines with `tag` and `end` mark the text of each language.
+The anchor stands outside of them.
+* The caption of the term is a heading with four equals signs.
+* Link to other terms by their anchor and to sources by the anchor of their entry in the references.
+* Put figures into the directory `docs/images`.
+
+[discrete#contributing-writing]
+==== Writing an Entry
 
 The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
 Therefore, each entry should at least provide a complete and precise definition of the respective term.
 Wherever possible, the definition should be consistent with established usage within the software architecture community.
 
-====
-**Languages**
+[discrete#contributing-languages]
+==== Languages
 
 Each term entry should have an English and a German definition.
 If you are unable to provide a particular language for an entry, ask for help in the pull request.
 
-====
-**Sources**
+[discrete#contributing-sources]
+==== Sources
 
 Ideally, each definition provided in each entry should be supported by an authoritative source.
 The more widely recognized and accepted the source is within the software architecture community, the better.
 Consider the following questions:
 
-- Is there a national or international standard that defines the term?
-- Is there a book by a recognized authority in the field that defines or explains the term?
-- Is there an entry for the term in the https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB] or in the https://glossary.istqb.org[iSTQB] glossary?
-- Is there a frequently cited blog post or other web content?
-  (Ideally one that is not primarily marketing material.)
+* Is there a national or international standard that defines the term?
+* Is there a book by a recognized authority in the field that defines or explains the term?
+* Is there an entry for the term in the https://cpre.ireb.org/en/downloads-and-resources/glossary[IREB] or in the https://glossary.istqb.org[iSTQB] glossary?
+* Is there a frequently cited blog post or other web content?
+(Ideally one that is not primarily marketing material.)
 
-For books and standards, add a corresponding entry to the references section and link to it from the glossary entry.
+For books and standards, add a corresponding entry to the <<section-references,references section>> and link to it from the glossary entry.
+The references are in the file `docs/8-references/references.adoc`, one line per source, under the first letter of its anchor:
+
+[source,asciidoc]
+----
+- [[[ref-ford-2021, Ford+2021]]] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: _Software Architecture: The Hard Parts_, O'Reilly 2021.
+----
 
 If no suitable authoritative source is available, a glossary entry may still be created.
 In such cases, contributors are encouraged to actively solicit feedback from the software architecture community.
 
-====
-**Things to look out for**
+[discrete#contributing-look-out]
+==== Things to Look Out For
 
-- Is your definition specific to a particular domain or context?
-  If so, identify them.
-- Are there conflicting definitions?
-  If so, note this, along with a brief description of the conflict.
+* Is your definition specific to a particular domain or context?
+If so, identify them.
+* Are there conflicting definitions?
+If so, note this, along with a brief description of the conflict.
 
-====
-**About Personal Opinion and Comments**
+[discrete#contributing-comments]
+==== About Personal Opinion and Comments
 
 As the Glossary is a collaborative effort involving multiple authors, personal opinions or comments may be included to provide additional context or broader perspectives on particular definitions.
 
@@ -68,16 +126,19 @@ If you want to add your opinion or comment to any term in the glossary, please u
 ====
 Comment (Gernot Starke)
 
-----
-
 The tiny differences found in literature regarding this term often don’t matter in real-life.
-Wrapping a component or building-block shall have a clear semantics within a single software system.
+_Wrapping_ a component or building-block shall have a clear semantics within a single software system.
 ====
+----
 
 This will yield the following output:
 
-image::admonition-sample.png[Admonition sample]
+[NOTE]
+====
+Comment (Gernot Starke)
 
+The tiny differences found in literature regarding this term often don’t matter in real-life.
+_Wrapping_ a component or building-block shall have a clear semantics within a single software system.
 ====
 
 // end::EN[]

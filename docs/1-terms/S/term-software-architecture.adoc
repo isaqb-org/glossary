@@ -57,8 +57,6 @@ _Softwarearchitektur_.
 Die link:https://en.wikipedia.org/wiki/IEEE_1471[IEEE 1471] Norm
 schlägt folgende Definition vor:
 
-// FIXME translate!
-
 [NOTE]
 ====
 Softwarearchitektur: die grundlegende Organisation eines Systems, wie sie sich in dessen Komponenten, deren Beziehungen zueinander und zur Umgebung sowie den Grundsätzen für Entwurf, Entwicklung und Evolution widerspiegelt.
@@ -67,13 +65,9 @@ Softwarearchitektur: die grundlegende Organisation eines Systems, wie sie sich i
 In der neuen Norm ISO/IEC/IEEE 42010:2011 wurden die Definitionen
 folgendermaßen übernommen und überarbeitet:
 
-// FIXME translate!
-
 [NOTE]
 ====
-Architecture: (system) fundamental concepts or properties of a system
-in its environment embodied in its elements, relationships, and in
-the principles of its design and evolution.
+Architektur: (eines Systems) grundlegende Konzepte oder Eigenschaften eines Systems in seiner Umgebung, verkörpert in dessen Elementen und Beziehungen sowie in den Prinzipien seines Entwurfs und seiner Evolution.
 ====
 
 Die Schlüsselbegriffe dieser Definition bedürfen einer Erläuterung:
