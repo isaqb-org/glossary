@@ -1,0 +1,25 @@
+[#term-404]
+
+// tag::EN[]
+==== 404 (Not Found)
+
+Colloquially, 404 stands for anything that cannot be found, such as up-to-date architecture <<term-documentation,documentation>>.
+
+Technically, it is the status code with which an <<term-http,HTTP>> server answers that it "did not find a current representation for the target resource or is not willing to disclose that one exists" (link:https://www.rfc-editor.org/rfc/rfc9110#section-15.5.5[RFC 9110, section 15.5.5]).
+
+The code leaves open whether the resource is missing temporarily or permanently.
+If the server knows that it is likely gone for good, 410 (Gone) is preferred.
+
+// end::EN[]
+
+// tag::DE[]
+==== 404 (nicht gefunden, EN: not found)
+
+Umgangssprachlich steht 404 für alles, was nicht zu finden ist, etwa eine aktuelle <<term-documentation,Architekturdokumentation>>.
+
+Technisch ist es der Statuscode, mit dem ein <<term-http,HTTP>>-Server mitteilt, dass er für die angefragte Ressource keine aktuelle Repräsentation gefunden hat oder nicht preisgeben will, dass es eine gibt (link:https://www.rfc-editor.org/rfc/rfc9110#section-15.5.5[RFC 9110, Abschnitt 15.5.5]).
+
+Der Code lässt offen, ob die Ressource vorübergehend oder dauerhaft fehlt.
+Weiß der Server, dass sie wahrscheinlich endgültig weg ist, ist 410 (Gone) vorzuziehen.
+
+// end::DE[]
