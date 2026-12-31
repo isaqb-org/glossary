@@ -51,6 +51,8 @@ module ISAQB
           # "==== A" sorts directly before "==== Abstraction", so the heading lands above its terms.
           entries << [heading, "=== #{letter}"]
         end
+        # captions that start with a digit ("==== 42") share one heading; "==== 0" sorts before all of them
+        entries << ['==== 0', '=== 0–9'] if entries.any? { |caption, _| caption.match?(/\A==== \d/) }
         entries = entries.each_with_index.sort_by { |(caption, _), index| [caption.downcase, index] }
 
         write File.join(TERMS_DIR, "0-structure-#{lang}.adoc"), <<~ADOC

@@ -1,0 +1,24 @@
+[#term-42]
+
+// tag::EN[]
+==== 42
+
+Answer to the "Ultimate Question of Life, the Universe, and Everything" in Douglas Adams' link:https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker%27s_Guide_to_the_Galaxy[The Hitchhiker's Guide to the Galaxy].
+The supercomputer Deep Thought needed seven and a half million years to compute it, only for everyone to notice that nobody knew what the question was.
+
+Software architects know the situation: a precise answer is of little use if the requirements are unclear.
+So talk to your <<term-stakeholder,stakeholders>> before you start computing.
+
+// end::EN[]
+
+// tag::DE[]
+==== 42
+
+Antwort auf die "endgültige Frage nach dem Leben, dem Universum und dem ganzen Rest" in link:https://de.wikipedia.org/wiki/42_(Antwort)[Per Anhalter durch die Galaxis] von Douglas Adams.
+Der Supercomputer Deep Thought brauchte siebeneinhalb Millionen Jahre für die Berechnung.
+Erst dann fiel auf, dass niemand die Frage kannte.
+
+Softwarearchitekt:innen kennen das: Eine präzise Antwort nützt wenig, wenn die Anforderungen unklar sind.
+Sprechen Sie also mit Ihren <<term-stakeholder,Stakeholdern>>, bevor Sie losrechnen.
+
+// end::DE[]
