@@ -92,7 +92,7 @@ Consider the following questions:
 * Is there a frequently cited blog post or other web content?
 (Ideally one that is not primarily marketing material.)
 
-For books and standards, add a corresponding entry to the references section and link to it from the glossary entry.
+For books and standards, add a corresponding entry to the <<section-references,references section>> and link to it from the glossary entry.
 The references are in the file `docs/8-references/references.adoc`, one line per source, under the first letter of its anchor:
 
 [source,asciidoc]
