@@ -14,8 +14,8 @@
 <div id="header">
 <h1>iSAQB® Glossary of Software Architecture Terminology</h1>
 <div class="details">
-<span id="revnumber"> 2026.12.29-5-EN,</span>
-<span id="revdate">20261229</span>
+<span id="revnumber"> 2026.12.31-1-EN,</span>
+<span id="revdate">20261231</span>
 </div>
 <div id="toc" class="toc2">
 <div id="toctitle">Table of Contents</div>
@@ -131,7 +131,7 @@ on software architecture, but just a collection of definitions and links to furt
 </td>
 <td class="content">
 <div class="paragraph">
-<p><mark><mark></mark></mark> Comment (Gernot Starke)</p>
+<p>Comment (Gernot Starke)</p>
 </div>
 <div class="paragraph">
 <p>Some terms might be especially important, or sometimes there are some subtle aspects involved. Comments like these give a personal opinion and do <strong>not</strong> necessarily reflect the iSAQB®.</p>
@@ -230,6 +230,10 @@ The following is only a brief summary and no substitution for the real license.<
 </div>
 <div class="sect2">
 <h3 id="_contributing">Contributing</h3>
+<div class="paragraph">
+<p>Contributions are welcome.
+If you find errors, omissions or typos, or want to contribute additional content, your input is highly appreciated by the authors.</p>
+</div>
 <div class="admonitionblock tip">
 <table>
 <tr>
@@ -238,51 +242,104 @@ The following is only a brief summary and no substitution for the real license.<
 </td>
 <td class="content">
 <div class="paragraph">
-<p><strong>Contributions are welcome</strong></p>
-</div>
-<div class="paragraph">
-<p>In case find errors, omissions or typos, or want to contribute additional content -
-please feel free to do this via one of the following ways:</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>Open an issue in our <a href="https://github.com/isaqb-org/glossary/issues">GitHub repository</a></p>
-</li>
-<li>
-<p>Fork the repository and create a pull request.</p>
-</li>
-</ul>
-</div>
-<div class="paragraph">
-<p>Your input is highly appreciated by the authors.</p>
+<p>Contributions work by pull request in our GitHub repository <a href="https://github.com/isaqb-org/glossary">isaqb-org/glossary</a>.</p>
 </div>
 </td>
 </tr>
 </table>
 </div>
-<div class="paragraph">
-<p><strong>+Writing an entry</strong>*</p>
+<h4 id="contributing-how" class="discrete">How to Contribute</h4>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Fork the repository <a href="https://github.com/isaqb-org/glossary">isaqb-org/glossary</a> on GitHub and create a branch in your fork.</p>
+</li>
+<li>
+<p>Change or add the files of the terms, see <a href="#contributing-term-file">The File of a Term</a>.</p>
+</li>
+<li>
+<p>Create a pull request to the branch <code>main</code> of our repository.
+Say in a few words what you changed and why.</p>
+</li>
+<li>
+<p>The glossary working group of the iSAQB reviews the pull request and may ask for changes.</p>
+</li>
+<li>
+<p>Once the pull request is merged, your contribution is published with the next release of the glossary.</p>
+</li>
+</ol>
 </div>
+<div class="paragraph">
+<p>If you do not want to write the text yourself, open an <a href="https://github.com/isaqb-org/glossary/issues">issue</a> in the same repository, for example to report an error or to propose a term.</p>
+</div>
+<div class="paragraph">
+<p>The file <code>README.adoc</code> of the repository explains how to build the glossary on your own machine.</p>
+</div>
+<h4 id="contributing-term-file" class="discrete">The File of a Term</h4>
+<div class="paragraph">
+<p>Every term has its own file <code>docs/1-terms/&lt;letter&gt;/term-&lt;name&gt;.adoc</code>, in the directory of its first letter.
+The build collects these files and sorts the terms by their captions, so a new file needs no entry anywhere else.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">[#term-my-new-term]
+
+// tag::EN[]
+==== My New Term
+
+The English definition.
+It links to another term like &lt;&lt;term-coupling,coupling&gt;&gt;
+and names its source like &lt;&lt;ref-ford-2021&gt;&gt;.
+
+// end::EN[]
+
+// tag::DE[]
+==== Mein neuer Begriff
+
+Die deutsche Definition.
+Sie verweist auf einen anderen Begriff wie &lt;&lt;term-coupling,Kopplung&gt;&gt;
+und nennt ihre Quelle wie &lt;&lt;ref-ford-2021&gt;&gt;.
+
+// end::DE[]</code></pre>
+</div>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>The anchor in the first line is <code>term-</code> followed by the English name of the term in lower case, with hyphens instead of blanks.
+It is the same for both languages, and the file has the name of the anchor.</p>
+</li>
+<li>
+<p>The anchor is part of the address of the term, see <a href="#_terms_can_be_referenced">Terms Can Be Referenced</a>.
+Therefore keep the anchor of an existing term.</p>
+</li>
+<li>
+<p>The comment lines with <code>tag</code> and <code>end</code> mark the text of each language.
+The anchor stands outside of them.</p>
+</li>
+<li>
+<p>The caption of the term is a heading with four equals signs.</p>
+</li>
+<li>
+<p>Link to other terms by their anchor and to sources by the anchor of their entry in the references.</p>
+</li>
+<li>
+<p>Put figures into the directory <code>docs/images</code>.</p>
+</li>
+</ul>
+</div>
+<h4 id="contributing-writing" class="discrete">Writing an Entry</h4>
 <div class="paragraph">
 <p>The Glossary aims to serve as the authoritative source of truth for terminology within the iSAQB.
 Therefore, each entry should at least provide a complete and precise definition of the respective term.
 Wherever possible, the definition should be consistent with established usage within the software architecture community.</p>
 </div>
-<div class="exampleblock">
-<div class="content">
-<div class="paragraph">
-<p><strong>Languages</strong></p>
-</div>
+<h4 id="contributing-languages" class="discrete">Languages</h4>
 <div class="paragraph">
 <p>Each term entry should have an English and a German definition.
 If you are unable to provide a particular language for an entry, ask for help in the pull request.</p>
 </div>
-</div>
-</div>
-<div class="paragraph">
-<p><strong>Sources</strong></p>
-</div>
+<h4 id="contributing-sources" class="discrete">Sources</h4>
 <div class="paragraph">
 <p>Ideally, each definition provided in each entry should be supported by an authoritative source.
 The more widely recognized and accepted the source is within the software architecture community, the better.
@@ -306,17 +363,19 @@ Consider the following questions:</p>
 </ul>
 </div>
 <div class="paragraph">
-<p>For books and standards, add a corresponding entry to the references section and link to it from the glossary entry.</p>
+<p>For books and standards, add a corresponding entry to the <a href="#section-references">references section</a> and link to it from the glossary entry.
+The references are in the file <code>docs/8-references/references.adoc</code>, one line per source, under the first letter of its anchor:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">- [[[ref-ford-2021, Ford+2021]]] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: _Software Architecture: The Hard Parts_, O'Reilly 2021.</code></pre>
+</div>
 </div>
 <div class="paragraph">
 <p>If no suitable authoritative source is available, a glossary entry may still be created.
 In such cases, contributors are encouraged to actively solicit feedback from the software architecture community.</p>
 </div>
-<div class="exampleblock">
-<div class="content">
-<div class="paragraph">
-<p><strong>Things to look out for</strong></p>
-</div>
+<h4 id="contributing-look-out" class="discrete">Things to Look Out For</h4>
 <div class="ulist">
 <ul>
 <li>
@@ -329,11 +388,7 @@ If so, note this, along with a brief description of the conflict.</p>
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="paragraph">
-<p><strong>About Personal Opinion and Comments</strong></p>
-</div>
+<h4 id="contributing-comments" class="discrete">About Personal Opinion and Comments</h4>
 <div class="paragraph">
 <p>As the Glossary is a collaborative effort involving multiple authors, personal opinions or comments may be included to provide additional context or broader perspectives on particular definitions.</p>
 </div>
@@ -347,24 +402,33 @@ If so, note this, along with a brief description of the conflict.</p>
 <div class="content">
 <pre class="highlight"><code class="language-asciidoc" data-lang="asciidoc">[NOTE]
 ====
-Comment (Gernot Starke)</code></pre>
+Comment (Gernot Starke)
+
+The tiny differences found in literature regarding this term often don’t matter in real-life.
+_Wrapping_ a component or building-block shall have a clear semantics within a single software system.
+====</code></pre>
 </div>
 </div>
-<div class="paragraph">
-<p>The tiny differences found in literature regarding this term often don’t matter in real-life.
-Wrapping a component or building-block shall have a clear semantics within a single software system.</p>
-</div>
-<div class="exampleblock">
-<div class="content">
 <div class="paragraph">
 <p>This will yield the following output:</p>
 </div>
-<div class="imageblock">
-<div class="content">
-<img src="images/admonition-sample.png" alt="Admonition sample">
+<div class="admonitionblock note">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-note" title="Note"></i>
+</td>
+<td class="content">
+<div class="paragraph">
+<p>Comment (Gernot Starke)</p>
 </div>
+<div class="paragraph">
+<p>The tiny differences found in literature regarding this term often don’t matter in real-life.
+<em>Wrapping</em> a component or building-block shall have a clear semantics within a single software system.</p>
 </div>
-</div>
+</td>
+</tr>
+</table>
 </div>
 <div style="page-break-after: always;"></div>
 </div>
@@ -663,8 +727,10 @@ quality attributes.</p>
 </td>
 <td class="content">
 <div class="paragraph">
-<p><mark><mark></mark></mark> Comment (Gernot Starke)
-In my opinion the terms <em>architecture analysis</em> or <em>architecture assessment</em> are more appropriate, as <em>evaluation</em> contains <em>value</em>, implying numerical assessment or metrics, which is usually only <em>part</em> of what you should do in architecture analysis.</p>
+<p>Comment (Gernot Starke)</p>
+</div>
+<div class="paragraph">
+<p>In my opinion the terms <em>architecture analysis</em> or <em>architecture assessment</em> are more appropriate, as <em>evaluation</em> contains <em>value</em>, implying numerical assessment or metrics, which is usually only <em>part</em> of what you should do in architecture analysis.</p>
 </div>
 </td>
 </tr>
@@ -1028,8 +1094,8 @@ Component, module, package, namespace, class, file, program, subsystem, function
 <div class="paragraph">
 <p>Shows the statical structure of the system,
 how its source code is organized.
-Usually a hierarchical manner, starting from the [<a href="#term-context-view">context view</a>].
-Complemented by one or several [<a href="#term-runtime-view">runtime views</a>].</p>
+Usually a hierarchical manner, starting from the <a href="#term-context-view">context view</a>.
+Complemented by one or several <a href="#term-runtime-view">runtime views</a>.</p>
 </div>
 </div>
 <div class="sect3">
@@ -2345,10 +2411,7 @@ Algebraic data types, especially <a href="#term-sum">sum types</a> and <a href="
 <p>It is a standard to describe <em>software product quality</em>.</p>
 </div>
 <div class="paragraph">
-<p>ISO proposes a hierarchical model of product quality, with currently (standard version 2011) 8 top-level attributes:</p>
-</div>
-<div class="paragraph">
-<p>image::1_architecture/ISO-25010-EN.png</p>
+<p>ISO proposes a hierarchical model of product quality, with currently (standard version 2011) 8 top-level attributes.</p>
 </div>
 <div class="paragraph">
 <p>The future version of the ISO standard will contain 9 of these attributes.</p>
@@ -4469,8 +4532,8 @@ can then verify this signature and decide to trust the identity or not.</p>
 <div class="sect3">
 <h4 id="term-workflow-management-system">Workflow Management System (WFMS)</h4>
 <div class="paragraph">
-<p>"Provides an infrastructure for the set-up, performance and monitoring of a defined sequence of tasks, arranged as a workflow."
-(quoted from Wikipedia)</p>
+<p>"Provides an infrastructure for the set-up, performance, and monitoring of a defined sequence of tasks arranged as a workflow application."
+(quoted from <a href="https://en.wikipedia.org/w/index.php?title=Workflow_management_system&amp;oldid=1383740046">Wikipedia</a>, version of November 2026)</p>
 </div>
 </div>
 <div class="sect3">
@@ -6403,8 +6466,8 @@ Use Forensic Techniques to Arrest Defects, Bottlenecks, and Bad Design in Your P
 </div>
 <div id="footer">
 <div id="footer-text">
- 2026.12.29-5-EN<br>
-Last updated 2026-12-29 17:36:21 UTC
+ 2026.12.31-1-EN<br>
+Last updated 2026-12-31 07:06:58 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
