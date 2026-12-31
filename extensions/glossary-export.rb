@@ -118,7 +118,8 @@ module ISAQB
             body = caption ? lines[(caption + 1)..].join("\n").strip : ''
             next if body.empty?
 
-            term[:title][lang] = lines[caption].sub(/\A====\s+/, '').strip.gsub(/\s{2,}/, ' ')
+            # the caption is exported as plain text: \' keeps Asciidoctor from curling the apostrophe
+            term[:title][lang] = lines[caption].sub(/\A====\s+/, '').strip.gsub(/\s{2,}/, ' ').gsub("\\'") { "'" }
             term[:body][lang] = body
           end
           next term if term[:title]['EN']
