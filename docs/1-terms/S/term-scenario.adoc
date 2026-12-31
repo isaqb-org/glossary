@@ -27,7 +27,8 @@ Usually scenarios are differentiated into:
 ==== Szenario
 
 Qualitätsszenarien dokumentieren die vorgegebenen Qualitätsmerkmale.
-Sie helfen bei der Beschreibung der vorgegebenen oder gewünschten
+Sie sind "... kurze Schilderungen der erwarteten oder absehbaren Nutzung eines Systems, sowohl aus Sicht der Entwicklung als auch aus Sicht der Endanwender." (<<ref-kazman-1996>>, aus dem Englischen übersetzt)
+Damit helfen sie bei der Beschreibung der vorgegebenen oder gewünschten
 Eigenschaften eines Systems auf pragmatische und informelle Weise und
 machen dennoch das abstrakte Konzept "Qualität" konkret und greifbar.
 

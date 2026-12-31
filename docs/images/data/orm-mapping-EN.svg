@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="240" viewBox="0 0 780 240" role="img">
+<title>Object-relational mapper</title>
+<rect x="0" y="0" width="780" height="240" fill="#ffffff"/>
+<rect x="10" y="10" width="220" height="220" rx="8" ry="8" fill="#e8f1f7" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="120.0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Program</text>
+<rect x="290" y="10" width="200" height="220" rx="8" ry="8" fill="#f1f1f1" stroke="#4d4d4d" stroke-width="1.5"/>
+<text x="390.0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">ORM</text>
+<rect x="550" y="10" width="220" height="220" rx="8" ry="8" fill="#fbf1e3" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="660.0" y="34" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#222222" text-anchor="middle" font-weight="bold">Relational database</text>
+<rect x="30" y="55" width="180" height="92" rx="4" ry="4" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<rect x="30" y="55" width="180" height="26" rx="4" ry="4" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="120.0" y="73" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">Class Customer</text>
+<text x="40" y="99" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">id</text>
+<text x="40" y="119" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">name</text>
+<text x="40" y="139" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">orders</text>
+<text x="120" y="185" font-family="Courier, monospace" font-size="13" fill="#222222" text-anchor="middle">customer.orders</text>
+<text x="390" y="56" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle">Mapping</text>
+<text x="372" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="end">Customer</text>
+<polyline points="380,80 400,80" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="408" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">customer</text>
+<text x="372" y="108" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="end">name</text>
+<polyline points="380,104 400,104" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="408" y="108" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">name</text>
+<text x="372" y="132" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="end">orders</text>
+<polyline points="380,128 400,128" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="408" y="132" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">customer_id</text>
+<text x="390" y="172" font-family="Courier, monospace" font-size="12" fill="#222222" text-anchor="middle">SELECT * FROM orders</text>
+<text x="390" y="190" font-family="Courier, monospace" font-size="12" fill="#222222" text-anchor="middle">WHERE customer_id = 7</text>
+<rect x="570" y="55" width="180" height="72" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="570" y="55" width="180" height="26" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="660.0" y="73" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">customer</text>
+<text x="580" y="99" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">id (PK)</text>
+<text x="580" y="119" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">name</text>
+<rect x="570" y="140" width="180" height="72" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<rect x="570" y="140" width="180" height="26" rx="0" ry="0" fill="#ffffff" stroke="#9a5b13" stroke-width="1.5"/>
+<text x="660.0" y="158" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222" text-anchor="middle" font-weight="bold">orders</text>
+<text x="580" y="184" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">id (PK)</text>
+<text x="580" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222" text-anchor="start">customer_id (FK)</text>
+<polyline points="234,100 276,100" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="286,100 276,95 276,105" fill="#222222"/>
+<text x="260.0" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">save</text>
+<polyline points="244,150 286,150" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="234,150 244,145 244,155" fill="#222222"/>
+<text x="260.0" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">load</text>
+<polyline points="494,100 536,100" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="546,100 536,95 536,105" fill="#222222"/>
+<text x="520.0" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">save</text>
+<polyline points="504,150 546,150" fill="none" stroke="#222222" stroke-width="2"/>
+<polygon points="494,150 504,145 504,155" fill="#222222"/>
+<text x="520.0" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222" text-anchor="middle">load</text>
+</svg>

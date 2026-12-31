@@ -1,0 +1,31 @@
+[#term-schema]
+
+// tag::EN[]
+==== Schema
+
+Formal description of the structure of data, including names, types, and constraints, against which data can be validated.
+Examples are the table definitions of a relational database, JSON Schema, XML Schema, and Protocol Buffers message definitions.
+
+* *Schema-on-write*: The schema is defined in advance and enforced when data is written.
+* *Schema-on-read*: The structure is implicit and only interpreted when data is read.
+
+Changing a schema while existing data and its consumers remain usable is called _schema evolution_.
+
+See <<term-data-model>>, <<ref-kleppmann-2026>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Schema
+
+Formale Beschreibung der Struktur von Daten, einschließlich Namen, Typen und Einschränkungen, gegen die Daten validiert werden können.
+Beispiele sind die Tabellendefinitionen einer relationalen Datenbank, JSON Schema, XML Schema und Nachrichtendefinitionen in Protocol Buffers.
+
+* *Schema-on-Write*: Das Schema ist vorab definiert und wird beim Schreiben der Daten durchgesetzt.
+* *Schema-on-Read*: Die Struktur ist implizit und wird erst beim Lesen der Daten interpretiert.
+
+Ein Schema so zu ändern, dass vorhandene Daten und deren Konsumenten nutzbar bleiben, heißt _Schema-Evolution_.
+
+Siehe <<term-data-model>>, <<ref-kleppmann-2026>>.
+
+// end::DE[]

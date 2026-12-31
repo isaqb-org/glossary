@@ -1,0 +1,29 @@
+[#term-idl]
+
+// tag::EN[]
+==== IDL (Interface Definition Language)
+
+Language-neutral notation for specifying an
+<<term-interface,interface>>, i.e. its operations and data
+types, independent of the programming language of the
+implementation. Tools generate stubs, skeletons,
+documentation or validation code from it.
+
+Examples are CORBA IDL, Protocol Buffers, Apache Thrift and
+the GraphQL schema language.
+
+// end::EN[]
+
+// tag::DE[]
+==== IDL (Interface Definition Language)
+
+Sprachneutrale Notation zur Spezifikation einer
+<<term-interface,Schnittstelle>>, d.h. ihrer Operationen und
+Datentypen, unabhängig von der Programmiersprache der
+Implementierung. Werkzeuge generieren daraus Stubs,
+Skeletons, Dokumentation oder Validierungscode.
+
+Beispiele sind CORBA IDL, Protocol Buffers, Apache Thrift
+und die GraphQL-Schemasprache.
+
+// end::DE[]

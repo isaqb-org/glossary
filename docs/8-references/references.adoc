@@ -14,6 +14,8 @@ This section contains references that are cited in the glossary or one of the cu
 
 **A**
 
+- [[[ref-abughazala-2026, Abughazala+2026]]] Abughazala, Moamin/Sharaf, Mohammad/Muccini, Henry: _Architecting data-intensive applications: From architectural design to data quality_, Information and Software Technology, vol. 196, August 2026, Art. no. 108156. <https://doi.org/10.1016/j.infsof.2026.108156>
+- [[[ref-ambler-mismatch, Ambler]]] Ambler, Scott W.: _Overcoming The Object-Relational Impedance Mismatch_, Agile Data, online: <https://agiledata.org/essays/impedanceMismatch.html>
 - [[[ref-anderson-2008, Anderson 2008]]] Ross Anderson, Security Engineering - A Guide to Building Dependable Distributed Systems, 2nd edition 2008, John Wiley & Sons.
 One of the most comprehensive books about information security available.
 
@@ -31,6 +33,11 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 - [[[clements,Clements+2003]]] Clements, P., F. Bachmann, L. Bass, D. Garlan, J. Ivers et al.: Documenting Software Architectures – Views and Beyond. Addison Wesley, 2003.
 - [[[cockburn,Cockburn 2005]]] Cockburn, Alistair (2005-04-01): Hexagonal architecture, online <https://alistair.cockburn.us/hexagonal-architecture/> (retrieved 2024-07-25)
 
+**D**
+
+- [[[ref-dama-2017, DAMA 2017]]] DAMA International: _DAMA-DMBOK: Data Management Body of Knowledge_, 2nd edition, Technics Publications, 2017, ISBN 978-1-63462-234-9. <https://www.damadmbok.org/>
+- [[[ref-dehghani-2022, Dehghani 2022]]] Dehghani, Zhamak: _Data Mesh: Delivering Data-Driven Value at Scale_, O'Reilly, 2022, ISBN 978-1-4920-9239-1. <https://www.oreilly.com/library/view/data-mesh/9781492092384/>
+
 **E**
 
 - [[[ref-evans-2004, Evans 2004]]] Evans, Eric: _Domain-Driven Design: Tackling Complexity in the Heart of Software,_ 1st edition, Addison-Wesley, 2004.
@@ -39,6 +46,7 @@ Also known as POSA-1. Most likely the most famous and groundbreaking book on arc
 
 - [[[ref-ford-2017, Ford+2017]]] Neil Ford, Rebecca Parsons, Patrick Kua: Building Evolutionary Architectures: Support Constant Change. OReilly 2017.
 - [[[ref-ford-2021, Ford+2021]]] Neil Ford, Mark Richards, Pramod Sadalange, Zhamak Dehghani: _Software Architecture: The Hard Parts_, O_Reilly 2021.
+- [[[ref-fowler-2003, Fowler 2003]]] Fowler, Martin: _Patterns of Enterprise Application Architecture_, Addison-Wesley, 2003. Pattern catalog online: <https://martinfowler.com/eaaCatalog/>
 
 **G**
 
@@ -63,6 +71,7 @@ A classic on design patterns.
 
 - [[[ref-kazman-1996, Kazman+1996]]] Kazman, R., Abowd, G., Bass, L., & Clements, P.: _Scenario-based analysis of software architecture_, IEEE software, 13(6), 47-55, 1996.
 - [[[ref-khononov-2024, Khononov 2024]]] Khononov, V.: _Balancing Coupling in Software Design_, Pearson, 2021.
+- [[[ref-kleppmann-2026, Kleppmann+2026]]] Kleppmann, Martin/Riccomini, Chris: _Designing Data-Intensive Applications_, 2nd edition, O'Reilly, 2026. <https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/>
 - [[[kruchten,Kruchten 1995]]] Kruchten, P.: Architectural Blueprints – The 4-1 View Model of Architecture. IEEE Software November 1995; 12(6), p. 42-50.
 
 **L**
@@ -94,6 +103,8 @@ One of the most influential articles ever written in software engineering, intro
 
 
 **R**
+
+- [[[ref-reis-2022, Reis+2022]]] Reis, Joe/Housley, Matt: _Fundamentals of Data Engineering_, O'Reilly, 2022. <https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/>
 
 - [[[ref-rmias-2013, Cherdantseva+2013]]] Yulia Cherdantseva, Jeremy Hilton, A Reference Model of Information Assurance & Security, 2013 Eight International Conference on Availability, Reliability and Security (ARES), DOI: 10.1109/ARES.2013.72, <http://users.cs.cf.ac.uk/Y.V.Cherdantseva/RMIAS.pdf>
 Conference Paper of Yulia Cherdantseva and Jeremy Hilton describing the RMIAS.

@@ -1,0 +1,25 @@
+[#term-attribute]
+
+// tag::EN[]
+==== Attribute
+
+In a <<term-data-model>>, a named property of an <<term-entity>>, a <<term-value-object>>, or a relationship.
+An attribute usually has a type that determines its permissible values.
+
+Example: A customer has the attributes customer number, name, and date of birth.
+
+Not to be confused with <<term-quality-attribute>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Attribut
+
+In einem <<term-data-model>> eine benannte Eigenschaft einer <<term-entity>>, eines <<term-value-object,Wertobjekts>> oder einer Beziehung.
+Ein Attribut hat in der Regel einen Typ, der die zulässigen Werte bestimmt.
+
+Beispiel: Eine Kundin hat die Attribute Kundennummer, Name und Geburtsdatum.
+
+Nicht zu verwechseln mit <<term-quality-attribute>>.
+
+// end::DE[]
