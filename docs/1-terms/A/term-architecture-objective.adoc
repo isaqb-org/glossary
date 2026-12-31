@@ -11,7 +11,8 @@ See <<term-architecture-goal,architecture goal>>.
 // tag::DE[]
 
 ==== Architecture Objective
-// FIXME
-TODO
+
+Englischer Begriff, im Deutschen ebenfalls "Architekturziel".
+Siehe <<term-architecture-goal,Architekturziel>>.
 
 // end::DE[]

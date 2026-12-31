@@ -1,0 +1,29 @@
+[#term-serialization]
+
+// tag::EN[]
+==== Serialization
+
+Translation of in-memory data structures into a sequence of bytes or characters that can be stored or transmitted.
+The reverse operation is called _deserialization_.
+Also known as _encoding_ or _marshalling_.
+
+Common formats include text formats such as JSON, XML, and CSV, and binary formats such as Protocol Buffers and Avro.
+They differ in their support for <<term-schema,schemas>>, human readability, size, and compatibility between versions.
+
+See <<ref-kleppmann-2026>>.
+
+// end::EN[]
+
+// tag::DE[]
+==== Serialisierung
+
+Übersetzung von Datenstrukturen im Hauptspeicher in eine Folge von Bytes oder Zeichen, die gespeichert oder übertragen werden kann.
+Die Umkehrung heißt _Deserialisierung_.
+Auch als _Encoding_ oder _Marshalling_ bezeichnet.
+
+Verbreitet sind Textformate wie JSON, XML und CSV sowie Binärformate wie Protocol Buffers und Avro.
+Sie unterscheiden sich in der Unterstützung von <<term-schema,Schemata>>, menschlicher Lesbarkeit, Größe und Kompatibilität zwischen Versionen.
+
+Siehe <<ref-kleppmann-2026>>.
+
+// end::DE[]

@@ -15,7 +15,7 @@ Assessment might potentially concern all aspects (development, organization, arc
 
 ==== Beurteilung
 
-Siehe auch <<term-assessment,Bewertung>>.
+Siehe auch <<term-architecture-evaluation,Bewertung>>.
 
 Zusammenstellung von Informationen über Status, Risiken oder Schwächen
 eines Systems. Die Beurteilung kann potenziell alle Aspekte

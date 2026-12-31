@@ -36,8 +36,16 @@
         "de": "Analysierbarkeit"
     },
     {
+        "en": "API economy",
+        "de": "API-Ökonomie"
+    },
+    {
         "en": "API (Application Programming Interface)",
         "de": "Programmierschnittstelle (API)"
+    },
+    {
+        "en": "API first",
+        "de": "API-First-Ansatz"
     },
     {
         "en": "Approach",
@@ -122,12 +130,20 @@
         "de": "Angriffsbäume"
     },
     {
+        "en": "Attribute",
+        "de": "Attribut"
+    },
+    {
         "en": "Authenticity",
         "de": "Authentifizierbarkeit"
     },
     {
         "en": "Availability",
         "de": "Verfügbarkeit"
+    },
+    {
+        "en": "Backward compatibility",
+        "de": "Rückwärtskompatibilität"
     },
     {
         "en": "Bounded Context",
@@ -235,6 +251,10 @@
         "de": "Kontextabgrenzung"
     },
     {
+        "en": "Contract testing",
+        "de": "Vertragstests"
+    },
+    {
         "en": "Coupling",
         "de":
         [
@@ -253,6 +273,18 @@
     {
         "en": "Curriculum",
         "de": "Lehrplan"
+    },
+    {
+        "en": "Data Architecture",
+        "de": "Datenarchitektur"
+    },
+    {
+        "en": "Data Model",
+        "de": "Datenmodell"
+    },
+    {
+        "en": "Data Modeling",
+        "de": "Datenmodellierung"
     },
     {
         "en": "Decomposition",
@@ -356,6 +388,10 @@
         "de": "Fitnessfunktion"
     },
     {
+        "en": "Forward compatibility",
+        "de": "Vorwärtskompatibilität"
+    },
+    {
         "en": "Functional Appropriateness",
         "de": "Funktionale Angemessenheit"
     },
@@ -370,6 +406,10 @@
     {
         "en": "Functional Suitability",
         "de": "Funktionale Eignung"
+    },
+    {
+        "en": "IDL (Interface Definition Language)",
+        "de": "Schnittstellenbeschreibungssprache (IDL)"
     },
     {
         "en": "Improvement",
@@ -501,6 +541,10 @@
         "de": "Benachrichtigung"
     },
     {
+        "en": "Object-Relational Mapper (ORM)",
+        "de": "Objekt-relationaler Mapper (ORM)"
+    },
+    {
         "en": "Objective",
         "de": "Ziel"
     },
@@ -539,6 +583,10 @@
     {
         "en": "Portability",
         "de": "Portierbarkeit"
+    },
+    {
+        "en": "Postels Law",
+        "de": "Robustheitsprinzip"
     },
     {
         "en": "Principle",
@@ -669,6 +717,10 @@
         ]
     },
     {
+        "en": "Serialization",
+        "de": "Serialisierung"
+    },
+    {
         "en": "Skill",
         "de":
         [
@@ -679,6 +731,10 @@
     {
         "en": "Specification (of software architecture)",
         "de": "Beschreibung (von Softwarearchitektur)"
+    },
+    {
+        "en": "Storage Model",
+        "de": "Speichermodell"
     },
     {
         "en": "Structure",

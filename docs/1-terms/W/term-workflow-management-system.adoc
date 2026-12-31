@@ -1,13 +1,11 @@
 [#term-workflow-management-system]
 
-// FIXME Source?
-
 // tag::EN[]
 
 ==== Workflow Management System (WFMS)
 
-"Provides an infrastructure for the set-up, performance and monitoring of a defined sequence of tasks, arranged as a workflow."
-(quoted from Wikipedia)
+"Provides an infrastructure for the set-up, performance, and monitoring of a defined sequence of tasks arranged as a workflow application."
+(quoted from link:https://en.wikipedia.org/w/index.php?title=Workflow_management_system&oldid=1383740046[Wikipedia], version of November 2026)
 
 // end::EN[]
 
@@ -15,7 +13,7 @@
 
 ==== Workflow-Management-System (WFMS)
 
-"Bietet eine Infrastruktur für die Einrichtung, Durchführung und Überwachung einer festgelegten Abfolge von Aufgaben in Form eines Workflows." (Übersetztes englisches Zitat aus
-Wikipedia)
+"Bietet eine Infrastruktur für die Einrichtung, Durchführung und Überwachung einer festgelegten Abfolge von Aufgaben, die als Workflow-Anwendung angeordnet sind."
+(Übersetztes englisches Zitat aus link:https://en.wikipedia.org/w/index.php?title=Workflow_management_system&oldid=1383740046[Wikipedia], Stand November 2026)
 
 // end::DE[]
