@@ -1,0 +1,29 @@
+[#term-easter-egg]
+
+// tag::EN[]
+==== Easter Egg
+
+Hidden message, image, or feature in software or other media that its creators put there on purpose, usually for fun.
+The name goes back to the Atari game _Adventure_ (1980), in which the programmer Warren Robinett hid his own name.
+Quite famous is the flight simulator hidden in Microsoft Excel 97 (see link:https://en.wikipedia.org/wiki/Easter_egg_(media)[Wikipedia]).
+
+Harmless as they seem, Easter eggs are undocumented and often untested code.
+In systems with high demands on <<term-security-quality-attribute,security>> or <<term-reliability-quality-attribute,reliability>>, they have no place.
+
+Rumor has it that even serious glossaries contain some.
+
+// end::EN[]
+
+// tag::DE[]
+==== Easter Egg
+
+Versteckte Nachricht, Grafik oder Funktion in Software oder anderen Medien, die von den Entwickler:innen absichtlich eingebaut wurde, meist zum Spaß.
+Der Name geht auf das Atari-Spiel _Adventure_ (1980) zurück, in dem der Programmierer Warren Robinett seinen eigenen Namen versteckte.
+Recht berühmt ist der Flugsimulator, der in Microsoft Excel 97 versteckt war (siehe link:https://de.wikipedia.org/wiki/Easter_Egg[Wikipedia]).
+
+So harmlos sie wirken: Easter Eggs sind undokumentierter und oft ungetesteter Code.
+In Systemen mit hohen Anforderungen an <<term-security-quality-attribute,Sicherheit>> oder <<term-reliability-quality-attribute,Zuverlässigkeit>> haben sie nichts zu suchen.
+
+Gerüchten zufolge enthalten selbst seriöse Glossare welche.
+
+// end::DE[]
