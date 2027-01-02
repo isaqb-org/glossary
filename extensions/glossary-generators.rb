@@ -4,12 +4,17 @@
 #   docs/1-terms/0-structure-{EN,DE}.adoc          alphabetical term index per language
 #   docs/2-translations/gen-tt-{EN-DE,DE-EN}.adoc  translation tables from translations/*.json
 #
+# and, in a build, the data export for isaqb.org (see extensions/glossary-export.rb):
+#
+#   build/glossary.json                            every term and reference with the links between them
+#
 # The curriculum-builder loads this file via build.config (ASCIIDOCTOR_COMMON_OPTS="-r ...");
 # a preprocessor then regenerates the files before each render. Any error aborts the build.
 #
-# Run standalone to refresh the files, e.g. for IDE previews:
+# Run standalone to refresh the files, e.g. for IDE previews (the export is not written then):
 #   ruby extensions/glossary-generators.rb
 require 'json'
+require_relative 'glossary-export'
 
 module ISAQB
   module Glossary
@@ -22,7 +27,7 @@ module ISAQB
     TERM_LANGUAGES = %w[EN DE].freeze
     TRANSLATION_LANGUAGES = { 'en' => 'English', 'de' => 'German' }.freeze
 
-    class Error < StandardError; end
+    class Error < StandardError; end unless const_defined? :Error
 
     module_function
 
@@ -31,8 +36,14 @@ module ISAQB
       generate_translation_tables
     end
 
-    def generate_once
-      @generated ||= (generate; true)
+    # Once per build step. The export converts the definitions with Asciidoctor, which runs this hook again
+    # for every definition: the mark is set before the work starts.
+    def generate_once version = nil
+      return if @generated
+
+      @generated = true
+      generate
+      Export.write version: version
     end
 
 
@@ -163,8 +174,8 @@ else
 
   Asciidoctor::Extensions.register do
     preprocessor do
-      process do |_document, reader|
-        ISAQB::Glossary.generate_once
+      process do |document, reader|
+        ISAQB::Glossary.generate_once document.attributes['release-version']
         reader
       end
     end

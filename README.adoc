@@ -75,6 +75,26 @@ Before each render, the Ruby extension `extensions/glossary-generators.rb` (load
 These files are not under version control. If the translation JSON violates the <<rules-for-translation,rules>>, the build will fail.
 To (re-)generate them without a full build, e.g. for an AsciiDoc preview in your IDE, run `ruby extensions/glossary-generators.rb` (requires a local Ruby).
 
+[[data-export]]
+=== Data Export for isaqb.org
+
+Every build also writes `build/glossary.json` (see `extensions/glossary-export.rb`): every term and every reference, in English and German, the links between them and the pictures of the definitions.
+A release publishes the file as https://public.isaqb.org/glossary/glossary.json.
+The website isaqb.org builds a page per term and per reference and the glossary graph from it (issue https://github.com/isaqb-org/glossary/issues/275[#275]).
+
+* **The structure of the file is an interface to the website.** A field that changes its meaning or goes away needs a higher `FORMAT` in `extensions/glossary-export.rb` and a change on the website.
+* The address of a term on the website is its anchor without `term-`, in lower case: `[#term-coupling]` becomes `/glossary/coupling/`. Do not change the anchor of a released term.
+* A definition is exported as HTML. A link to another term or to a reference (`<<term-coupling>>`, `<<ref-iso-25010>>`) names its target, and the website adds the address. These links are the lines of the graph.
+* A picture in a definition is exported with its content. `images` lists each file once, as Base64, and the definition only names it: `<img data-image="data/orm-mapping-EN.svg">`. The website publishes the pictures itself, because a page of isaqb.org must not load anything from another server, and public.isaqb.org is one: GitHub hosts it. So the rules for a picture are:
+** It is a GIF, JPEG, PNG, SVG or WebP file below `docs/images` of at most 1 MB.
+** Its name has only letters, digits, `.`, `_`, `-` and `/`, and its ending is in small letters: the name becomes part of an address.
+** The definition shows it in a line of its own, `image::data/orm-mapping-EN.svg[A text that describes the picture]`. A picture inside a line (`image:…[]`), inside a table or from a web address is not exported.
+** An SVG file is a plain drawing. It holds only the elements `svg`, `g`, `defs`, `symbol`, `use`, `title`, `desc`, `rect`, `circle`, `ellipse`, `line`, `polyline`, `polygon`, `path`, `text`, `tspan`, `textPath`, `linearGradient`, `radialGradient`, `stop`, `pattern`, `clipPath`, `mask`, `marker` and `style`. It holds no event handler such as `onclick`, and no address of another file or of a website: each `href` and each `url(…)` leads to a part of the same file, like `#arrow`. A drawing tool often writes more than this, so save the drawing as plain or optimised SVG, or as a PNG file. The website checks the same rules, see `SVG_ELEMENTS` in `extensions/glossary-export.rb`.
+* `topics/glossary-topics.json` assigns the terms to topics, which group the list and the graph. The topics are a proposal until the working group has reviewed them. A term that no topic lists is exported in the topic "Other terms", and the build prints its name.
+* The build fails if a definition links a term or a reference that does not exist, if two terms get the same address, if a term takes an address the website needs itself (`graph`, `references`), or if a picture breaks one of the rules above.
+
+To write the file without a full build, run `./curriculum-build.sh html EN`, or `ruby extensions/glossary-export.rb` (requires a local Ruby with the `asciidoctor` gem).
+
 [[about-translation-tables]]
 == About Translation Tables
 
